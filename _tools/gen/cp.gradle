@@ -1,0 +1,79 @@
+// Registers the headless audit tasks that run against the exact classpath Gradle resolves, so the
+// checks see the same Minecraft + library versions the mod compiles against.
+//
+//   gradle -I mirror.gradle -I _tools/gen/cp.gradle runModelAudit   # meshes, atlases, shape
+//   gradle -I mirror.gradle -I _tools/gen/cp.gradle runAimAudit     # renderer orientation
+//   gradle -I mirror.gradle -I _tools/gen/cp.gradle runRenderCheck  # animated vertices
+allprojects {
+    tasks.register('printCp') {
+        doLast {
+            println 'CLASSPATH-BEGIN'
+            println configurations.compileClasspath.asPath
+            println 'CLASSPATH-END'
+        }
+    }
+    tasks.register('compileAudit', JavaCompile) {
+        source = fileTree('_tools/gen') { include '*.java' }
+        classpath = files(configurations.compileClasspath, sourceSets.main.output)
+        destinationDirectory = file('_tools/gen/out')
+        options.encoding = 'UTF-8'
+    }
+    tasks.register('runModelAudit', JavaExec) {
+        dependsOn tasks.named('classes'), tasks.named('compileAudit')
+        classpath = files(configurations.compileClasspath, sourceSets.main.output, file('_tools/gen/out'))
+        mainClass = 'CheckModels'
+    }
+    tasks.register('runAimAudit', JavaExec) {
+        dependsOn tasks.named('compileAudit')
+        classpath = files(configurations.compileClasspath, file('_tools/gen/out'))
+        mainClass = 'CheckAim'
+    }
+    // Draws the seven summon rigs to PNGs from their real vertex output, so the silhouettes can be
+    // judged as pictures instead of as bounding boxes.
+    tasks.register('runRigPreview', JavaExec) {
+        dependsOn tasks.named('classes'), tasks.named('compileAudit')
+        classpath = files(configurations.compileClasspath, sourceSets.main.output, file('_tools/gen/out'))
+        mainClass = 'RigPreview'
+        args = ['_tools/preview']
+    }
+    // Renders the real client models through setupAnim + renderToBuffer with a recording vertex
+    // consumer, so what it measures is what the game would draw.
+    tasks.register('runRenderCheck', JavaExec) {
+        dependsOn tasks.named('classes'), tasks.named('compileAudit')
+        classpath = files(configurations.compileClasspath, sourceSets.main.output, file('_tools/gen/out'))
+        mainClass = 'RenderCheck'
+    }
+    // Regenerates the authored PNGs that no entity mesh owns: block textures and the entity atlases.
+    // Output paths default inside the resource tree, so a run always writes where the game reads.
+    tasks.register('genBlocks', JavaExec) {
+        dependsOn tasks.named('compileAudit')
+        classpath = files(configurations.compileClasspath, file('_tools/gen/out'))
+        mainClass = 'GenBlocks'
+    }
+    tasks.register('genTextures', JavaExec) {
+        dependsOn tasks.named('classes'), tasks.named('compileAudit')
+        classpath = files(configurations.compileClasspath, sourceSets.main.output, file('_tools/gen/out'))
+        mainClass = 'GenTextures'
+    }
+    // Paints the three monster atlases from MonsterParts, the same rows the model builder reads.
+    tasks.register('genMonsterTextures', JavaExec) {
+        dependsOn tasks.named('classes'), tasks.named('compileAudit')
+        classpath = files(configurations.compileClasspath, sourceSets.main.output, file('_tools/gen/out'))
+        mainClass = 'GenMonsterTextures'
+    }
+    // Paints the held-wand atlas from WandParts. Same contract as the monster atlases: the mesh
+    // samples exactly the rows the painter reads, and the painter refuses to write if two UV
+    // islands ever overlap.
+    tasks.register('genWandTextures', JavaExec) {
+        dependsOn tasks.named('classes'), tasks.named('compileAudit')
+        classpath = files(configurations.compileClasspath, sourceSets.main.output, file('_tools/gen/out'))
+        mainClass = 'GenWandTextures'
+    }
+    // Places the held wand the way ItemRenderer does - sprite display transform, the centring
+    // translate, then this mod's grip - and measures the box it lands in for each hand context.
+    tasks.register('runWandCheck', JavaExec) {
+        dependsOn tasks.named('classes'), tasks.named('compileAudit')
+        classpath = files(configurations.compileClasspath, sourceSets.main.output, file('_tools/gen/out'))
+        mainClass = 'WandCheck'
+    }
+}

@@ -1,0 +1,10 @@
+{
+  "type": "magicraft:dungeon",
+  "generator": {
+    "type": "magicraft:dungeon",
+    "biome_source": {
+      "type": "minecraft:fixed",
+      "biome": "magicraft:dungeon"
+    }
+  }
+}

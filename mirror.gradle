@@ -1,0 +1,63 @@
+// Redirects the unreachable NeoForged maven to its official CDN mirror.
+// maven.neoforged.net is TCP-blackholed on this network; neoforged.forgecdn.net is the
+// official CDN hosting an identical releases/ snapshots/ layout.
+def MIRROR = 'https://neoforged.forgecdn.net'
+
+def rewrite = { repo, String tag ->
+    if (repo instanceof MavenArtifactRepository) {
+        try {
+            def u = repo.url.toString()
+            def idx = u.indexOf('maven.neoforged.net')
+            if (idx >= 0) {
+                def rest = u.substring(idx + 'maven.neoforged.net'.length())
+                repo.url = MIRROR + rest
+                println "[mirror/${tag}] ${u} -> ${MIRROR}${rest}"
+            }
+        } catch (Exception ignored) {
+        }
+    }
+}
+
+beforeSettings { settings ->
+    settings.pluginManagement.repositories.all { rewrite(it, 'pluginManagement') }
+    settings.pluginManagement.repositories.maven { url = MIRROR + '/releases'; name = 'NeoForgedMirror' }
+}
+
+// ModDevGradle registers its own repositories for the NeoFormRuntime configurations through
+// settings-level dependency resolution management, which the project sweep below cannot see: the
+// build then tries to HEAD maven.neoforged.net and hangs until the HTTP timeout kills it.
+settingsEvaluated { settings ->
+    try {
+        settings.dependencyResolutionManagement.repositories.all { rewrite(it, 'drm') }
+        settings.dependencyResolutionManagement.repositories.maven { url = MIRROR + '/releases'; name = 'NeoForgedMirrorDRM' }
+    } catch (Exception ignored) {
+    }
+}
+
+// The NeoFormRuntime "external tools" configuration is built by the plugin itself, after project
+// evaluation, so redecorate every repository the configuration resolves against as well.
+gradle.projectsEvaluated {
+    gradle.rootProject.allprojects { p ->
+        p.configurations.each { cfg ->
+            try {
+                cfg.repositories.each { rewrite(it, 'config/' + cfg.name) }
+            } catch (Exception ignored) {
+            }
+        }
+    }
+}
+
+allprojects { p ->
+    p.buildscript.repositories.all { rewrite(it, 'buildscript') }
+    p.repositories.all { rewrite(it, 'project') }
+    p.repositories.maven { url = MIRROR + '/releases'; name = 'NeoForgedMirrorReleases' }
+}
+
+// ModDevGradle registers its own repositories while it is being applied, so sweep again
+// once all projects are evaluated.
+gradle.projectsEvaluated {
+    gradle.rootProject.allprojects { p ->
+        p.buildscript.repositories.each { rewrite(it, 'buildscript-late') }
+        p.repositories.each { rewrite(it, 'project-late') }
+    }
+}

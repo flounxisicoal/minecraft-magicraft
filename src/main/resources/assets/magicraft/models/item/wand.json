@@ -1,0 +1,908 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "magicraft:item/wand_1"
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "custom_model_data": 1
+      },
+      "model": "magicraft:item/wand_1"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 11
+      },
+      "model": "magicraft:item/wand_11"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 12
+      },
+      "model": "magicraft:item/wand_12"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 13
+      },
+      "model": "magicraft:item/wand_13"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 14
+      },
+      "model": "magicraft:item/wand_14"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 21
+      },
+      "model": "magicraft:item/wand_21"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 31
+      },
+      "model": "magicraft:item/wand_31"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 41
+      },
+      "model": "magicraft:item/wand_41"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 42
+      },
+      "model": "magicraft:item/wand_42"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 43
+      },
+      "model": "magicraft:item/wand_43"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 44
+      },
+      "model": "magicraft:item/wand_44"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 51
+      },
+      "model": "magicraft:item/wand_51"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 61
+      },
+      "model": "magicraft:item/wand_61"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 71
+      },
+      "model": "magicraft:item/wand_71"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 81
+      },
+      "model": "magicraft:item/wand_81"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 91
+      },
+      "model": "magicraft:item/wand_91"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 101
+      },
+      "model": "magicraft:item/wand_101"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 111
+      },
+      "model": "magicraft:item/wand_111"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 121
+      },
+      "model": "magicraft:item/wand_121"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 131
+      },
+      "model": "magicraft:item/wand_131"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 141
+      },
+      "model": "magicraft:item/wand_141"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 201
+      },
+      "model": "magicraft:item/wand_201"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 202
+      },
+      "model": "magicraft:item/wand_202"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 203
+      },
+      "model": "magicraft:item/wand_203"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 204
+      },
+      "model": "magicraft:item/wand_204"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 205
+      },
+      "model": "magicraft:item/wand_205"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 206
+      },
+      "model": "magicraft:item/wand_206"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 207
+      },
+      "model": "magicraft:item/wand_207"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 208
+      },
+      "model": "magicraft:item/wand_208"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 209
+      },
+      "model": "magicraft:item/wand_209"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 210
+      },
+      "model": "magicraft:item/wand_210"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1001
+      },
+      "model": "magicraft:item/wand_1001"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1002
+      },
+      "model": "magicraft:item/wand_1002"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1003
+      },
+      "model": "magicraft:item/wand_1003"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1004
+      },
+      "model": "magicraft:item/wand_1004"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1005
+      },
+      "model": "magicraft:item/wand_1005"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1006
+      },
+      "model": "magicraft:item/wand_1006"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1007
+      },
+      "model": "magicraft:item/wand_1007"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1008
+      },
+      "model": "magicraft:item/wand_1008"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1009
+      },
+      "model": "magicraft:item/wand_1009"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1010
+      },
+      "model": "magicraft:item/wand_1010"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1011
+      },
+      "model": "magicraft:item/wand_1011"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1012
+      },
+      "model": "magicraft:item/wand_1012"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1013
+      },
+      "model": "magicraft:item/wand_1013"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1014
+      },
+      "model": "magicraft:item/wand_1014"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1015
+      },
+      "model": "magicraft:item/wand_1015"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1016
+      },
+      "model": "magicraft:item/wand_1016"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1017
+      },
+      "model": "magicraft:item/wand_1017"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1018
+      },
+      "model": "magicraft:item/wand_1018"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1019
+      },
+      "model": "magicraft:item/wand_1019"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1020
+      },
+      "model": "magicraft:item/wand_1020"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1021
+      },
+      "model": "magicraft:item/wand_1021"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1022
+      },
+      "model": "magicraft:item/wand_1022"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1023
+      },
+      "model": "magicraft:item/wand_1023"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1024
+      },
+      "model": "magicraft:item/wand_1024"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1025
+      },
+      "model": "magicraft:item/wand_1025"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1026
+      },
+      "model": "magicraft:item/wand_1026"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1027
+      },
+      "model": "magicraft:item/wand_1027"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1028
+      },
+      "model": "magicraft:item/wand_1028"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1029
+      },
+      "model": "magicraft:item/wand_1029"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1030
+      },
+      "model": "magicraft:item/wand_1030"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1031
+      },
+      "model": "magicraft:item/wand_1031"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1032
+      },
+      "model": "magicraft:item/wand_1032"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1033
+      },
+      "model": "magicraft:item/wand_1033"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1034
+      },
+      "model": "magicraft:item/wand_1034"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 2001
+      },
+      "model": "magicraft:item/wand_2001"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 2002
+      },
+      "model": "magicraft:item/wand_2002"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 2003
+      },
+      "model": "magicraft:item/wand_2003"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 2004
+      },
+      "model": "magicraft:item/wand_2004"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 2005
+      },
+      "model": "magicraft:item/wand_2005"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 2006
+      },
+      "model": "magicraft:item/wand_2006"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 2007
+      },
+      "model": "magicraft:item/wand_2007"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 2008
+      },
+      "model": "magicraft:item/wand_2008"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 2009
+      },
+      "model": "magicraft:item/wand_2009"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 2010
+      },
+      "model": "magicraft:item/wand_2010"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 2011
+      },
+      "model": "magicraft:item/wand_2011"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 2012
+      },
+      "model": "magicraft:item/wand_2012"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 2013
+      },
+      "model": "magicraft:item/wand_2013"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 2014
+      },
+      "model": "magicraft:item/wand_2014"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 2015
+      },
+      "model": "magicraft:item/wand_2015"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 2016
+      },
+      "model": "magicraft:item/wand_2016"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 2017
+      },
+      "model": "magicraft:item/wand_2017"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 2018
+      },
+      "model": "magicraft:item/wand_2018"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 2019
+      },
+      "model": "magicraft:item/wand_2019"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 2020
+      },
+      "model": "magicraft:item/wand_2020"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 2021
+      },
+      "model": "magicraft:item/wand_2021"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 2022
+      },
+      "model": "magicraft:item/wand_2022"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 2023
+      },
+      "model": "magicraft:item/wand_2023"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 2024
+      },
+      "model": "magicraft:item/wand_2024"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 2025
+      },
+      "model": "magicraft:item/wand_2025"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 2026
+      },
+      "model": "magicraft:item/wand_2026"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 2027
+      },
+      "model": "magicraft:item/wand_2027"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 2028
+      },
+      "model": "magicraft:item/wand_2028"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 2029
+      },
+      "model": "magicraft:item/wand_2029"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 2030
+      },
+      "model": "magicraft:item/wand_2030"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 2031
+      },
+      "model": "magicraft:item/wand_2031"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 2032
+      },
+      "model": "magicraft:item/wand_2032"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 2033
+      },
+      "model": "magicraft:item/wand_2033"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 4001
+      },
+      "model": "magicraft:item/wand_4001"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 4002
+      },
+      "model": "magicraft:item/wand_4002"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 4003
+      },
+      "model": "magicraft:item/wand_4003"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 4004
+      },
+      "model": "magicraft:item/wand_4004"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 4005
+      },
+      "model": "magicraft:item/wand_4005"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 4006
+      },
+      "model": "magicraft:item/wand_4006"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 4007
+      },
+      "model": "magicraft:item/wand_4007"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 4008
+      },
+      "model": "magicraft:item/wand_4008"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 4009
+      },
+      "model": "magicraft:item/wand_4009"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 4010
+      },
+      "model": "magicraft:item/wand_4010"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 4011
+      },
+      "model": "magicraft:item/wand_4011"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 4012
+      },
+      "model": "magicraft:item/wand_4012"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 4013
+      },
+      "model": "magicraft:item/wand_4013"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 4014
+      },
+      "model": "magicraft:item/wand_4014"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 4015
+      },
+      "model": "magicraft:item/wand_4015"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 4016
+      },
+      "model": "magicraft:item/wand_4016"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 4017
+      },
+      "model": "magicraft:item/wand_4017"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 4018
+      },
+      "model": "magicraft:item/wand_4018"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 6001
+      },
+      "model": "magicraft:item/wand_6001"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 6002
+      },
+      "model": "magicraft:item/wand_6002"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 6003
+      },
+      "model": "magicraft:item/wand_6003"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 6004
+      },
+      "model": "magicraft:item/wand_6004"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 6005
+      },
+      "model": "magicraft:item/wand_6005"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 6006
+      },
+      "model": "magicraft:item/wand_6006"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 6007
+      },
+      "model": "magicraft:item/wand_6007"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 6008
+      },
+      "model": "magicraft:item/wand_6008"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 6009
+      },
+      "model": "magicraft:item/wand_6009"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 6010
+      },
+      "model": "magicraft:item/wand_6010"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 6011
+      },
+      "model": "magicraft:item/wand_6011"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 6012
+      },
+      "model": "magicraft:item/wand_6012"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 8001
+      },
+      "model": "magicraft:item/wand_8001"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 8002
+      },
+      "model": "magicraft:item/wand_8002"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 8003
+      },
+      "model": "magicraft:item/wand_8003"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 8004
+      },
+      "model": "magicraft:item/wand_8004"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 8005
+      },
+      "model": "magicraft:item/wand_8005"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 8006
+      },
+      "model": "magicraft:item/wand_8006"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 8007
+      },
+      "model": "magicraft:item/wand_8007"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 8008
+      },
+      "model": "magicraft:item/wand_8008"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 8009
+      },
+      "model": "magicraft:item/wand_8009"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 10001
+      },
+      "model": "magicraft:item/wand_10001"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 10002
+      },
+      "model": "magicraft:item/wand_10002"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 10003
+      },
+      "model": "magicraft:item/wand_10003"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 10004
+      },
+      "model": "magicraft:item/wand_10004"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 10005
+      },
+      "model": "magicraft:item/wand_10005"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 10006
+      },
+      "model": "magicraft:item/wand_10006"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 10007
+      },
+      "model": "magicraft:item/wand_10007"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 10008
+      },
+      "model": "magicraft:item/wand_10008"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 10009
+      },
+      "model": "magicraft:item/wand_10009"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 10010
+      },
+      "model": "magicraft:item/wand_10010"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 10011
+      },
+      "model": "magicraft:item/wand_10011"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 10012
+      },
+      "model": "magicraft:item/wand_10012"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 10013
+      },
+      "model": "magicraft:item/wand_10013"
+    }
+  ]
+}

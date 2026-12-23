@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "#": "magicraft:spell_essence",
+    "S": "minecraft:stick",
+    "C": "magicraft:spell_crystal"
+  },
+  "pattern": [
+    " C ",
+    "S#S",
+    " S "
+  ],
+  "result": {
+    "components": {
+      "magicraft:wand_id": 1
+    },
+    "count": 1,
+    "id": "magicraft:wand"
+  }
+}

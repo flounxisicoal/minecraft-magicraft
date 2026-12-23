@@ -1,0 +1,2776 @@
+100	128x128
+1001	128x128
+1001	128x128
+1001_Fire	128x128
+1001_Frozen	128x128
+1001_Monster	128x128
+1001_Monster_H	128x128
+1001_Mucus	128x128
+1001_Player	128x128
+1001_Player	128x128
+1001_Thunder	128x128
+1001_Venom	128x128
+1001_Void	128x128
+1002_Hit_Fire	1024x1024
+1002_Hit_Frozen	1024x1024
+1002_Hit_Monster	1024x1024
+1002_Hit_Mucus	1024x1024
+1002_Hit_Player	1024x1024
+1002_Hit_Thunder	1024x1024
+1002_Hit_Venom	1024x1024
+1002_Hit_Void	1024x1024
+1002_Spell	256x256
+1002_SpellVoid	256x256
+1003_Spell 1	256x256
+1003_Spell Red	256x256
+1005_Trigger_Fire	1024x1024
+1005_Trigger_Frozen	1024x1024
+1005_Trigger_Monster	1024x1024
+1005_Trigger_Monster 1	1024x1024
+1005_Trigger_Mucus	1024x1024
+1005_Trigger_Player	1024x1024
+1005_Trigger_Thunder	1024x1024
+1005_Trigger_Venom	1024x1024
+1005_Trigger_Void	1024x1024
+1007_Background	512x512
+1007_Center	512x512
+1007_Stars	256x256
+1007_Trail	256x256
+10081_Hit_Fire	1024x1024
+10081_Hit_Frozen	768x768
+10081_Hit_Mucus	768x768
+10081_Hit_Player	768x768
+10081_Hit_Thunder	768x768
+10081_Hit_Venom	768x768
+10081_Hit_Void	1024x1024
+1008_Spell3	512x512
+1008_Spell5	512x512
+1008_Spell6	512x512
+1008_glowSpark	512x512
+1009_Spell	128x128
+1009_ring	64x64
+1012TrickMine	128x128
+1012TrickMineVoid	128x128
+1012TrickMine_Trace	512x256
+1018Background	512x512
+1020	128x128
+1020SilverCoin	128x128
+1020VoidCoin	128x128
+10231_Hit_Fire	1024x1024
+10231_Hit_Frozen	1024x1024
+10231_Hit_Monster	1024x1024
+10231_Hit_Monster 1	1024x1024
+10231_Hit_Mucus	1024x1024
+10231_Hit_Player	1024x1024
+10231_Hit_Thunder	1024x1024
+10231_Hit_Venom	1024x1024
+10231_Hit_Void	1024x1024
+10231_Shoot_Fire	1024x1024
+10231_Shoot_Frozen	1024x1024
+10231_Shoot_Mucus	1024x1024
+10231_Shoot_Player	1024x1024
+10231_Shoot_Thunder	1024x1024
+10231_Shoot_Venom	1024x1024
+10231_Shoot_Void	1024x1024
+1025_Fire 1	1024x1024
+1025_Hit_Fire	512x512
+1025_Hit_Frozen	512x512
+1025_Hit_Mucus	512x512
+1025_Hit_Player	512x512
+1025_Hit_Thunder	512x512
+1025_Hit_Venom	512x512
+1025_Hit_Void	512x512
+1025_Smoke	128x128
+1028_Hit_Player	640x640
+1029Aura	512x512
+1029CenterOrb	256x256
+1033LiquidDissolveNoise	512x512
+1033LiquidFlowClouds	256x512
+1033LiquidStarData	32x64
+1033LiquidStarProfile	128x128
+1033PotionBottle	128x128
+1033_Bottle_Fire	128x128
+1033_Bottle_Frozen	128x128
+1033_Bottle_Mucus	128x128
+1033_Bottle_Thunder	128x128
+1033_Bottle_Venom	128x128
+1033_Bottle_Void	128x128
+1035ShockBullet	512x512
+1035ShockBulletFire	512x512
+1035ShockBulletFrozen	512x512
+1035ShockBulletMucus	512x512
+1035ShockBulletThunder	512x512
+1035ShockBulletVenom	512x512
+1035ShockBulletVoid	256x256
+11	64x64
+11Summer	64x64
+12	64x64
+12Summer	64x64
+13	128x128
+13Summer	128x128
+20	128x128
+20031_Hit_2_Front 2	1024x1024
+2213_1 Default	1024x1024
+2213_1 Halloween	1024x1024
+2213_1 Spring	1024x1024
+2213_2 Default	1024x1024
+2213_2 Halloween	1024x1024
+2213_2 Spring	1024x1024
+2213_3 Default	1024x1024
+2213_3 Halloween	1024x1024
+2213_3 Spring	1024x1024
+3004_Deceleration	512x512
+3005_Poison	768x768
+30151_HPDrop	512x512
+31081_Recover	1024x1024
+3110LivingTie	55x38
+3110LongUnbilicalCord	1024x128
+3110TieFrozen	55x38
+3110TieMucus	55x38
+3110TieVenom	55x38
+3110TieVoid	55x38
+3111_Burn	768x768
+31191_FallExplosion_Fire	1024x1024
+31191_FallExplosion_Frozen	1024x1024
+31191_FallExplosion_Mucus	1024x1024
+31191_FallExplosion_Player	1024x1024
+31191_FallExplosion_Thunder	1024x1024
+31191_FallExplosion_Venom	1024x1024
+31191_FallExplosion_Void	1024x1024
+3叶片	256x256
+4027_BonusTakeDamage	512x512
+4027_SRune	128x128
+4027_SRuneOutLIne	128x128
+4031_Body	128x128
+4031_Body_Void	128x128
+5	128x128
+50	128x128
+50	256x256
+9001_Fire	128x128
+9001_Frozen	128x128
+9001_Monster	128x128
+9001_Monster_H	128x128
+9001_Mucus	128x128
+9001_Player	128x128
+9001_Thunder	128x128
+9001_Venom	128x128
+9001_Void	128x128
+9002BounceBone	128x64
+9002BounceBone H	128x128
+9003	64x128
+90031_hong	128x256
+90031_player	128x256
+90031_zi	128x256
+9006	128x128
+9006_H	128x128
+9006_Player	128x128
+9009_Monster 2	128x128
+9009_Monster 3	128x128
+9009_Monster 4	128x128
+9009_Monster 5	128x128
+9009_Shadow	128x128
+9011_Monster	256x256
+9011_Monster 1	256x256
+9011_Player	256x256
+9012_Spell_monster	512x512
+9012_Spell_monster_H	512x512
+9012_Spell_player	512x512
+9017 monster	128x128
+9017 monster_H	128x128
+9017 player	128x128
+9020 monster	128x128
+9020 monster_H	128x128
+9020 player	128x128
+9021 monster	128x128
+9021 monster_H	128x128
+9021 player	128x128
+9027 monster 1	256x256
+9027 player	256x256
+9027 shadow	256x256
+9046 monster	128x128
+9046 monster_H	128x128
+9046 player	128x128
+9047 frozen	128x128
+9047 monster	128x128
+9047 monster_H	128x128
+9047 player	128x128
+9048 monster	128x128
+9048 monster_H	128x128
+9048 player	128x128
+9049Ball	128x128
+9049_Monster	256x256
+9049_Player	256x256
+9050_Monster	256x256
+9050_Monster_1x3	768x256
+9050_Monster_1x3 1	768x256
+9050_Player	256x256
+ArrowVoid	128x128
+ArrowVoid 1	128x128
+ArrowVoid 2	128x128
+Base	256x256
+Battery	256x256
+BeaconUnfold	1024x1024
+BeaconUnfold_Fire	1024x1024
+BeaconUnfold_Frozen	1024x1024
+BeaconUnfold_Mucus	1024x1024
+BeaconUnfold_Thunder	1024x1024
+BeaconUnfold_Venom	1024x1024
+BeaconUnfold_Void	1024x1024
+Blade	256x256
+BladeFIre	256x256
+BladeFrozen	256x256
+BladeMucus	256x256
+BladePlayer	256x256
+BladeThunder	256x256
+BladeVenom	256x256
+BladeVoid	256x256
+BloodSplat1	256x256
+BloodSplatDirect1	256x256
+Boss3_Laser_Warning	64x64
+Boss3_Laser_Warning	64x64
+Boss3_Laser_Warning	64x64
+Boss59_Wave	128x128
+Bullet	256x256
+CFX2_T_Decal_ShatteredGround	512x512
+CFX3_T_GlowStar	128x128
+Carpet Christmas	512x512
+Carpet Default	512x512
+Carpet Halloween	512x512
+Carpet Spring	512x512
+Carpet Summer	512x512
+CenterGlow2	256x256
+Circle256	256x256
+Circle32	32x32
+Circle82	512x512
+Circle82 1	512x512
+ColorFire	256x256
+ColorFrozen	256x256
+ColorMonster	256x256
+ColorMonster_H	256x256
+ColorMucus	256x256
+ColorPlayer	256x256
+ColorThunder	256x256
+ColorVenom	256x256
+ColorVoid	256x256
+Compound 1	128x64
+Compound 2 Water	128x128
+Compound 2 Water Summer	128x128
+Compound 3 Christmas	256x256
+Compound 3 Default	256x256
+Compound 3 Halloween	256x256
+Compound 3 Spring	256x256
+Compound 3 Summer	256x256
+Compound 4 Spoon	64x64
+Compound 4 Spoon Summer	64x128
+Corpse_Bone1	32x32
+Corpse_Bone2	64x64
+Corpse_Bone3	64x64
+Corpse_Boss6Meat1	128x128
+Corpse_Boss6Meat2	128x128
+Corpse_Boss6Meat3	128x128
+Corpse_Bucket1	128x128
+Corpse_Bucket2	128x128
+Corpse_Bucket3	128x128
+Corpse_Candle1	64x64
+Corpse_Candle2	64x64
+Corpse_Candle3	32x32
+Corpse_Car1	128x128
+Corpse_Car2	128x128
+Corpse_Car3	128x128
+Corpse_Chapter5Box1	64x64
+Corpse_Chapter5Box2	64x32
+Corpse_Chapter5Box3	64x64
+Corpse_Coral1	32x32
+Corpse_Coral2	32x32
+Corpse_Coral3	32x32
+Corpse_DavePillar1	128x128
+Corpse_DavePillar2	128x128
+Corpse_DavePillar3	128x128
+Corpse_DavePillar4	128x128
+Corpse_DaveStone1	64x64
+Corpse_DaveStone2	64x64
+Corpse_DaveStone3	64x64
+Corpse_Elite14_1	32x32
+Corpse_Elite14_2	32x32
+Corpse_Elite14_3	32x32
+Corpse_EndlessUnit1	64x64
+Corpse_EndlessUnit2	64x64
+Corpse_EndlessUnit3	64x64
+Corpse_Ghost1	32x32
+Corpse_Ghost2	32x32
+Corpse_Ghost3	32x32
+Corpse_Glass1	64x64
+Corpse_Glass2	64x64
+Corpse_Glass3	64x64
+Corpse_Jar1	32x32
+Corpse_Jar2	64x64
+Corpse_Jar3	64x64
+Corpse_Leaf1	32x32
+Corpse_Meat1	32x32
+Corpse_Meat2	32x32
+Corpse_Meat3	32x32
+Corpse_SeaWeed1	32x32
+Corpse_SeaWeed2	32x32
+Corpse_SeaWeed3	32x32
+Corpse_Sword1	64x64
+Corpse_Sword2	64x32
+Corpse_Sword3	64x64
+Corpse_Vessel1	64x64
+Corpse_Vessel2	64x32
+Corpse_Vessel3	64x64
+Corpse_Wood1	64x64
+Corpse_Wood2	64x32
+Corpse_Wood3	64x64
+Corpse_WoodenBox1	64x64
+Corpse_WoodenBox2	64x32
+Corpse_WoodenBox3	64x64
+CrystalNoise_Noise_Maker_Crystal_new	2048x2048
+Curse_ShackleBall	128x128
+Default-ParticleSystem	64x64
+DropBomb	512x512
+DropBomb_Fire	512x512
+DropBomb_Frozen	512x512
+DropBomb_Mucus	512x512
+DropBomb_Thunder	512x512
+DropBomb_Venom	512x512
+DropBomb_Void	512x512
+EF_BonusTakeDamage_Dots	512x512
+EF_BonusTakeDamage_Dots H	512x512
+EF_Frozen_Dots	512x512
+EF_ReverseMove_Dots	512x512
+EndlessForbiddenHeal	1254x1254
+ExplosionRobot	256x256
+Fire_Attack	256x128
+Frozen_Attack	256x128
+FuseFrameFire	256x2048
+FuseFrameFrozen	256x2048
+FuseFrameMucus	256x2048
+FuseFramePlayer	256x2048
+FuseFrameThunder	256x2048
+FuseFrameVenom	256x2048
+FuseFrameVoid	256x2048
+FuseUnitTileVoid_Idle	512x256
+FuseUnitTileVoid_Open	512x2048
+FuseUnitTile_Idle_Fire	512x256
+FuseUnitTile_Idle_Fire	512x256
+FuseUnitTile_Idle_Frozen	512x256
+FuseUnitTile_Idle_Mucus	512x256
+FuseUnitTile_Idle_Player	512x256
+FuseUnitTile_Idle_Thunder	512x256
+FuseUnitTile_Idle_Venom	512x256
+FuseUnitTile_Loop_Fire	512x768
+FuseUnitTile_Loop_Fire	512x1024
+FuseUnitTile_Loop_Frozen	512x768
+FuseUnitTile_Loop_Mucus	512x768
+FuseUnitTile_Loop_Player	512x768
+FuseUnitTile_Loop_Thunder	512x768
+FuseUnitTile_Loop_Venom	512x768
+FuseUnitTile_Open_Fire	512x2048
+FuseUnitTile_Open_Fire	512x2048
+FuseUnitTile_Open_Frozen	512x2048
+FuseUnitTile_Open_Mucus	512x2048
+FuseUnitTile_Open_Player	512x2048
+FuseUnitTile_Open_Thunder	512x2048
+FuseUnitTile_Open_Venom	512x2048
+Gear	128x128
+Glow_001	512x512
+Glow_001	512x512
+Glow_001	512x512
+Gradient20	512x512
+Gradient8	32x512
+GroundMark	256x128
+HarpoonChain	128x128
+HarpoonsTip	128x128
+HarpoonsTip_Fire	128x128
+HarpoonsTip_Lightning	128x128
+HarpoonsTip_Mucus	128x128
+HarpoonsTip_Venom	128x128
+HarpoonsTip_Void	128x128
+HitBlood_H	768x768
+Hit_Blood	768x768
+HoverOrbFixedBase	512x263
+HoverOrbFixedBaseRear	512x263
+Impact_006	256x256
+ItemBase Christmas	256x256
+ItemBase Default	256x256
+ItemBase Halloween	256x256
+ItemBase Spring	256x256
+ItemBase Summer	256x256
+ItemBaseWild	128x128
+MainRune	128x128
+MainRuneVoid	128x128
+Missile	540x549
+Monster301	512x512
+Monster301_遮罩	512x512
+Monster302_1	512x512
+Monster302_1遮罩	512x512
+Monster302_2	512x512
+Monster302_2_遮罩	512x512
+Monster303	512x512
+Monster303_1	512x512
+Monster304 1	256x256
+Monster304 2	512x512
+Monster304 fire	256x256
+Monster305	256x256
+Monster305_1	256x256
+Monster305_2	256x256
+Monster305_3	256x256
+Monster306	2048x2048
+Monster306 Glow	2048x2048
+Monster307	512x512
+Monster309 shadow	256x256
+Monster309 track	256x256
+Monster309_2	512x512
+Monster309_2_遮罩	512x512
+Monster310_1	512x512
+Monster310_1_遮罩	512x512
+Monster310_2	512x512
+Monster310_2_遮罩	512x512
+Monster311 1	512x512
+Monster311 2	512x512
+Monster311_1_遮罩	256x256
+Monster311_2_遮罩	256x256
+Monster312	256x256
+Monster312_2	256x256
+Monster312_2 bulletWarning	256x256
+Monster313_1	256x256
+Monster313_2	256x256
+Monster313_3	256x256
+Monster313_4	256x256
+Monster313_遮罩	256x256
+Monster314	256x256
+Monster314_1	256x256
+Monster314_2	256x256
+Monster314_3	256x256
+Monster315	512x512
+Monster315ShieldEffect	256x256
+Monster315_1	1024x512
+Monster315_GlowMask	512x512
+Monster316Buff	256x256
+Monster316_1	1280x512
+Monster316_2	256x128
+Monster316_2 1	256x128
+Monster317	512x512
+Monster317_Glow	256x256
+Monster317_RotorFlipbook	768x768
+Monster317_遮罩	512x512
+Monster319	256x256
+Monster319 ball	256x256
+Monster31_TentacleLong	1024x128
+Monster320	256x256
+Monster320 glow	256x256
+Monster326	256x256
+Monster326_tail	256x256
+Monster326_tail 1	256x256
+Monster326_tail 2	256x256
+Monster327 shadow	256x256
+Monster328	512x512
+Monster328_履带	512x512
+Monster328_遮罩	512x512
+Monster329	1024x256
+Monster332	512x512
+Monster332_遮罩	512x512
+Monster333-open-3x3-2048	2048x2048
+Monster333_Core	128x128
+Monster334_Core_128	128x128
+Monster51_1_Spear	128x384
+Monster51_1_Spear shadow	128x384
+Monster51_1_Spear_H	128x384
+Monster51_1_Spear_P	128x384
+MonsterBorn	256x256
+MoreInOne Christmas	256x256
+MoreInOne Default	256x256
+MoreInOne Halloween	256x256
+MoreInOne Spring	256x256
+MoreInOne Summer	256x256
+MoreInOne_Outline Default	256x256
+MoreInOne_Outline Halloween	256x256
+MoreInOne_Outline Sheng	256x256
+MoreInOne_Outline Spring	256x256
+MoreInOne_Outline Summer	256x256
+MoreInOne_Symbol Christmas	256x256
+MoreInOne_Symbol Default	256x256
+MoreInOne_Symbol Halloween	256x256
+MoreInOne_Symbol Spring	256x256
+MoreInOne_Symbol Summer	256x256
+Mucus_Attack	256x128
+Noise28	1024x1024
+Noise43	1024x1024
+Normal_Idle_Fire	256x1024
+Normal_Idle_Fire	256x1280
+Normal_Idle_Frozen	256x1280
+Normal_Idle_Mucus	256x1280
+Normal_Idle_Player	256x1280
+Normal_Idle_Thunder	256x1280
+Normal_Idle_Venom	256x1280
+Normal_Loop_Fire	256x768
+Normal_Loop_Fire	256x1024
+Normal_Loop_Frozen	256x768
+Normal_Loop_Mucus	256x768
+Normal_Loop_Player	256x768
+Normal_Loop_Thunder	256x768
+Normal_Loop_Venom	256x768
+Normal_Open_Fire	256x2048
+Normal_Open_Fire	256x2048
+Normal_Open_Frozen	256x2048
+Normal_Open_Mucus	256x2048
+Normal_Open_Player	256x2048
+Normal_Open_Thunder	256x2048
+Normal_Open_Venom	256x2048
+OnMove_Trigger	1024x1024
+OnOverSplit_Trigger	1024x1024
+OnOver_Trigger	1024x1024
+PearlyRainbowNoise	1024x1024
+RavenBombTrace	256x256
+RavenDropBomb	512x256
+RavenDropBomb_Fire	512x256
+RavenDropBomb_Frozen	512x256
+RavenDropBomb_Monster	512x256
+RavenDropBomb_Mucus	512x256
+RavenDropBomb_Thunder	512x256
+RavenDropBomb_Venom	512x256
+RavenDropBomb_Void	512x256
+Rebound_10231_Hit_Monster	1024x1024
+Rebound_10231_Hit_Monster 1	1024x1024
+Rebound_10231_Shoot_Fire	1024x1024
+Rebound_10231_Shoot_Frozen	1024x1024
+Rebound_10231_Shoot_Mucus	1024x1024
+Rebound_10231_Shoot_Player	1024x1024
+Rebound_10231_Shoot_Thunder	1024x1024
+Rebound_10231_Shoot_Venom	1024x1024
+Rebound_10231_Shoot_Void	1024x1024
+RelicBanMachine	256x256
+RelicBanMachineBroken	256x256
+RelicBanMachineShadow	256x256
+Relic_FollowGhostFace	32x32
+Relic_FollowGhostFaceH	32x32
+Relic_HoverOrb	256x256
+Relic_HoverOrb_ManaDamage	448x448
+Relic_HoverOrb_ManaDamageStyleMask	448x448
+Relic_HoverOrb_ManaGlowMask	256x256
+Relic_HoverOrb_Super	256x256
+Relic_HoverOrb_SuperGlassMask	256x256
+Relic_HoverOrb_SuperSpikeMask	448x448
+Relic_HoverOrb_Super_Unpowered	256x256
+Relic_HoverOrb_Unpowered	256x256
+Relic_SaintSwordHit_40Fps	512x512
+Relic_ShowUnitHP_Text_Slash	32x64
+Relic_SoulboneVulnerability	256x256
+Relic_SpellBlocker_Block	128x128
+Reroll Christmas	256x256
+Reroll Default	256x256
+Reroll Halloween	256x256
+Reroll Spring	256x256
+Reroll Summer	256x256
+Reroll_Broken Christmas	256x256
+Reroll_Broken Default	256x256
+Reroll_Broken Halloween	256x256
+Reroll_Broken Spring	256x256
+Reroll_Broken Summer	256x256
+Reroll_light Default	256x256
+Reroll_light Halloween	256x256
+Ring	256x256
+Ring	256x256
+RocketBody	512x512
+RocketBody	512x512
+RocketBodyVoid	512x512
+RuneBarFullColor	512x128
+RuneBarShort1	512x128
+SG_Spell1007_Twirl	256x256
+SO10_Normal Christmas	256x256
+SO10_Normal Default	256x256
+SO10_Normal Halloween	256x256
+SO10_Normal Spring	256x256
+SO10_Normal Summer	256x256
+SO10_Used Christmas	256x256
+SO10_Used Default	256x256
+SO10_Used Halloween	256x256
+SO10_Used Spring	256x256
+SO10_Used Summer	256x256
+SO12_1 Christmas	512x256
+SO12_1 Default	512x256
+SO12_1 Halloween	512x256
+SO12_1 Spring	512x256
+SO12_1 Summer	512x256
+SO12_2	512x512
+SO14	128x128
+SO16_T22_Big	512x512
+SO16_T22_Small	256x256
+SO16_T6_Big	512x512
+SO16_T6_Small	512x512
+SO17_Statue	256x256
+SO18	256x256
+SO18_Outline	256x256
+SO18_Used	256x256
+SO1901_1	256x512
+SO1901_1_Lava	256x128
+SO1901_2	256x512
+SO1901_2_Lava	256x128
+SO1901_3	256x512
+SO1901_3_Lava	512x256
+SO1901_4	256x256
+SO1901_4_Lava	256x128
+SO1902_1	256x256
+SO1902_2	256x256
+SO1902_3	256x256
+SO1902_4	256x128
+SO1902_5	128x128
+SO1902_6	256x128
+SO1902_H4	256x128
+SO1902_H5	128x128
+SO1902_H6	256x128
+SO1903	256x512
+SO1903_Lava	512x256
+SO2	512x512
+SO2001_1	256x512
+SO2001_1_Lava	256x128
+SO2001_2	256x512
+SO2001_2_Lava	256x256
+SO2001_3	256x512
+SO2001_3_Lava	512x256
+SO2001_4	256x256
+SO2001_4_Lava	256x128
+SO2002_1	256x256
+SO2002_2	256x256
+SO2002_3	256x256
+SO2002_4	256x128
+SO2002_5	128x128
+SO2002_6	256x128
+SO2003_1	256x512
+SO2003_1_Lava	512x256
+SO21	512x512
+SO21_Broken	512x512
+SO21_shadow	512x512
+SO2221_1 Default	256x256
+SO2221_1 Halloween	256x256
+SO2221_1 Spring	256x256
+SO2221_2 Default	256x256
+SO2221_2 Halloween	256x256
+SO2221_2 Spring	256x256
+SO2221_3 Default	256x256
+SO2221_3 Halloween	256x256
+SO2221_3 Spring	256x256
+SO23_11_1	256x256
+SO23_11_2	256x256
+SO23_11_3	256x256
+SO23_11_4	256x256
+SO23_11_5	256x256
+SO23_11_6	256x256
+SO23_12_1	256x256
+SO23_12_2	256x128
+SO23_12_3	256x128
+SO23_12_4	256x128
+SO23_1_1	128x128
+SO23_1_2	128x128
+SO23_1_3	128x128
+SO23_1_4	128x128
+SO23_2_1	512x256
+SO23_2_2	512x256
+SO23_2_3	512x256
+SO23_3_1	128x128
+SO23_3_2	128x128
+SO23_3_3	128x128
+SO23_3_4	128x128
+SO23_4_1	384x256
+SO23_4_2	384x256
+SO23_4_3	384x256
+SO26_T8Tile1_Large 1	2048x2048
+SO26_T8Tile1_Medium 1	1024x1024
+SO26_T8Tile1_Medium 2	1024x1024
+SO26_T8Tile1_Medium 3	1024x1024
+SO26_T8Tile1_Small 1	1024x1024
+SO26_T8Tile1_Small 2	1024x1024
+SO26_T8Tile1_Small 3	1024x1024
+SO27_T9Tile1 1	512x512
+SO27_T9Tile1 2	512x512
+SO27_T9Tile1 3	512x512
+SO3116 1	256x512
+SO3116 2	64x512
+SO3116 3	128x512
+SO3118 1	256x512
+SO3118 2	512x512
+SO3118 3	128x512
+SO39_D 1	256x256
+SO39_D 1_H	256x256
+SO39_DR 1	256x256
+SO39_DR 1_H	256x256
+SO39_DR 2	256x256
+SO39_DR 2_H	256x256
+SO39_DR 3	256x256
+SO39_DR 3_H	256x256
+SO39_DR 4	256x256
+SO39_DR 4_H	256x256
+SO39_L 1	256x256
+SO39_L 1_H	256x256
+SO39_L 2	256x256
+SO39_L 2_H	256x256
+SO39_L 3	256x256
+SO39_L 3_H	256x256
+SO39_U 1	256x256
+SO39_U 1_H	256x256
+SO39_U 2	256x256
+SO39_U 2_H	256x256
+SO39_UR 1	256x256
+SO39_UR 1_H	256x256
+SO39_UR 2	256x256
+SO39_UR 2_H	256x256
+SO39_UR 3	256x256
+SO39_UR 3_H	256x256
+SO3_4_1 1	768x256
+SO3_Table	768x256
+SO41_1	256x256
+SO41_1	512x512
+SO41_1 H	512x512
+SO41_11	256x256
+SO41_11_Lava	256x256
+SO41_12	256x512
+SO41_12_Lava	256x256
+SO41_13	256x256
+SO41_13_Lava	256x256
+SO41_1_Lava	256x256
+SO41_1_Lava	512x512
+SO41_1_Lava H	512x512
+SO41_2	256x256
+SO41_2	512x512
+SO41_2 H	512x512
+SO41_2_Lava	256x128
+SO41_2_Lava	512x512
+SO41_2_Lava H	512x512
+SO41_3	256x256
+SO41_3	512x512
+SO41_3 H	512x512
+SO41_3_Lava	256x128
+SO41_3_Lava	512x512
+SO41_3_Lava H	512x512
+SO41_4	256x256
+SO41_4	512x512
+SO41_4 H	512x512
+SO41_4_Lava	256x256
+SO41_4_Lava	512x512
+SO41_4_Lava H	512x512
+SO41_5	256x256
+SO41_5	512x512
+SO41_5 H	512x512
+SO41_5_Lava	256x256
+SO41_5_Lava	512x512
+SO41_5_Lava H	512x512
+SO41_6	256x256
+SO41_6	512x512
+SO41_6 H	512x512
+SO41_6_Lava	256x256
+SO41_6_Lava	512x512
+SO41_6_Lava H	512x512
+SO41_7	256x256
+SO41_7_Lava	256x256
+SO46_Floor_Chapter1	1024x512
+SO46_Floor_Chapter2	1024x512
+SO46_Floor_Chapter3	1024x512
+SO46_Floor_Chapter4	1024x512
+SO46_Floor_Chapter5	1024x512
+SO46_Frame_Chapter1	1024x512
+SO46_Frame_Chapter2	1024x512
+SO46_Frame_Chapter3	1024x512
+SO46_Frame_Chapter4	1024x512
+SO46_Frame_Chapter5	1024x512
+SO46_Sound	128x128
+SO46_SuShi	256x256
+SO46_Table_Chapter1	1024x256
+SO46_Table_Chapter2	1024x256
+SO46_Table_Chapter3	1024x256
+SO46_Table_Chapter4	1024x256
+SO46_Table_Chapter5	1024x256
+SO48_Access	1024x256
+SO48_Ground	4096x2048
+SO48_Rock1	128x128
+SO48_Rock2	256x64
+SO4_1_Close Christmas	128x128
+SO4_1_Close Default	128x128
+SO4_1_Close Halloween	128x128
+SO4_1_Close Summer	128x128
+SO4_1_Open Christmas	128x128
+SO4_1_Open Default	128x128
+SO4_1_Open Halloween	128x128
+SO4_1_Open Summer	128x128
+SO4_2_Close Christmas	128x128
+SO4_2_Close Default	128x128
+SO4_2_Close Halloween	128x128
+SO4_2_Close Summer	128x128
+SO4_2_Open Christmas	128x128
+SO4_2_Open Default	128x128
+SO4_2_Open Halloween	128x128
+SO4_2_Open Summer	128x128
+SO4_3_Close Christmas	128x128
+SO4_3_Close Default	128x128
+SO4_3_Close Halloween	128x128
+SO4_3_Close Summer	128x128
+SO4_3_Open Christmas	128x128
+SO4_3_Open Default	128x128
+SO4_3_Open Halloween	128x128
+SO4_3_Open Summer	128x128
+SO4_4_Close Christmas	128x128
+SO4_4_Close Default	128x128
+SO4_4_Close Halloween	128x128
+SO4_4_Close Summer	128x128
+SO4_4_Open Christmas	128x128
+SO4_4_Open Default	128x128
+SO4_4_Open Halloween	128x128
+SO4_4_Open Summer	128x128
+SO4_Shadow	256x128
+SO4_Shadow Summer	256x128
+SO51_地面纹理1	325x138
+SO51_地面纹理2	512x512
+SO51_地面纹理3	512x512
+SO51_地面纹理4	256x256
+SO51_地面纹理5	256x256
+SO51_地面纹理6	256x256
+SO51_碎裂地面1	512x512
+SO51_碎裂地面2	512x512
+SO51_碎裂地面3	512x512
+SO51_碎裂地面4	512x512
+SO8_T22_1	512x512
+SO8_T22_2	512x512
+SO8_T6_1	512x512
+SO8_T6_2	512x512
+ShadowCircle	128x128
+Shield	256x256
+SpecialObj11	256x512
+SpecialObj11_Shadow	128x128
+SpecialObj24_1	128x128
+SpecialObj24_2	128x128
+SpecialObj24_3	128x128
+SpecialObj24_4	128x128
+SpecialObj24_5	128x128
+SpecialObj25_1	256x256
+SpecialObj25_1_Water	256x256
+SpecialObj25_2	256x256
+SpecialObj25_2_Water	128x128
+SpecialObj25_3	256x256
+SpecialObj25_3_Water	256x128
+SpecialObj25_4	256x256
+SpecialObj25_4_Water	128x128
+Spell1Hit	512x512
+Spell1Hit	512x512
+Spell9038_back	128x128
+Spell9038_front	128x128
+Spell9039_1	256x128
+SpellRing	512x512
+SpellShine	512x512
+Spell_1001_Thunder	512x512
+Spell_Rebound	384x384
+Star	128x128
+Star_003	512x512
+Stone_Down 1	512x256
+Stone_Down 10	512x512
+Stone_Down 11	256x256
+Stone_Down 2	512x256
+Stone_Down 3	512x256
+Stone_Down 4	256x256
+Stone_Down 5	512x256
+Stone_Down 6	512x512
+Stone_Down 7	512x256
+Stone_Down 8	256x256
+Stone_Down 9	512x512
+Stone_Left 1	512x512
+Stone_Left 10	256x256
+Stone_Left 11	256x256
+Stone_Left 12	256x256
+Stone_Left 13	256x256
+Stone_Left 14	256x256
+Stone_Left 15	256x256
+Stone_Left 2	512x512
+Stone_Left 3	512x512
+Stone_Left 4	256x256
+Stone_Left 5	256x256
+Stone_Left 6	256x512
+Stone_Left 7	256x512
+Stone_Left 8	256x256
+Stone_Left 9	256x256
+Stone_Right 1	512x512
+Stone_Right 10	256x256
+Stone_Right 11	256x256
+Stone_Right 2	256x256
+Stone_Right 3	512x512
+Stone_Right 4	256x256
+Stone_Right 5	256x256
+Stone_Right 6	256x256
+Stone_Right 7	256x256
+Stone_Right 8	256x256
+Stone_Right 9	256x256
+Stone_Up 1	256x256
+Stone_Up 2	512x256
+Stone_Up 3	512x256
+Stone_Up 4	768x512
+Stone_Up 5	256x256
+Stone_Up 6	256x256
+Stone_Up 7	512x512
+Stone_Up 8	512x256
+Stone_Up 9	512x512
+T0_AccessLR	256x256
+T0_AccessLR_NotNeedKey	256x256
+T0_AccessUD 1	146x116
+T0_AccessUD 2	146x116
+T0_AccessUD 3	146x116
+T0_AccessUD 4	146x116
+T0_BoundaryDetail 1	64x512
+T0_BoundaryDetail 2	64x512
+T0_BoundaryDetail 3	64x512
+T0_BoundaryDetail 4	64x512
+T0_BoundaryDetail 5	64x512
+T0_BoundaryDetail 6	64x512
+T0_BoundaryDetail 7	64x512
+T0_BoundaryDetail 8	64x512
+T0_Boundary_AO_LUR 1	256x256
+T0_Boundary_AO_LUR 2	256x256
+T0_Boundary_AO_LUR 3	128x256
+T0_Boundary_AO_LUR 4	128x256
+T0_Boundary_AO_LUR 5	128x256
+T0_Boundary_AO_RD 1	256x256
+T0_Boundary_AO_RD 2	256x256
+T0_Boundary_AO_RDL 1	256x256
+T0_Boundary_AO_RDL 2	256x512
+T0_Boundary_AO_RDL 3	128x256
+T0_Boundary_AO_RDL 4	256x512
+T0_Boundary_AO_UR 1	256x256
+T0_Boundary_AO_UR 2	256x256
+T0_Boundary_AO_URD 1	256x256
+T0_Boundary_AO_URD 2	256x256
+T0_Boundary_AO_URD 3	256x128
+T0_Boundary_AO_URD 4	256x128
+T0_Boundary_AO_URD 5	256x128
+T0_Boundary_Wall_Corner_RD 1	256x512
+T0_Boundary_Wall_Corner_RD_Short 1	256x512
+T0_Boundary_Wall_Corner_UR 1	256x512
+T0_Boundary_Wall_LUR 1	128x512
+T0_Boundary_Wall_LUR 2	128x512
+T0_Boundary_Wall_LUR 3	128x512
+T0_Boundary_Wall_LUR_Short 1	128x512
+T0_Boundary_Wall_RD 1	256x256
+T0_Boundary_Wall_RDL 1	128x256
+T0_Boundary_Wall_RDL 2	128x256
+T0_Boundary_Wall_RDL 3	128x256
+T0_Boundary_Wall_UR 1	256x512
+T0_Boundary_Wall_UR 2	256x512
+T0_Boundary_Wall_URAndCorner	256x512
+T0_Boundary_Wall_URD 1	256x128
+T0_Boundary_Wall_URD 2	256x128
+T0_Boundary_Wall_URD 3	256x128
+T0_Boundary_Wall_UR_Short 1	256x512
+T0_Detail_Corner_RD 1	128x256
+T0_Detail_Corner_RD 2	128x256
+T0_Detail_Corner_RD 3	128x256
+T0_Detail_Corner_RD 4	256x256
+T0_Detail_Corner_RD 5 and UR 1	256x256
+T0_Detail_LUR 1	128x128
+T0_Detail_LUR 2	128x512
+T0_Detail_LUR 3	128x512
+T0_Detail_LUR 4	64x64
+T0_Detail_LUR 5	128x128
+T0_Detail_LUR 6	256x512
+T0_Detail_LUR 7	256x512
+T0_Detail_RDL 1	128x256
+T0_Detail_RDL 2	128x256
+T0_Detail_URD 1	128x128
+T0_Detail_URD 2	256x256
+T0_Door	512x512
+T0_Door2	256x256
+T0_DoorPortal	256x256
+T0_DoorRuined	512x512
+T0_Door_Outline	512x512
+T0_SO1_1	128x128
+T0_SO1_1 Halloween	128x128
+T0_SO1_2	128x128
+T0_SO1_2 Halloween	128x128
+T0_SO1_3	128x128
+T0_SO1_3 Halloween	128x128
+T0_SO8_Corner_RD 1	128x128
+T0_SO8_Corner_RD 2	128x128
+T0_SO8_Corner_RD 3	128x128
+T0_SO8_Corner_UR 1	128x256
+T0_SO8_Corner_UR 2	128x256
+T0_SO8_Corner_UR 3	128x256
+T0_SO8_Corner_URLD	128x128
+T0_SO8_Full 1	128x128
+T0_SO8_Full 2	128x128
+T0_SO8_Full 3	128x128
+T0_SO8_Full 4	128x128
+T0_SO8_LUR 1	128x256
+T0_SO8_LUR 2	128x256
+T0_SO8_LUR 3	128x256
+T0_SO8_Null 1	128x128
+T0_SO8_RD 1	256x256
+T0_SO8_RD 2	256x256
+T0_SO8_RD 3	256x256
+T0_SO8_RDL 1	128x256
+T0_SO8_RDL 2	128x256
+T0_SO8_RDL 3	128x256
+T0_SO8_UR 1	256x256
+T0_SO8_UR 2	256x256
+T0_SO8_UR 3	256x256
+T0_SO8_URD 1	256x128
+T0_SO8_URD 2	256x128
+T0_SO8_URD 3	256x128
+T0_Tile0 1	128x128
+T0_Tile0 2	128x128
+T0_Tile0 3	128x128
+T0_Tile0 4	128x128
+T0_Tile0 5	128x128
+T0_Tile0 6	128x128
+T0_Tile0_Base	128x128
+T0_Tile1 1	256x256
+T0_Tile5_Corner	32x32
+T0_Tile5_D	128x128
+T0_Tile5_DL	128x128
+T0_Tile5_DLU	128x128
+T0_Tile5_Full	128x128
+T0_Tile5_L	128x128
+T0_Tile5_LR	128x128
+T0_Tile5_LU	128x128
+T0_Tile5_LUR	128x128
+T0_Tile5_Null	128x128
+T0_Tile5_R	128x128
+T0_Tile5_RD	128x128
+T0_Tile5_RDL	128x128
+T0_Tile5_U	128x128
+T0_Tile5_UD	128x128
+T0_Tile5_UR	128x128
+T0_Tile5_URD	128x128
+T0_Tile6_Corner	128x128
+T0_Tile6_Full	128x128
+T0_Tile6_LUR	128x128
+T0_Tile6_UR	128x128
+T10_BoundaryDetail_Potion 1	128x1024
+T10_BoundaryDetail_Potion 1 Spring	128x1024
+T10_BoundaryDetail_Potion 2	256x1024
+T10_BoundaryDetail_Potion 2 Spring	256x1024
+T10_BoundaryDetail_Potion 3	128x1024
+T10_BoundaryDetail_Potion 3 Spring	128x1024
+T10_BoundaryDetail_Potion 4	256x1024
+T10_BoundaryDetail_Potion 4 Spring	256x1024
+T10_BoundaryDetail_Potion 5	128x1024
+T10_BoundaryDetail_Potion 5 Spring	128x1024
+T10_BoundaryDetail_Potion 6	128x1024
+T10_BoundaryDetail_Potion 6 Spring	128x1024
+T10_BoundaryDetail_Store 1	128x512
+T10_BoundaryDetail_Store 1 Spring	128x512
+T10_BoundaryDetail_Store 2	128x512
+T10_BoundaryDetail_Store 2 Spring	128x512
+T10_BoundaryDetail_Store 3	128x512
+T10_BoundaryDetail_Store 3 Spring	128x512
+T10_Boundary_AO_LUR 1	128x256
+T10_Boundary_AO_LUR 1	128x256
+T10_Boundary_AO_LUR 1	256x256
+T10_Boundary_AO_LUR 2	128x256
+T10_Boundary_AO_LUR 2	128x256
+T10_Boundary_AO_LUR 2	256x256
+T10_Boundary_AO_LUR 3	128x256
+T10_Boundary_AO_LUR 3	128x256
+T10_Boundary_AO_LUR 3	128x256
+T10_Boundary_AO_RD 1	256x256
+T10_Boundary_AO_RD 1	256x256
+T10_Boundary_AO_RD 1	256x256
+T10_Boundary_AO_RDL 1	128x256
+T10_Boundary_AO_RDL 1	128x256
+T10_Boundary_AO_RDL 1	128x256
+T10_Boundary_AO_RDL 2	128x256
+T10_Boundary_AO_RDL 2	128x256
+T10_Boundary_AO_RDL 2	128x256
+T10_Boundary_AO_RDL 3	128x256
+T10_Boundary_AO_RDL 3	128x256
+T10_Boundary_AO_RDL 3	128x256
+T10_Boundary_AO_UR 1	256x256
+T10_Boundary_AO_UR 1	256x256
+T10_Boundary_AO_UR 1	256x256
+T10_Boundary_AO_URD 1	256x128
+T10_Boundary_AO_URD 1	256x128
+T10_Boundary_AO_URD 1	256x128
+T10_Boundary_AO_URD 2	256x128
+T10_Boundary_AO_URD 2	256x128
+T10_Boundary_AO_URD 2	256x128
+T10_Boundary_AO_URD 3	256x128
+T10_Boundary_AO_URD 3	256x128
+T10_Boundary_AO_URD 3	256x128
+T10_Boundary_Corner_RD	256x512
+T10_Boundary_Corner_RD	256x512
+T10_Boundary_Corner_RD	256x512
+T10_Boundary_Corner_UR	128x256
+T10_Boundary_Corner_UR	128x256
+T10_Boundary_Corner_UR	128x256
+T10_Boundary_LUR1	128x512
+T10_Boundary_LUR1	128x512
+T10_Boundary_LUR1	128x512
+T10_Boundary_LUR2	128x512
+T10_Boundary_LUR2	128x512
+T10_Boundary_LUR2	128x512
+T10_Boundary_LUR3	128x512
+T10_Boundary_LUR3	128x512
+T10_Boundary_LUR3	128x512
+T10_Boundary_RD1	256x256
+T10_Boundary_RD1	256x256
+T10_Boundary_RD1	256x256
+T10_Boundary_RDL1	128x512
+T10_Boundary_RDL1	128x512
+T10_Boundary_RDL1	128x512
+T10_Boundary_UR1	256x512
+T10_Boundary_UR1	256x512
+T10_Boundary_UR1	256x512
+T10_Boundary_URD1	256x128
+T10_Boundary_URD1	256x128
+T10_Boundary_URD1	256x128
+T10_Detail_LUR1	32x64
+T10_Detail_LUR1	128x128
+T10_Detail_LUR2	128x256
+T10_Detail_LUR2	128x256
+T10_Detail_LUR2	256x256
+T10_Detail_LUR3	128x256
+T10_Detail_LUR3	128x512
+T10_Detail_LUR3	128x512
+T10_Detail_LUR4	128x512
+T10_Detail_LUR4	256x512
+T10_Detail_LUR4	256x512
+T10_Detail_LUR5	128x256
+T10_Detail_LUR5	256x128
+T10_Detail_LUR5	512x256
+T10_Detail_RDL1	64x64
+T10_Detail_RDL1	64x64
+T10_Detail_RDL1	64x64
+T10_Detail_RDL2	64x64
+T10_Detail_RDL2	64x64
+T10_Detail_RDL2	64x64
+T10_Detail_URD1	64x128
+T10_Detail_URD1	64x128
+T10_Detail_URD1	128x128
+T10_Detail_URD2	64x64
+T10_Detail_URD2	64x128
+T10_Detail_URD2	64x128
+T10_Door	512x512
+T10_Door	512x512
+T10_Door	512x512
+T10_Door Summer	512x512
+T10_DoorOutline	512x512
+T10_DoorOutline	512x512
+T10_DoorOutline	512x512
+T10_DoorOutline Summer	512x512
+T10_DoorPortal	512x512
+T10_DoorPortal	512x512
+T10_DoorPortal Summer	512x512
+T10_DoorRuined	512x512
+T10_DoorRuined	512x512
+T10_DoorRuined	512x512
+T10_DoorRuined Summer	512x512
+T10_Tile0	512x512
+T10_Tile0	512x512
+T10_Tile0	512x512
+T11_Boundary_AO_LUR 1	128x256
+T11_Boundary_AO_LUR 2	128x256
+T11_Boundary_AO_LUR 3	128x256
+T11_Boundary_AO_LUR 4	128x256
+T11_Boundary_AO_LUR 5	128x256
+T11_Boundary_AO_LUR 6	128x256
+T11_Boundary_AO_LUR 7	128x256
+T11_Boundary_AO_RD 1	256x256
+T11_Boundary_AO_RD 2	256x256
+T11_Boundary_AO_RDL 1	128x256
+T11_Boundary_AO_RDL 2	128x256
+T11_Boundary_AO_RDL 3	128x256
+T11_Boundary_AO_RDL 4	128x256
+T11_Boundary_AO_UR 1	256x256
+T11_Boundary_AO_UR 2	256x256
+T11_Boundary_AO_URD 1	256x128
+T11_Boundary_AO_URD 2	256x128
+T11_Boundary_AO_URD 3	256x128
+T11_Boundary_AO_URD 4	256x128
+T11_Boundary_Wall_Corner_RD 1	256x512
+T11_Boundary_Wall_Corner_UR 1	256x256
+T11_Boundary_Wall_H_Corner_RD	256x512
+T11_Boundary_Wall_H_Corner_UR	256x256
+T11_Boundary_Wall_H_LUR 1	128x512
+T11_Boundary_Wall_H_LUR 2	128x512
+T11_Boundary_Wall_H_LUR 3	128x512
+T11_Boundary_Wall_H_RD 1	256x256
+T11_Boundary_Wall_H_RDL 1	128x256
+T11_Boundary_Wall_H_RDL 2	128x256
+T11_Boundary_Wall_H_RDL 3	128x256
+T11_Boundary_Wall_H_UR 1	192x512
+T11_Boundary_Wall_H_URD 1	256x128
+T11_Boundary_Wall_H_URD 2	256x128
+T11_Boundary_Wall_H_URD 3	256x128
+T11_Boundary_Wall_LUR 1	128x512
+T11_Boundary_Wall_LUR 2	128x512
+T11_Boundary_Wall_LUR 3	128x512
+T11_Boundary_Wall_RD 1	256x256
+T11_Boundary_Wall_RDL 1	128x256
+T11_Boundary_Wall_RDL 2	128x256
+T11_Boundary_Wall_RDL 3	128x256
+T11_Boundary_Wall_UR 1	256x512
+T11_Boundary_Wall_URD 1	256x128
+T11_Boundary_Wall_URD 2	256x128
+T11_Boundary_Wall_URD 3	256x128
+T11_Detail_H_LUR1	128x256
+T11_Detail_H_LUR2	256x256
+T11_Detail_H_LUR3	256x256
+T11_Detail_H_LUR4	256x512
+T11_Detail_H_LUR5	256x512
+T11_Detail_H_RD1	256x256
+T11_Detail_H_RD2	256x256
+T11_Detail_H_RD3	256x512
+T11_Detail_H_RD4	256x256
+T11_Detail_H_RDL1	256x256
+T11_Detail_H_RDL2	256x256
+T11_Detail_H_RDL3	128x256
+T11_Detail_H_RDL4	256x256
+T11_Detail_H_UR1	256x512
+T11_Detail_H_UR2	256x512
+T11_Detail_H_UR3	256x256
+T11_Detail_H_UR4	256x512
+T11_Detail_H_URD1	256x256
+T11_Detail_H_URD2	256x256
+T11_Detail_H_URD3	128x128
+T11_Detail_H_URD4	256x256
+T11_Detail_LUR1	128x256
+T11_Detail_LUR2	256x256
+T11_Detail_LUR3	256x256
+T11_Detail_LUR4	256x512
+T11_Detail_LUR5	256x512
+T11_Detail_RD1	256x256
+T11_Detail_RD2	256x256
+T11_Detail_RD3	256x512
+T11_Detail_RD4	256x256
+T11_Detail_RDL1	256x256
+T11_Detail_RDL2	256x256
+T11_Detail_RDL3	128x256
+T11_Detail_RDL4	256x256
+T11_Detail_UR1	256x512
+T11_Detail_UR2	256x512
+T11_Detail_UR3	256x256
+T11_Detail_UR4	256x512
+T11_Detail_URD1	256x256
+T11_Detail_URD2	256x256
+T11_Detail_URD3	128x128
+T11_Detail_URD4	256x256
+T11_DoorPortal	256x256
+T11_Door_Outline	512x512
+T11_Tile0_H	1024x1024
+T12_DoorOutline	256x256
+T12_DoorOutline_H	256x256
+T12_DoorPortal	512x512
+T12_Tile0_Fill	1024x1024
+T12_Tile5_All	1024x1024
+T12_Tile5_Corner_DL	256x256
+T12_Tile5_Corner_LU	256x256
+T12_Tile5_Corner_RD	256x256
+T12_Tile5_Corner_UR	256x256
+T12_Tile5_DL	256x256
+T12_Tile5_DLU	256x256
+T12_Tile5_H_Corner_DL	256x256
+T12_Tile5_H_Corner_LU	256x256
+T12_Tile5_H_Corner_RD	256x256
+T12_Tile5_H_Corner_UR	256x256
+T12_Tile5_H_DL	256x256
+T12_Tile5_H_DLU	256x256
+T12_Tile5_H_FullALL	1024x1024
+T12_Tile5_H_LU	256x256
+T12_Tile5_H_LUR	256x256
+T12_Tile5_H_RD	256x256
+T12_Tile5_H_RDL	256x256
+T12_Tile5_H_UR	256x256
+T12_Tile5_H_URD	256x256
+T12_Tile5_LU	256x256
+T12_Tile5_LUR	256x256
+T12_Tile5_RD	256x256
+T12_Tile5_RDL	256x256
+T12_Tile5_UR	256x256
+T12_Tile5_URD	256x256
+T13_Boundary_Grass_UR 1	256x256
+T13_Boundary_Grass_URD 1	256x256
+T13_Boundary_Grass_URD 2	256x256
+T13_Boundary_Grass_URD 3	256x256
+T13_Boundary_Grass_URD 4	256x256
+T13_Boundary_Grass_URD 5	256x256
+T13_Boundary_WallLow_LUR	256x512
+T13_Boundary_WallLow_UR	256x512
+T13_Boundary_Wall_Corner_RD 1	256x384
+T13_Boundary_Wall_Corner_UR 1	256x256
+T13_Boundary_Wall_LUR 1	512x512
+T13_Boundary_Wall_LUR 2	256x512
+T13_Boundary_Wall_LUR 3	256x512
+T13_Boundary_Wall_RD 1	256x384
+T13_Boundary_Wall_RDL 1	256x512
+T13_Boundary_Wall_RDL 2	256x512
+T13_Boundary_Wall_RDL 3	256x512
+T13_Boundary_Wall_UR 1	256x384
+T13_Boundary_Wall_URD 1	256x256
+T13_Boundary_Wall_URD 2	512x256
+T13_Boundary_Wall_URD 3	384x256
+T15_AccessLR_1	512x512
+T15_AccessLR_1_H	512x512
+T15_AccessTip	32x32
+T15_AccessUD_1	256x256
+T15_AccessUD_1_H	256x256
+T15_AccessUD_2	256x256
+T15_AccessUD_2_H	256x256
+T15_AccessUD_3	256x256
+T15_AccessUD_3_H	256x256
+T15_AccessUD_4	256x256
+T15_AccessUD_4_H	256x256
+T15_AccessUD_5	256x256
+T15_AccessUD_5_H	256x256
+T15_AccessUD_6	256x256
+T15_AccessUD_6_H	256x256
+T15_AccessUD_7	256x256
+T15_AccessUD_7_H	256x256
+T15_AccessUD_8	256x256
+T15_AccessUD_8_H	256x256
+T16_AccessLR	512x512
+T16_AccessLR_NotNeedKey	512x512
+T16_Boundary_AO_LUR 1	256x256
+T16_Boundary_AO_LUR 2	256x256
+T16_Boundary_AO_LUR 3	128x256
+T16_Boundary_AO_LUR 4	128x256
+T16_Boundary_AO_LUR 5	128x256
+T16_Boundary_AO_RD 1	256x256
+T16_Boundary_AO_RD 2	256x256
+T16_Boundary_AO_RDL 1	256x256
+T16_Boundary_AO_RDL 2	256x512
+T16_Boundary_AO_RDL 3	128x256
+T16_Boundary_AO_RDL 4	128x256
+T16_Boundary_AO_UR 1	256x256
+T16_Boundary_AO_UR 2	256x256
+T16_Boundary_AO_URD 1	256x256
+T16_Boundary_AO_URD 2	256x256
+T16_Boundary_AO_URD 3	256x128
+T16_Boundary_AO_URD 4	256x128
+T16_Boundary_Wall_Corner_RD 1	256x512
+T16_Boundary_Wall_Corner_RD_Short 1	256x512
+T16_Boundary_Wall_Corner_UR 1	256x256
+T16_Boundary_Wall_LUR 1	128x512
+T16_Boundary_Wall_LUR 2	128x512
+T16_Boundary_Wall_LUR 3	128x512
+T16_Boundary_Wall_LUR_Short 1	128x512
+T16_Boundary_Wall_RD 1	256x256
+T16_Boundary_Wall_RDL 1	128x256
+T16_Boundary_Wall_RDL 2	128x256
+T16_Boundary_Wall_RDL 3	128x256
+T16_Boundary_Wall_UR 1	256x512
+T16_Boundary_Wall_URD 1	256x128
+T16_Boundary_Wall_URD 2	256x128
+T16_Boundary_Wall_URD 3	256x128
+T16_Boundary_Wall_UR_Short 1	256x512
+T16_Detail_Corner_RD1	256x512
+T16_Detail_Corner_RD2	256x512
+T16_Detail_Corner_RD3	256x512
+T16_Detail_Corner_RD4	256x512
+T16_Detail_LUR1	128x256
+T16_Detail_LUR2	256x256
+T16_Detail_LUR3	256x512
+T16_Detail_LUR4	256x256
+T16_Detail_LUR5	256x256
+T16_Detail_RDL1	256x256
+T16_Detail_RDL2	256x256
+T16_Detail_RDL3	128x128
+T16_Detail_RDL4	256x256
+T16_Detail_URD1	256x256
+T16_Detail_URD2	256x256
+T16_Door	512x512
+T16_Door2	256x256
+T16_DoorPortal	256x256
+T16_DoorRuined	512x512
+T16_Door_Outline	512x512
+T16_SO8_Corner_RD 1	128x128
+T16_SO8_Corner_RD 2	128x128
+T16_SO8_Corner_RD 3	128x128
+T16_SO8_Corner_UR 1	128x256
+T16_SO8_Corner_UR 2	128x256
+T16_SO8_Corner_UR 3	128x256
+T16_SO8_Corner_URLD 1	128x128
+T16_SO8_Full 1	128x128
+T16_SO8_Full 2	128x128
+T16_SO8_Full 3	128x128
+T16_SO8_Full 4	128x128
+T16_SO8_LUR 1	128x256
+T16_SO8_LUR 2	128x256
+T16_SO8_LUR 3	128x256
+T16_SO8_LUR 4	128x256
+T16_SO8_RD 1	256x256
+T16_SO8_RD 2	256x256
+T16_SO8_RD 3	256x256
+T16_SO8_RDL 1	128x256
+T16_SO8_RDL 2	128x256
+T16_SO8_RDL 3	128x256
+T16_SO8_UR 1	256x256
+T16_SO8_UR 2	256x256
+T16_SO8_URD 1	256x128
+T16_SO8_URD 2	256x128
+T16_SO8_URD 3	256x128
+T16_Tile0	1024x1024
+T16_Tile1	1024x1024
+T16_Tile1_D1	128x128
+T16_Tile1_D2	128x128
+T16_Tile1_DL1	128x128
+T16_Tile1_DL2	128x128
+T16_Tile1_DLU1	128x128
+T16_Tile1_DLU2	128x128
+T16_Tile1_DLU3	128x128
+T16_Tile1_Full	128x128
+T16_Tile1_L1	128x128
+T16_Tile1_L2	128x128
+T16_Tile1_LR1	128x128
+T16_Tile1_LR2	128x128
+T16_Tile1_LU1	128x128
+T16_Tile1_LU2	128x128
+T16_Tile1_LUR1	128x128
+T16_Tile1_LUR2	128x128
+T16_Tile1_LUR3	128x128
+T16_Tile1_NoCorner_UR	128x128
+T16_Tile1_Null	128x128
+T16_Tile1_R1	128x128
+T16_Tile1_R2	128x128
+T16_Tile1_RD1	128x128
+T16_Tile1_RD2	128x128
+T16_Tile1_RDL1	128x128
+T16_Tile1_RDL2	128x128
+T16_Tile1_RDL3	128x128
+T16_Tile1_U1	128x128
+T16_Tile1_U2	128x128
+T16_Tile1_UD1	128x128
+T16_Tile1_UD2	128x128
+T16_Tile1_UR1	128x128
+T16_Tile1_UR2	128x128
+T16_Tile1_URD1	128x128
+T16_Tile1_URD2	128x128
+T16_Tile1_URD3	128x128
+T16_Tile2	1024x1024
+T16_Tile2_Corner	128x128
+T16_Tile2_D1	128x128
+T16_Tile2_D2	128x128
+T16_Tile2_DL1	128x128
+T16_Tile2_DL2	128x128
+T16_Tile2_DLU1	128x128
+T16_Tile2_DLU2	128x128
+T16_Tile2_DLU3	128x128
+T16_Tile2_L1	128x128
+T16_Tile2_L2	128x128
+T16_Tile2_LR1	128x128
+T16_Tile2_LR2	128x128
+T16_Tile2_LU1	128x128
+T16_Tile2_LU2	128x128
+T16_Tile2_LUR1	128x128
+T16_Tile2_LUR2	128x128
+T16_Tile2_LUR3	128x128
+T16_Tile2_NoCorner_UR	128x128
+T16_Tile2_Null	128x128
+T16_Tile2_R1	128x128
+T16_Tile2_R2	128x128
+T16_Tile2_RD1	128x128
+T16_Tile2_RD2	128x128
+T16_Tile2_RDL1	128x128
+T16_Tile2_RDL2	128x128
+T16_Tile2_RDL3	128x128
+T16_Tile2_U1	128x128
+T16_Tile2_U2	128x128
+T16_Tile2_UD1	128x128
+T16_Tile2_UD2	128x128
+T16_Tile2_UR1	128x128
+T16_Tile2_UR2	128x128
+T16_Tile2_URD1	128x128
+T16_Tile2_URD2	128x128
+T16_Tile2_URD3	128x128
+T18_AccessLR	256x256
+T18_AccessLR_NotNeedKey	256x256
+T18_Boundary_AO_LUR 1	128x256
+T18_Boundary_AO_RD 1	256x256
+T18_Boundary_AO_RDL 1	256x256
+T18_Boundary_AO_UR 1	256x256
+T18_Boundary_AO_URD 1	256x128
+T18_Boundary_Wall_Corner_RD 1	256x512
+T18_Boundary_Wall_Corner_RD_Short 1	256x512
+T18_Boundary_Wall_Corner_UR 1	256x512
+T18_Boundary_Wall_LUR 1	128x512
+T18_Boundary_Wall_LUR 2	128x512
+T18_Boundary_Wall_LUR 3	128x512
+T18_Boundary_Wall_LUR_Short 1	128x512
+T18_Boundary_Wall_RD 1	256x512
+T18_Boundary_Wall_RDL 1	128x256
+T18_Boundary_Wall_RDL 2	128x256
+T18_Boundary_Wall_RDL 3	128x256
+T18_Boundary_Wall_UR 1	256x512
+T18_Boundary_Wall_URD 1	256x128
+T18_Boundary_Wall_URD 2	256x128
+T18_Boundary_Wall_URD 3	256x128
+T18_Boundary_Wall_UR_Short 1	256x512
+T18_Detail_Corner_RD 1	128x256
+T18_Detail_Corner_RD 2	128x256
+T18_Detail_Corner_RD 3	128x256
+T18_Detail_LUR 1	128x128
+T18_Detail_LUR 2	128x512
+T18_Detail_LUR 3	256x512
+T18_Detail_LUR 4	128x256
+T18_Detail_LUR 5	256x256
+T18_Detail_LUR 6	256x512
+T18_Detail_LUR 7	256x256
+T18_Detail_URD 1	128x128
+T18_Detail_URD 2	256x256
+T18_Detail_URD 3	256x256
+T18_Door	512x512
+T18_Door2	256x256
+T18_DoorPortal	270x270
+T18_DoorRuined	512x512
+T18_Door_Outline	512x512
+T18_SO1_1	128x128
+T18_SO1_1 Halloween	128x128
+T18_SO1_2	128x128
+T18_SO1_2 Halloween	128x128
+T18_SO1_3	128x128
+T18_SO1_3 Halloween	128x128
+T18_SO8_Corner_RD 1	128x128
+T18_SO8_Corner_RD 2	128x128
+T18_SO8_Corner_RD 3	128x128
+T18_SO8_Corner_UR 1	128x256
+T18_SO8_Corner_UR 2	128x256
+T18_SO8_Corner_UR 3	128x256
+T18_SO8_Corner_URLD 1	128x128
+T18_SO8_Full 1	128x128
+T18_SO8_Full 2	128x128
+T18_SO8_Full 3	128x128
+T18_SO8_Full 4	128x128
+T18_SO8_LUR 1	128x256
+T18_SO8_LUR 2	128x256
+T18_SO8_LUR 3	128x256
+T18_SO8_RD 1	256x256
+T18_SO8_RD 2	256x256
+T18_SO8_RD 3	256x256
+T18_SO8_RDL 1	128x256
+T18_SO8_RDL 2	128x256
+T18_SO8_RDL 3	128x256
+T18_SO8_UR 1	256x256
+T18_SO8_UR 2	256x256
+T18_SO8_UR 3	256x256
+T18_SO8_URD 1	256x128
+T18_SO8_URD 2	256x128
+T18_SO8_URD 3	256x128
+T18_Tile0 1	128x128
+T18_Tile0 2	128x128
+T18_Tile0 3	128x128
+T18_Tile0 4	128x128
+T18_Tile0 5	128x128
+T18_Tile0 6	128x128
+T18_Tile0_Base	128x128
+T18_Tile1 1	256x256
+T18_Tile5_Corner_DL	128x128
+T18_Tile5_Corner_LU	128x128
+T18_Tile5_Corner_RD	128x128
+T18_Tile5_Corner_UR	128x128
+T18_Tile5_D	256x256
+T18_Tile5_DL	256x256
+T18_Tile5_DLU	256x256
+T18_Tile5_Full	128x128
+T18_Tile5_L	256x256
+T18_Tile5_LR	256x256
+T18_Tile5_LU	256x256
+T18_Tile5_LUR	256x256
+T18_Tile5_Null	256x256
+T18_Tile5_R	256x256
+T18_Tile5_RD	256x256
+T18_Tile5_RDL	256x256
+T18_Tile5_U	256x256
+T18_Tile5_UD	256x256
+T18_Tile5_UR	256x256
+T18_Tile5_URD	256x256
+T18_Tile6_Corner	128x128
+T18_Tile6_Full	128x128
+T18_Tile6_LUR	128x128
+T18_Tile6_UR	128x128
+T19_AccessLR	256x256
+T19_AccessLR_NotNeedKey	256x256
+T19_Boundary_Cliff_D 1	128x256
+T19_Boundary_Cliff_DCorner	128x256
+T19_Boundary_Lava_Corner_RD	128x128
+T19_Boundary_Lava_Corner_UR	128x256
+T19_Boundary_Lava_Corner_UR2 1	128x64
+T19_Boundary_Lava_Corner_UR2 2	128x64
+T19_Boundary_Lava_Corner_UR2 3	128x64
+T19_Boundary_Lava_RD	128x128
+T19_Boundary_Lava_RDL 1	128x128
+T19_Boundary_Lava_RDL 2	128x128
+T19_Boundary_Lava_RDL 3	128x128
+T19_Boundary_Lava_RDL 4	128x128
+T19_Boundary_Lava_RDL 5	128x128
+T19_Boundary_Lava_UR	128x128
+T19_Boundary_Lava_URD 1	128x128
+T19_Boundary_Lava_URD 2	128x128
+T19_Boundary_Lava_URD 3	128x128
+T19_Boundary_Lava_URD 4	128x128
+T19_Boundary_Lava_URD 5	128x128
+T19_Boundary_Rail_Corner_RD	128x256
+T19_Boundary_Rail_Corner_UR	128x256
+T19_Boundary_Rail_LUR 1	128x256
+T19_Boundary_Rail_LUR 2	128x256
+T19_Boundary_Rail_LUR 3	128x128
+T19_Boundary_Rail_LUR 4	128x256
+T19_Boundary_Rail_RD 1	256x256
+T19_Boundary_Rail_UR 1	256x256
+T19_Boundary_Rail_URD 1	64x128
+T19_Boundary_Rail_URD 2	64x128
+T19_Boundary_Rail_URD 3	64x128
+T19_Boundary_Tile_Corner_RD	128x128
+T19_Boundary_Tile_Corner_UR	128x128
+T19_Boundary_Tile_LUR 1	128x128
+T19_Boundary_Tile_RD	128x128
+T19_Boundary_Tile_RDL 1	128x128
+T19_Boundary_Tile_UR 1	128x128
+T19_Boundary_Tile_URD 1	128x128
+T19_Door	512x512
+T19_DoorPortal	270x270
+T19_DoorRuined	512x512
+T19_Door_Outline	512x512
+T1_Access	128x256
+T1_Access_NotNeedKey	128x256
+T1_Access_Outline	128x256
+T1_Boundary_Cliff_Down 1	128x256
+T1_Boundary_Cliff_Down 2	128x256
+T1_Boundary_Cliff_Down 3	128x256
+T1_Boundary_Cliff_DownCorner	128x256
+T1_Boundary_Lava_Corner_RD	128x128
+T1_Boundary_Lava_Corner_UR	128x256
+T1_Boundary_Lava_Corner_UR2 1	128x64
+T1_Boundary_Lava_Corner_UR2 2	128x64
+T1_Boundary_Lava_Corner_UR2 3	128x64
+T1_Boundary_Lava_RD	128x128
+T1_Boundary_Lava_RDL 1	128x128
+T1_Boundary_Lava_RDL 2	128x128
+T1_Boundary_Lava_RDL 3	128x128
+T1_Boundary_Lava_RDL 4	128x128
+T1_Boundary_Lava_RDL 5	128x128
+T1_Boundary_Lava_UR	128x128
+T1_Boundary_Lava_URD 1	128x128
+T1_Boundary_Lava_URD 2	128x128
+T1_Boundary_Lava_URD 3	128x128
+T1_Boundary_Lava_URD 4	128x128
+T1_Boundary_Lava_URD 5	128x128
+T1_Boundary_Rail_Corner_RD 1	64x128
+T1_Boundary_Rail_Corner_UR 1	64x128
+T1_Boundary_Rail_LUR 1	64x64
+T1_Boundary_Rail_LUR 2	64x64
+T1_Boundary_Rail_LUR 3	64x64
+T1_Boundary_Rail_LUR 4	64x64
+T1_Boundary_Rail_RD 1	128x128
+T1_Boundary_Rail_UR 1	128x128
+T1_Boundary_Rail_URD 1	32x64
+T1_Boundary_Rail_URD 2	32x64
+T1_Boundary_Rail_URD 3	32x64
+T1_Boundary_Tile_Corner_RD	128x128
+T1_Boundary_Tile_Corner_UR	128x128
+T1_Boundary_Tile_LUR 1	128x128
+T1_Boundary_Tile_LUR 2	128x128
+T1_Boundary_Tile_LUR 3	128x128
+T1_Boundary_Tile_RD	128x128
+T1_Boundary_Tile_RDL 1	128x128
+T1_Boundary_Tile_RDL 2	128x128
+T1_Boundary_Tile_RDL 3	128x128
+T1_Boundary_Tile_RDL 4	128x128
+T1_Boundary_Tile_UR 1	128x128
+T1_Boundary_Tile_URD 1	128x128
+T1_Boundary_Tile_URD 2	128x128
+T1_Boundary_Tile_URD 3	128x128
+T1_Door	512x512
+T1_Door2	256x256
+T1_DoorRuined	512x512
+T1_Door_Outline	512x512
+T20_Boundary_AO_D1	256x256
+T20_Boundary_AO_R1	256x256
+T20_Boundary_AO_RD 1	256x256
+T20_Boundary_AO_U1	256x256
+T20_Boundary_AO_UR 1	256x256
+T20_Boundary_Wall_Corner_RD 1	256x512
+T20_Boundary_Wall_Corner_UR 1	128x256
+T20_Boundary_Wall_D 1	128x512
+T20_Boundary_Wall_RD 1	256x256
+T20_Boundary_Wall_U 1	256x512
+T20_Boundary_Wall_UR 1	256x512
+T20_Detail_UR 2	256x512
+T20_Detail_UR 3	256x512
+T21_Door	512x512
+T21_DoorOutline	512x512
+T21_DoorPortal	512x512
+T22_AccessPortal	256x256
+T22_Access_Highlight	256x256
+T22_DoorOutline	256x256
+T22_DoorPortal	256x256
+T22_DoorRuined	256x256
+T22_SO1_1	256x256
+T22_SO1_1 Halloween	256x256
+T22_SO1_2	256x256
+T22_SO1_2 Halloween	256x256
+T22_SO1_3	256x256
+T22_SO1_3 Halloween	256x256
+T23_SO8_Corner_RD 1	128x128
+T23_SO8_Corner_RD 2	128x128
+T23_SO8_Corner_RD 3	128x128
+T23_SO8_Corner_UR 1	128x256
+T23_SO8_Corner_UR 2	128x256
+T23_SO8_Corner_UR 3	128x256
+T23_SO8_Full 1	128x128
+T23_SO8_Full 2	128x128
+T23_SO8_Full 3	128x128
+T23_SO8_Full 4	128x128
+T23_SO8_LUR 1	128x256
+T23_SO8_LUR 2	128x256
+T23_SO8_LUR 3	128x256
+T23_SO8_RD 1	256x256
+T23_SO8_RD 2	256x256
+T23_SO8_RD 3	256x256
+T23_SO8_RDL 1	128x256
+T23_SO8_RDL 2	128x256
+T23_SO8_RDL 3	128x256
+T23_SO8_UR 1	256x256
+T23_SO8_UR 2	256x256
+T23_SO8_UR 3	256x256
+T23_SO8_URD 1	256x128
+T23_SO8_URD 2	256x128
+T23_SO8_URD 3	256x128
+T24_SO8_Corner_RD 1	128x128
+T24_SO8_Corner_RD 2	128x128
+T24_SO8_Corner_RD 3	128x128
+T24_SO8_Corner_UR 1	128x256
+T24_SO8_Corner_UR 2	128x256
+T24_SO8_Corner_UR 3	128x256
+T24_SO8_Full 1	128x128
+T24_SO8_Full 2	128x128
+T24_SO8_Full 3	128x128
+T24_SO8_Full 4	128x128
+T24_SO8_LUR 1	128x256
+T24_SO8_LUR 2	128x256
+T24_SO8_LUR 3	128x256
+T24_SO8_RD 1	256x256
+T24_SO8_RD 2	256x256
+T24_SO8_RD 3	256x256
+T24_SO8_RDL 1	128x256
+T24_SO8_RDL 2	128x256
+T24_SO8_RDL 3	128x256
+T24_SO8_UR 1	256x256
+T24_SO8_UR 2	256x256
+T24_SO8_UR 3	256x256
+T24_SO8_URD 1	256x128
+T24_SO8_URD 2	256x128
+T24_SO8_URD 3	256x128
+T25_SO8_Corner_RD 1	128x128
+T25_SO8_Corner_RD 2	128x128
+T25_SO8_Corner_RD 3	128x128
+T25_SO8_Corner_UR 1	128x256
+T25_SO8_Corner_UR 2	128x256
+T25_SO8_Corner_UR 3	128x256
+T25_SO8_Full 1	128x128
+T25_SO8_Full 2	128x128
+T25_SO8_Full 3	128x128
+T25_SO8_Full 4	128x128
+T25_SO8_LUR 1	128x256
+T25_SO8_LUR 2	128x256
+T25_SO8_LUR 3	128x256
+T25_SO8_RD 1	256x256
+T25_SO8_RD 2	256x256
+T25_SO8_RD 3	256x256
+T25_SO8_RDL 1	128x256
+T25_SO8_RDL 2	128x256
+T25_SO8_RDL 3	128x256
+T25_SO8_UR 1	256x256
+T25_SO8_UR 2	256x256
+T25_SO8_UR 3	256x256
+T25_SO8_URD 1	256x128
+T25_SO8_URD 2	256x128
+T25_SO8_URD 3	256x128
+T26_AccessLR_0	1024x128
+T26_AccessLR_1	1024x128
+T26_AccessLR_10	1024x128
+T26_AccessLR_2	1024x128
+T26_AccessLR_3	1024x128
+T26_AccessLR_4	1024x128
+T26_AccessLR_5	1024x128
+T26_AccessLR_6	1024x128
+T26_AccessLR_7	1024x128
+T26_AccessLR_8	1024x128
+T26_AccessLR_9	1024x128
+T26_AccessU	1024x1024
+T26_Boundary_Wall_Corner_RD 1	512x512
+T26_Boundary_Wall_Corner_UR 1	512x512
+T26_Boundary_Wall_LUR 1	1792x512
+T26_Boundary_Wall_RDL 1	1792x512
+T26_Boundary_Wall_RDL 2	1024x256
+T26_Boundary_Wall_URD 1_0	512x128
+T26_Boundary_Wall_URD 1_1	512x128
+T26_Boundary_Wall_URD 1_10	512x128
+T26_Boundary_Wall_URD 1_2	512x128
+T26_Boundary_Wall_URD 1_3	512x128
+T26_Boundary_Wall_URD 1_4	512x128
+T26_Boundary_Wall_URD 1_5	512x128
+T26_Boundary_Wall_URD 1_6	512x128
+T26_Boundary_Wall_URD 1_7	512x128
+T26_Boundary_Wall_URD 1_8	512x128
+T26_Boundary_Wall_URD 1_9	512x128
+T26_Boundary_Wall_URD 2_0	512x128
+T26_Boundary_Wall_URD 2_1	512x128
+T26_Boundary_Wall_URD 2_10	512x128
+T26_Boundary_Wall_URD 2_2	512x128
+T26_Boundary_Wall_URD 2_3	512x128
+T26_Boundary_Wall_URD 2_4	512x128
+T26_Boundary_Wall_URD 2_5	512x128
+T26_Boundary_Wall_URD 2_6	512x128
+T26_Boundary_Wall_URD 2_7	512x128
+T26_Boundary_Wall_URD 2_8	512x128
+T26_Boundary_Wall_URD 2_9	512x128
+T26_Door1	512x1024
+T26_Door2	512x512
+T26_DoorPortal	512x512
+T26_Door_Outline	512x1024
+T26_Tile0	1024x1024
+T27_AccessLR_0	1024x64
+T27_AccessLR_1	1024x64
+T27_AccessLR_10	1024x64
+T27_AccessLR_2	1024x64
+T27_AccessLR_3	1024x64
+T27_AccessLR_4	1024x64
+T27_AccessLR_5	1024x64
+T27_AccessLR_6	1024x64
+T27_AccessLR_7	1024x64
+T27_AccessLR_8	1024x64
+T27_AccessLR_9	1024x64
+T27_Boundary_Wall_Corner_RD 1	256x256
+T27_Boundary_Wall_Corner_UR 1	256x256
+T27_Boundary_Wall_LUR 1	2048x512
+T27_Boundary_Wall_RDL 1	1024x128
+T27_Boundary_Wall_URD 1_0	256x64
+T27_Boundary_Wall_URD 1_1	256x64
+T27_Boundary_Wall_URD 1_10	256x64
+T27_Boundary_Wall_URD 1_2	256x64
+T27_Boundary_Wall_URD 1_3	256x64
+T27_Boundary_Wall_URD 1_4	256x64
+T27_Boundary_Wall_URD 1_5	256x64
+T27_Boundary_Wall_URD 1_6	256x64
+T27_Boundary_Wall_URD 1_7	256x64
+T27_Boundary_Wall_URD 1_8	256x64
+T27_Boundary_Wall_URD 1_9	256x64
+T27_Door1	512x512
+T27_Door2	512x512
+T27_DoorPortal	512x512
+T27_DoorRuined	512x512
+T27_Door_Outline	512x512
+T27_SO1_1	256x256
+T27_Tile0	1024x1024
+T27_Tile1	1024x512
+T28_AccessLR 2_0	512x64
+T28_AccessLR 2_1	512x64
+T28_AccessLR 2_10	512x64
+T28_AccessLR 2_2	512x64
+T28_AccessLR 2_3	512x64
+T28_AccessLR 2_4	512x64
+T28_AccessLR 2_5	512x64
+T28_AccessLR 2_6	512x64
+T28_AccessLR 2_7	512x64
+T28_AccessLR 2_8	512x64
+T28_AccessLR 2_9	512x64
+T28_AccessLR_0	512x64
+T28_AccessLR_1	512x64
+T28_AccessLR_10	512x64
+T28_AccessLR_11	512x64
+T28_AccessLR_12	512x64
+T28_AccessLR_13	512x64
+T28_AccessLR_14	512x64
+T28_AccessLR_15	512x64
+T28_AccessLR_16	512x64
+T28_AccessLR_17	512x64
+T28_AccessLR_2	512x64
+T28_AccessLR_3	512x64
+T28_AccessLR_4	512x64
+T28_AccessLR_5	512x64
+T28_AccessLR_6	512x64
+T28_AccessLR_7	512x64
+T28_AccessLR_8	512x64
+T28_AccessLR_9	512x64
+T28_AccessU	512x512
+T28_Boundary_Wall_Corner_RD 1	256x256
+T28_Boundary_Wall_Corner_UR 1	256x256
+T28_Boundary_Wall_LUR 1	896x256
+T28_Boundary_Wall_RDL 1	896x256
+T28_Boundary_Wall_RDL 2	512x256
+T28_Boundary_Wall_URD 1_0	256x64
+T28_Boundary_Wall_URD 1_1	256x64
+T28_Boundary_Wall_URD 1_10	256x64
+T28_Boundary_Wall_URD 1_11	256x64
+T28_Boundary_Wall_URD 1_12	256x64
+T28_Boundary_Wall_URD 1_13	256x64
+T28_Boundary_Wall_URD 1_14	256x64
+T28_Boundary_Wall_URD 1_15	256x64
+T28_Boundary_Wall_URD 1_16	256x64
+T28_Boundary_Wall_URD 1_17	256x64
+T28_Boundary_Wall_URD 1_2	256x64
+T28_Boundary_Wall_URD 1_3	256x64
+T28_Boundary_Wall_URD 1_4	256x64
+T28_Boundary_Wall_URD 1_5	256x64
+T28_Boundary_Wall_URD 1_6	256x64
+T28_Boundary_Wall_URD 1_7	256x64
+T28_Boundary_Wall_URD 1_8	256x64
+T28_Boundary_Wall_URD 1_9	256x64
+T28_Boundary_Wall_URD 2_0	256x64
+T28_Boundary_Wall_URD 2_1	256x64
+T28_Boundary_Wall_URD 2_10	256x64
+T28_Boundary_Wall_URD 2_11	256x64
+T28_Boundary_Wall_URD 2_12	256x64
+T28_Boundary_Wall_URD 2_13	256x64
+T28_Boundary_Wall_URD 2_14	256x64
+T28_Boundary_Wall_URD 2_15	256x64
+T28_Boundary_Wall_URD 2_16	256x64
+T28_Boundary_Wall_URD 2_17	256x64
+T28_Boundary_Wall_URD 2_2	256x64
+T28_Boundary_Wall_URD 2_3	256x64
+T28_Boundary_Wall_URD 2_4	256x64
+T28_Boundary_Wall_URD 2_5	256x64
+T28_Boundary_Wall_URD 2_6	256x64
+T28_Boundary_Wall_URD 2_7	256x64
+T28_Boundary_Wall_URD 2_8	256x64
+T28_Boundary_Wall_URD 2_9	256x64
+T28_Detall_URD1	256x384
+T28_Door1	512x1024
+T28_Door2	512x512
+T28_DoorPortal	256x256
+T28_Door_Outline	512x1024
+T28_Tile0	1024x1024
+T29_Access_Left_Wall_D 1	1024x256
+T29_Access_Left_Wall_D_Lava	1024x256
+T29_Access_Left_Wall_R 1	1024x256
+T29_Boundary_Wall_Corner_RD 1	256x512
+T29_Boundary_Wall_Corner_RD 2	1024x1024
+T29_Boundary_Wall_Corner_UR 1	256x512
+T29_Boundary_Wall_Corner_UR 2	256x512
+T29_Boundary_Wall_LUR 1	1024x768
+T29_Boundary_Wall_LUR 2	1024x1024
+T29_Boundary_Wall_LUR 3	1024x768
+T29_Boundary_Wall_LUR 4	1024x1024
+T29_Boundary_Wall_Lava 1	1024x256
+T29_Boundary_Wall_Lava 2	256x512
+T29_Boundary_Wall_Lava 3	256x256
+T29_Boundary_Wall_Lava 4	512x256
+T29_Boundary_Wall_Lava 5	1024x512
+T29_Boundary_Wall_Lava 6	128x512
+T29_Boundary_Wall_Lava 7	512x256
+T29_Boundary_Wall_Lava 8	128x128
+T29_Boundary_Wall_RDL 1	1024x768
+T29_Boundary_Wall_RDL 2	1024x768
+T29_Boundary_Wall_RDL 3	1024x768
+T29_CorridorBoundary_Wall_D	512x512
+T29_CorridorBoundary_Wall_L	256x512
+T29_CorridorBoundary_Wall_Lava	1024x1024
+T29_CorridorBoundary_Wall_R	256x512
+T29_CorridorBoundary_Wall_U	512x512
+T29_Tile0	1024x1024
+T29_Tile0_Mask	256x256
+T29_Tile0_Mask 1	64x256
+T29_Tile0_Mask 2	256x64
+T29_Tile0_Mask 3	256x256
+T29_Tile1	512x512
+T2_Boundary_AO_D1	256x256
+T2_Boundary_AO_R1	256x256
+T2_Boundary_AO_RD 1	256x256
+T2_Boundary_AO_RD 2	256x256
+T2_Boundary_AO_U1	256x256
+T2_Boundary_AO_UR 1	256x256
+T2_Boundary_AO_UR 2	256x256
+T2_Boundary_Wall_Corner_RD 1	256x512
+T2_Boundary_Wall_Corner_UR 1	128x256
+T2_Boundary_Wall_D 1	128x512
+T2_Boundary_Wall_RD 1	256x256
+T2_Boundary_Wall_U 1	256x512
+T2_Boundary_Wall_UR 1	128x512
+T2_Detail_RD 1	64x64
+T2_Detail_UR 1	256x512
+T30_Tile5_All	512x512
+T30_Tile5_Corner_DL	256x256
+T30_Tile5_Corner_LU	256x256
+T30_Tile5_Corner_RD	256x256
+T30_Tile5_Corner_UR	256x256
+T30_Tile5_DL	256x256
+T30_Tile5_DLU	256x256
+T30_Tile5_LU	256x256
+T30_Tile5_LUR	256x256
+T30_Tile5_RD	256x256
+T30_Tile5_RDL	256x256
+T30_Tile5_UR	256x256
+T30_Tile5_URD	256x256
+T31_BoundaryDetail 1	64x512
+T31_BoundaryDetail 2	128x512
+T31_BoundaryDetail 3	128x512
+T31_Boundary_Wall_Corner_RD 1	256x512
+T31_Boundary_Wall_Corner_UR 1	128x256
+T31_Boundary_Wall_LUR 1	256x512
+T31_Boundary_Wall_LUR 2	256x512
+T31_Boundary_Wall_LUR 3	256x512
+T31_Boundary_Wall_RD 1	256x256
+T31_Boundary_Wall_RDL 1	128x256
+T31_Boundary_Wall_RDL 2	128x256
+T31_Boundary_Wall_RDL 3	128x256
+T31_Boundary_Wall_URD 1	256x128
+T31_Boundary_Wall_URD 2	256x128
+T31_Boundary_Wall_URD 3	256x128
+T31_Detail_LUR 1	128x128
+T31_Detail_LUR 2	128x512
+T31_Detail_LUR 3	128x512
+T31_Detail_LUR 4	64x64
+T31_Detail_LUR 5	128x128
+T31_Detail_LUR 6	256x512
+T31_Detail_LUR 7	256x512
+T31_Detail_RDL 1	128x256
+T31_Detail_RDL 2	128x256
+T31_Detail_UR 1	256x512
+T31_Detail_UR2	128x256
+T31_Detail_URD 1	128x128
+T31_Detail_URD 2	256x256
+T31_ServiceDeckClean	512x512
+T31_Tile1 1	128x128
+T31_Tile1 2	128x128
+T31_Tile1 3	128x128
+T31_Tile1 4	128x128
+T31_Tile1 5	128x128
+T31_Tile1 6	128x128
+T31_Wall_RD_End	256x256
+T31_Wall_RD_Straight	128x384
+T31_Wall_UR_Aligned	128x516
+T31_Wall_UR_End	128x516
+T32_Tile5_All	512x512
+T32_Tile5_Corner_DL	256x256
+T32_Tile5_Corner_LU	256x256
+T32_Tile5_Corner_RD	256x256
+T32_Tile5_Corner_UR	256x256
+T32_Tile5_DL	256x256
+T32_Tile5_DLU	256x256
+T32_Tile5_LU	256x256
+T32_Tile5_LUR	256x256
+T32_Tile5_RD	256x256
+T32_Tile5_RDL	256x256
+T32_Tile5_UR	256x256
+T32_Tile5_URD	256x256
+T33_BoundaryDetail 1	64x512
+T33_BoundaryDetail 2	128x512
+T33_BoundaryDetail 3	128x512
+T33_CeramicDeck	1024x1024
+T33_CeramicWall_Corner_RD 1	256x512
+T33_CeramicWall_Corner_UR 1	128x256
+T33_CeramicWall_LUR 1	256x512
+T33_CeramicWall_LUR 2	256x512
+T33_CeramicWall_LUR 3	256x512
+T33_CeramicWall_RD 1	256x256
+T33_CeramicWall_RDL 1	128x256
+T33_CeramicWall_RDL 2	128x256
+T33_CeramicWall_RDL 3	128x256
+T33_CeramicWall_UR 1	128x512
+T33_CeramicWall_URD 1	256x128
+T33_CeramicWall_URD 2	256x128
+T33_CeramicWall_URD 3	256x128
+T33_Detail_LUR 1	128x128
+T33_Detail_LUR 2	128x512
+T33_Detail_LUR 3	256x256
+T33_Detail_LUR 4	64x64
+T33_Detail_LUR 5	128x128
+T33_Detail_LUR 6	256x256
+T33_Detail_LUR 7	256x512
+T33_Detail_RDL 1	128x256
+T33_Detail_RDL 2	128x256
+T33_Detail_UR 1	256x512
+T33_Detail_UR2	128x256
+T33_Detail_URD 1	128x128
+T33_Detail_URD 2	256x256
+T33_Tile1 1	128x128
+T33_Tile1 2	128x128
+T33_Tile1 3	128x128
+T33_Tile1 4	128x128
+T33_Tile1 5	128x128
+T33_Tile1 6	128x128
+T33_Wall_RD_End	256x256
+T33_Wall_UR_End	128x512
+T34_Tile5_All	512x512
+T34_Tile5_Corner_DL	256x256
+T34_Tile5_Corner_LU	256x256
+T34_Tile5_Corner_RD	256x256
+T34_Tile5_Corner_UR	256x256
+T34_Tile5_DL	256x256
+T34_Tile5_DLU	256x256
+T34_Tile5_LU	256x256
+T34_Tile5_LUR	256x256
+T34_Tile5_RD	256x256
+T34_Tile5_RDL	256x256
+T34_Tile5_UR	256x256
+T34_Tile5_URD	256x256
+T35_ArmorAngled	256x512
+T35_ArmorDeviceOff	128x512
+T35_ArmorDeviceOn	128x512
+T35_ArmorService	256x512
+T35_BlueSteelDeck	1024x1024
+T35_BlueSteelWall_LUR	512x1024
+T35_BlueSteelWall_UR	256x1024
+T35_BoundaryDetail 1	64x512
+T35_BoundaryDetail 2	128x512
+T35_BoundaryDetail 3	128x512
+T35_Boundary_AO_UR 1	256x256
+T35_Detail_LUR 1	128x128
+T35_Detail_LUR 4	64x64
+T35_Detail_LUR 5	128x128
+T35_Detail_LUR 6	256x512
+T35_Detail_RDL 1	128x256
+T35_Detail_RDL 2	128x256
+T35_Detail_UR2	128x256
+T35_Detail_URD 1	128x128
+T35_Detail_URD 2	256x256
+T35_FlushWall_Corner_RD	256x512
+T35_FlushWall_Corner_UR	128x256
+T35_FlushWall_RD	256x256
+T35_FlushWall_RDL	128x256
+T35_FlushWall_URD	256x128
+T35_Tile1 1	128x128
+T35_Tile1 2	128x128
+T35_Tile1 3	128x128
+T35_Tile1 4	128x128
+T35_Tile1 5	128x128
+T35_Tile1 6	128x128
+T35_Wall_RD_End	256x256
+T35_Wall_UR_End	256x1024
+T3_AccessLR	512x512
+T3_AccessLR_NotNeedKey	512x512
+T3_AccessUpDown 1	256x256
+T3_AccessUpDown 2	256x256
+T3_AccessUpDown 3	256x256
+T3_AccessUpDown 4	256x256
+T3_AccessUpDown 5	256x256
+T3_AccessUpDown 6	256x256
+T3_BoundaryDetail 1	64x512
+T3_BoundaryDetail 2	128x512
+T3_BoundaryDetail 3	64x512
+T3_Boundary_AO_LUR 1	256x256
+T3_Boundary_AO_LUR 2	256x256
+T3_Boundary_AO_LUR 3	128x256
+T3_Boundary_AO_LUR 4	256x512
+T3_Boundary_AO_LUR 5	128x256
+T3_Boundary_AO_LUR 6	256x512
+T3_Boundary_AO_LUR 7	128x256
+T3_Boundary_AO_RD 1	256x256
+T3_Boundary_AO_RD 2	256x256
+T3_Boundary_AO_RDL 1	256x256
+T3_Boundary_AO_RDL 2	256x512
+T3_Boundary_AO_RDL 3	128x256
+T3_Boundary_AO_RDL 4	128x256
+T3_Boundary_AO_UR 1	256x256
+T3_Boundary_AO_UR 2	256x256
+T3_Boundary_AO_URD 1	384x256
+T3_Boundary_AO_URD 2	256x256
+T3_Boundary_AO_URD 3	256x128
+T3_Boundary_AO_URD 4	256x128
+T3_Boundary_Wall_Corner_RD 1	256x512
+T3_Boundary_Wall_Corner_RD_Short 1	256x512
+T3_Boundary_Wall_Corner_UR 1	256x256
+T3_Boundary_Wall_LUR 1	128x512
+T3_Boundary_Wall_LUR 2	128x512
+T3_Boundary_Wall_LUR 3	128x512
+T3_Boundary_Wall_LUR_Short 1	128x512
+T3_Boundary_Wall_RD 1	256x256
+T3_Boundary_Wall_RDL 1	128x256
+T3_Boundary_Wall_RDL 2	128x256
+T3_Boundary_Wall_RDL 3	128x256
+T3_Boundary_Wall_UR 1	256x512
+T3_Boundary_Wall_URD 1	256x128
+T3_Boundary_Wall_URD 2	256x128
+T3_Boundary_Wall_URD 3	256x128
+T3_Boundary_Wall_UR_Short 1	256x512
+T3_D2_11	256x256
+T3_Detail_Corner_RD1	256x512
+T3_Detail_Corner_RD2	256x512
+T3_Detail_Corner_RD3	256x512
+T3_Detail_Corner_RD4	256x512
+T3_Detail_LUR1	128x256
+T3_Detail_LUR2	256x256
+T3_Detail_LUR3	256x512
+T3_Detail_LUR4	256x256
+T3_Detail_LUR5	128x128
+T3_Detail_RDL1	256x128
+T3_Detail_RDL2	256x256
+T3_Detail_RDL3	128x256
+T3_Detail_RDL4	256x256
+T3_Detail_URD1	512x256
+T3_Detail_URD2	256x256
+T3_SO1_1	128x256
+T3_SO1_1 Halloween	128x256
+T3_SO1_2	128x256
+T3_SO1_2 Halloween	128x256
+T3_SO1_3	128x256
+T3_SO1_3 Halloween	128x256
+T3_SO1_4	128x256
+T3_SO1_4 Halloween	128x256
+T3_SO1_5	128x256
+T3_SO1_5 Halloween	128x256
+T3_SO8_Corner_RD 1	128x128
+T3_SO8_Corner_RD 2	128x128
+T3_SO8_Corner_RD 3	128x128
+T3_SO8_Corner_UR 1	128x256
+T3_SO8_Corner_UR 2	128x256
+T3_SO8_Corner_UR 3	128x256
+T3_SO8_Corner_URLD 1	128x128
+T3_SO8_Full 1	128x128
+T3_SO8_Full 2	128x128
+T3_SO8_Full 3	128x128
+T3_SO8_Full 4	128x128
+T3_SO8_LUR 1	128x256
+T3_SO8_LUR 2	128x256
+T3_SO8_LUR 3	128x256
+T3_SO8_LUR 4	128x256
+T3_SO8_RD 1	256x256
+T3_SO8_RD 2	256x256
+T3_SO8_RD 3	256x256
+T3_SO8_RDL 1	128x256
+T3_SO8_RDL 2	128x256
+T3_SO8_RDL 3	128x256
+T3_SO8_UR 1	256x256
+T3_SO8_UR 2	256x256
+T3_SO8_URD 1	256x128
+T3_SO8_URD 2	256x128
+T3_SO8_URD 3	256x128
+T3_Tile0	1024x1024
+T3_Tile1	1024x1024
+T3_Tile1_Corner	128x128
+T3_Tile1_D1	128x128
+T3_Tile1_D2	128x128
+T3_Tile1_DL1	128x128
+T3_Tile1_DL2	128x128
+T3_Tile1_DLU1	128x128
+T3_Tile1_DLU2	128x128
+T3_Tile1_DLU3	128x128
+T3_Tile1_L1	128x128
+T3_Tile1_L2	128x128
+T3_Tile1_LR1	128x128
+T3_Tile1_LR2	128x128
+T3_Tile1_LU1	128x128
+T3_Tile1_LU2	128x128
+T3_Tile1_LUR1	128x128
+T3_Tile1_LUR2	128x128
+T3_Tile1_LUR3	128x128
+T3_Tile1_NoCorner_UR	128x128
+T3_Tile1_Null	128x128
+T3_Tile1_R1	128x128
+T3_Tile1_R2	128x128
+T3_Tile1_RD1	128x128
+T3_Tile1_RD2	128x128
+T3_Tile1_RDL1	128x128
+T3_Tile1_RDL2	128x128
+T3_Tile1_RDL3	128x128
+T3_Tile1_U1	128x128
+T3_Tile1_U2	128x128
+T3_Tile1_UD1	128x128
+T3_Tile1_UD2	128x128
+T3_Tile1_UR1	128x128
+T3_Tile1_UR2	128x128
+T3_Tile1_URD1	128x128
+T3_Tile1_URD2	128x128
+T3_Tile1_URD3	128x128
+T3_Tile2_Corner	64x64
+T3_Tile2_D1	256x256
+T3_Tile2_D2	256x256
+T3_Tile2_DL1	256x256
+T3_Tile2_DL2	256x256
+T3_Tile2_DLU1	256x128
+T3_Tile2_DLU2	256x128
+T3_Tile2_DLU3	256x128
+T3_Tile2_Full	128x128
+T3_Tile2_Full2	128x128
+T3_Tile2_L1	256x256
+T3_Tile2_L2	256x256
+T3_Tile2_LR1	128x256
+T3_Tile2_LR2	128x256
+T3_Tile2_LU1	256x256
+T3_Tile2_LU2	256x256
+T3_Tile2_LUR1	128x256
+T3_Tile2_LUR2	128x256
+T3_Tile2_LUR3	128x256
+T3_Tile2_Null	256x256
+T3_Tile2_R1	256x256
+T3_Tile2_R2	256x256
+T3_Tile2_RD1	256x256
+T3_Tile2_RD2	256x256
+T3_Tile2_RDL1	128x256
+T3_Tile2_RDL2	128x256
+T3_Tile2_RDL3	128x256
+T3_Tile2_U1	256x256
+T3_Tile2_U2	256x256
+T3_Tile2_UD1	256x128
+T3_Tile2_UD2	256x128
+T3_Tile2_UR1	256x256
+T3_Tile2_UR2	256x256
+T3_Tile2_URD1	256x128
+T3_Tile2_URD2	256x128
+T3_Tile2_URD3	256x128
+T4_Boundary_AO_LUR 1	256x256
+T4_Boundary_AO_LUR 2	256x256
+T4_Boundary_AO_LUR 3	128x256
+T4_Boundary_AO_LUR 4	256x512
+T4_Boundary_AO_LUR 5	128x256
+T4_Boundary_AO_LUR 6	256x512
+T4_Boundary_AO_LUR 7	128x256
+T4_Boundary_AO_RD 1	256x256
+T4_Boundary_AO_RD 2	256x256
+T4_Boundary_AO_RDL 1	256x256
+T4_Boundary_AO_RDL 2	256x512
+T4_Boundary_AO_RDL 3	128x256
+T4_Boundary_AO_RDL 4	128x256
+T4_Boundary_AO_UR 1	256x256
+T4_Boundary_AO_UR 2	256x256
+T4_Boundary_AO_URD 1	384x384
+T4_Boundary_AO_URD 2	256x256
+T4_Boundary_AO_URD 3	256x128
+T4_Boundary_AO_URD 4	256x128
+T4_Boundary_H_AO_LUR 1	256x256
+T4_Boundary_H_AO_LUR 2	256x256
+T4_Boundary_H_AO_LUR 3	128x256
+T4_Boundary_H_AO_LUR 4	256x512
+T4_Boundary_H_AO_LUR 5	128x256
+T4_Boundary_H_AO_LUR 6	256x512
+T4_Boundary_H_AO_LUR 7	128x256
+T4_Boundary_H_AO_RD 1	256x256
+T4_Boundary_H_AO_RD 2	256x256
+T4_Boundary_H_AO_RDL 1	256x256
+T4_Boundary_H_AO_RDL 2	256x512
+T4_Boundary_H_AO_RDL 3	128x256
+T4_Boundary_H_AO_RDL 4	128x256
+T4_Boundary_H_AO_UR 1	256x256
+T4_Boundary_H_AO_UR 2	256x256
+T4_Boundary_H_AO_URD 1	384x384
+T4_Boundary_H_AO_URD 2	256x256
+T4_Boundary_H_AO_URD 3	256x128
+T4_Boundary_H_AO_URD 4	256x128
+T4_Boundary_H_Wall_Corner_RD 1	256x512
+T4_Boundary_H_Wall_Corner_UR 1	256x256
+T4_Boundary_H_Wall_LUR 1	128x512
+T4_Boundary_H_Wall_LUR 2	128x512
+T4_Boundary_H_Wall_LUR 3	128x512
+T4_Boundary_H_Wall_RD 1	256x256
+T4_Boundary_H_Wall_RDL 1	128x256
+T4_Boundary_H_Wall_RDL 2	128x256
+T4_Boundary_H_Wall_RDL 3	128x256
+T4_Boundary_H_Wall_UR 1	256x512
+T4_Boundary_H_Wall_URD 1	256x128
+T4_Boundary_H_Wall_URD 2	256x128
+T4_Boundary_H_Wall_URD 3	256x128
+T4_Boundary_Wall_Corner_RD 1	256x512
+T4_Boundary_Wall_Corner_UR 1	256x256
+T4_Boundary_Wall_LUR 1	128x512
+T4_Boundary_Wall_LUR 2	128x512
+T4_Boundary_Wall_LUR 3	128x512
+T4_Boundary_Wall_RD 1	256x256
+T4_Boundary_Wall_RDL 1	128x256
+T4_Boundary_Wall_RDL 2	128x256
+T4_Boundary_Wall_RDL 3	128x256
+T4_Boundary_Wall_UR 1	256x512
+T4_Boundary_Wall_URD 1	256x128
+T4_Boundary_Wall_URD 2	256x128
+T4_Boundary_Wall_URD 3	256x128
+T4_Detail_LUR1	128x256
+T4_Detail_LUR1_H	128x256
+T4_Detail_LUR2	256x256
+T4_Detail_LUR2_H	256x256
+T4_Detail_LUR3	256x512
+T4_Detail_LUR3_H	256x512
+T4_Detail_LUR4	256x256
+T4_Detail_LUR4_H	256x256
+T4_Detail_LUR5	128x128
+T4_Detail_LUR5_H	128x128
+T4_Detail_RDL1	256x128
+T4_Detail_RDL1_H	256x128
+T4_Detail_RDL2	256x256
+T4_Detail_RDL2_H	256x256
+T4_Detail_URD1	512x256
+T4_Detail_URD1_H	512x256
+T4_Detail_URD2	256x256
+T4_Detail_URD2_H	256x256
+T4_Tile0	1024x1024
+T4_Tile0_H	1024x1024
+T5_Access	512x512
+T5_Boundary_Cliff_Down 1	128x256
+T5_Boundary_Cliff_Down 2	128x256
+T5_Boundary_Cliff_Down 3	128x256
+T5_Boundary_Cliff_DownCorner	128x256
+T5_Boundary_Stone_Corner_RD 1	64x128
+T5_Boundary_Stone_Corner_UR 1	64x128
+T5_Boundary_Stone_LUR 1	64x64
+T5_Boundary_Stone_LUR 2	64x64
+T5_Boundary_Stone_LUR 3	64x64
+T5_Boundary_Stone_LUR 4	64x64
+T5_Boundary_Stone_LUR 5	64x64
+T5_Boundary_Stone_LUR 6	64x64
+T5_Boundary_Stone_RD 1	128x128
+T5_Boundary_Stone_UR 1	128x128
+T5_Boundary_Stone_URD 1	32x64
+T5_Boundary_Stone_URD 2	32x64
+T5_Boundary_Stone_URD 3	32x64
+T5_Boundary_Tile_Corner_RD	128x128
+T5_Boundary_Tile_Corner_UR	128x128
+T5_Boundary_Tile_LUR 1	128x128
+T5_Boundary_Tile_LUR 2	128x128
+T5_Boundary_Tile_LUR 3	128x128
+T5_Boundary_Tile_RD	128x128
+T5_Boundary_Tile_RDL 1	128x128
+T5_Boundary_Tile_RDL 2	128x128
+T5_Boundary_Tile_RDL 3	128x128
+T5_Boundary_Tile_RDL 4	128x128
+T5_Boundary_Tile_UR 1	128x128
+T5_Boundary_Tile_URD 1	128x128
+T5_Boundary_Tile_URD 2	128x128
+T5_Boundary_Tile_URD 3	128x128
+T5_Boundary_Water_Corner_RD	128x128
+T5_Boundary_Water_Corner_UR	128x256
+T5_Boundary_Water_Corner_UR2 1	128x128
+T5_Boundary_Water_Corner_UR2 2	128x128
+T5_Boundary_Water_Corner_UR2 3	128x128
+T5_Boundary_Water_RD	128x128
+T5_Boundary_Water_RDL 1	128x128
+T5_Boundary_Water_RDL 2	128x128
+T5_Boundary_Water_RDL 3	128x128
+T5_Boundary_Water_RDL 4	128x128
+T5_Boundary_Water_RDL 5	128x128
+T5_Boundary_Water_UR	128x128
+T5_Boundary_Water_URD 1	128x128
+T5_Boundary_Water_URD 2	128x128
+T5_Boundary_Water_URD 3	128x128
+T5_Boundary_Water_URD 4	128x128
+T5_Boundary_Water_URD 5	128x128
+T5_Door2	256x256
+T5_DoorPortal	512x512
+T5_DoorRuined	512x512
+T5_Door_16	512x512
+T5_Door_Outline	512x512
+T6_AccessPortal	256x256
+T6_Access_Outline	256x256
+T6_DoorPortal	256x256
+T6_DoorRuined	256x256
+T6_Door_Outline	256x256
+T6_SO1_1	256x256
+T6_SO1_1 Halloween	256x256
+T6_SO1_2	256x256
+T6_SO1_2 Halloween	256x256
+T6_SO1_3	256x256
+T6_SO1_3 Halloween	256x256
+T7_AccessLR	512x512
+T8_AccessLR	512x512
+T8_AccessLR_Light	128x512
+T8_AccessUD_1	256x256
+T8_AccessUD_2	256x256
+T8_AccessUD_3	256x256
+T8_AccessUD_4	256x256
+T8_AccessUD_5	256x256
+T8_AccessUD_6	256x256
+T8_AccessUD_7	256x256
+T8_AccessUD_8	256x256
+T8_SO8_Corner_RD 1	128x128
+T8_SO8_Corner_RD 2	128x128
+T8_SO8_Corner_RD 3	128x128
+T8_SO8_Corner_UR 1	128x256
+T8_SO8_Corner_UR 2	128x256
+T8_SO8_Corner_UR 3	128x256
+T8_SO8_Corner_URLD 1	128x128
+T8_SO8_Full 1	128x128
+T8_SO8_Full 2	128x128
+T8_SO8_Full 3	128x128
+T8_SO8_Full 4	128x128
+T8_SO8_LUR 1	128x256
+T8_SO8_LUR 2	128x256
+T8_SO8_LUR 3	128x256
+T8_SO8_RD 1	256x256
+T8_SO8_RD 2	256x256
+T8_SO8_RD 3	256x256
+T8_SO8_RDL 1	128x256
+T8_SO8_RDL 2	128x256
+T8_SO8_RDL 3	128x256
+T8_SO8_UR 1	256x256
+T8_SO8_UR 2	256x256
+T8_SO8_UR 3	256x256
+T8_SO8_URD 1	256x128
+T8_SO8_URD 2	256x128
+T8_SO8_URD 3	256x128
+T8_Tile5_Corner_DL	128x128
+T8_Tile5_Corner_LU	128x128
+T8_Tile5_Corner_RD	128x128
+T8_Tile5_Corner_UR	128x128
+T8_Tile5_DL	128x128
+T8_Tile5_DLU	128x128
+T8_Tile5_Full 1	128x128
+T8_Tile5_Full 2	128x128
+T8_Tile5_Full 3	128x128
+T8_Tile5_LU	128x128
+T8_Tile5_LUR	128x128
+T8_Tile5_RD	128x128
+T8_Tile5_RDL	128x128
+T8_Tile5_UR	128x128
+T8_Tile5_URD	128x128
+T8_Tile9_Base_D 1	256x256
+T8_Tile9_Base_LR 1	128x512
+T8_Tile9_Base_LUR 1	128x512
+T8_Tile9_Base_LUR 2	128x512
+T8_Tile9_Base_R 1	256x512
+T8_Tile9_Base_RD 1	256x256
+T8_Tile9_Base_RDL 1	128x256
+T8_Tile9_Base_U 1	256x512
+T8_Tile9_Base_UD 1	256x256
+T8_Tile9_Base_UR 1	256x512
+T8_Tile9_Base_UR 2	256x512
+T8_Tile9_Base_URD 1	256x128
+T8_Tile9_Base_URD 2	256x128
+T8_Tile9_Wall_Corner_RD 1	256x256
+T8_Tile9_Wall_Corner_UR 1	128x128
+T8_Tile9_Wall_D 1	256x256
+T8_Tile9_Wall_Full 1	128x256
+T8_Tile9_Wall_Full 2	128x256
+T8_Tile9_Wall_Full 3	128x256
+T8_Tile9_Wall_FullFog	256x256
+T8_Tile9_Wall_LR 1	128x512
+T8_Tile9_Wall_LR 2	128x512
+T8_Tile9_Wall_LR 3	128x512
+T8_Tile9_Wall_LUR 1	128x512
+T8_Tile9_Wall_LUR 2	128x512
+T8_Tile9_Wall_LUR 3	128x512
+T8_Tile9_Wall_Null 1	256x512
+T8_Tile9_Wall_R 1	256x512
+T8_Tile9_Wall_RD 1	256x256
+T8_Tile9_Wall_RDL 1	128x256
+T8_Tile9_Wall_U 1	256x512
+T8_Tile9_Wall_UD 1	256x256
+T8_Tile9_Wall_UR 1	256x512
+T8_Tile9_Wall_UR 2	256x512
+T8_Tile9_Wall_URD 1	256x128
+T8_Tile9_Wall_URD 2	256x128
+T8_Tile9_Wall_URD 3	256x128
+T9_AccessLR	512x512
+T9_AccessLR_light	128x512
+T9_SO1_2	256x512
+T9_SO1_3	256x512
+T9_SO8_Corner_RD 1	128x128
+T9_SO8_Corner_RD 2	128x128
+T9_SO8_Corner_RD 3	128x128
+T9_SO8_Corner_UR 1	128x256
+T9_SO8_Corner_UR 2	128x256
+T9_SO8_Corner_UR 3	128x256
+T9_SO8_Corner_URLD 1	128x128
+T9_SO8_Full 1	128x128
+T9_SO8_Full 2	128x128
+T9_SO8_Full 3	128x128
+T9_SO8_Full 4	128x128
+T9_SO8_LUR 1	128x256
+T9_SO8_LUR 2	128x256
+T9_SO8_LUR 3	128x256
+T9_SO8_RD 1	256x256
+T9_SO8_RD 2	256x256
+T9_SO8_RD 3	256x256
+T9_SO8_RDL 1	128x256
+T9_SO8_RDL 2	128x256
+T9_SO8_RDL 3	128x256
+T9_SO8_UR 1	256x256
+T9_SO8_UR 2	256x256
+T9_SO8_UR 3	256x256
+T9_SO8_URD 1	256x128
+T9_SO8_URD 2	256x128
+T9_SO8_URD 3	256x128
+T9_Tile5_Corner_DL	128x128
+T9_Tile5_Corner_LU	128x128
+T9_Tile5_Corner_RD	128x128
+T9_Tile5_Corner_UR	128x128
+T9_Tile5_DL	128x128
+T9_Tile5_DLU	128x128
+T9_Tile5_Full 1	128x128
+T9_Tile5_Full 2	128x128
+T9_Tile5_Full 3	128x128
+T9_Tile5_LU	128x128
+T9_Tile5_LUR	128x128
+T9_Tile5_RD	128x128
+T9_Tile5_RDL	128x128
+T9_Tile5_UR	128x128
+T9_Tile5_URD	128x128
+T9_Tile9_Base_D 1	256x256
+T9_Tile9_Base_LR 1	128x512
+T9_Tile9_Base_LUR 1	128x512
+T9_Tile9_Base_R 1	256x512
+T9_Tile9_Base_RD 1	256x256
+T9_Tile9_Base_RDL 1	128x256
+T9_Tile9_Base_U 1	256x512
+T9_Tile9_Base_UD 1	256x256
+T9_Tile9_Base_UR 1	256x512
+T9_Tile9_Base_URD 1	256x128
+T9_Tile9_Wall_Corner_RD 1	256x256
+T9_Tile9_Wall_Corner_UR 1	128x128
+T9_Tile9_Wall_D 1	256x256
+T9_Tile9_Wall_Full 1	128x256
+T9_Tile9_Wall_FullFog	256x256
+T9_Tile9_Wall_LR 1	128x512
+T9_Tile9_Wall_LR 2	128x512
+T9_Tile9_Wall_LR 3	128x512
+T9_Tile9_Wall_LUR 1	128x512
+T9_Tile9_Wall_LUR 2	128x512
+T9_Tile9_Wall_LUR 3	128x512
+T9_Tile9_Wall_Null 1	256x512
+T9_Tile9_Wall_R 1	256x512
+T9_Tile9_Wall_RD 1	256x256
+T9_Tile9_Wall_RDL 1	128x256
+T9_Tile9_Wall_U 1	256x512
+T9_Tile9_Wall_UD 1	256x256
+T9_Tile9_Wall_UR 1	256x512
+T9_Tile9_Wall_UR 2	256x512
+T9_Tile9_Wall_URD 1	256x128
+T_Daodan	2048x2048
+Teammate1_Fire	128x2048
+Teammate1_Forzen	128x2048
+Teammate1_Mucus	128x2048
+Teammate1_Player	128x2048
+Teammate1_Thunder	128x2048
+Teammate1_Venom	128x2048
+Teammate1_Void	128x2048
+Teammate2_FuseHead	256x350
+Teammate2_FuseHeadVoid	256x350
+Teammate2_Head	256x256
+Teammate2_Head 1	256x256
+Teammate2_HeadSafeMode	256x350
+Teammate2_HeadSafeModeVoid	256x350
+Teammate2_SafeHeadVoid	256x256
+Teammate2_VoidHead	256x256
+Teammate3_Attack_Fire	128x2048
+Teammate3_Attack_Frozen	128x2048
+Teammate3_Attack_Mucus	128x2048
+Teammate3_Attack_Player	128x2048
+Teammate3_Attack_Thunder	128x2048
+Teammate3_Attack_Venom	128x2048
+Teammate3_Attack_Void	128x2048
+Teammate3_EC_Fire	256x256
+Teammate3_EC_Frozen	256x256
+Teammate3_EC_Mucus	256x256
+Teammate3_EC_Player	256x256
+Teammate3_EC_Thunder	256x256
+Teammate3_EC_Venom	256x256
+Teammate3_EC_Void	256x256
+Teammate3_Fire_Attack1	1024x1024
+Teammate3_Fire_Attack2	1024x1024
+Teammate3_Frozen_Attack1	1024x1024
+Teammate3_Frozen_Attack2	1024x1024
+Teammate3_FuseFire	256x256
+Teammate3_FuseFrozen	256x256
+Teammate3_FuseMucus	256x256
+Teammate3_FusePlayer	256x256
+Teammate3_FuseThunder	256x256
+Teammate3_FuseVenom	256x256
+Teammate3_FuseVoid	256x256
+Teammate3_Mucus_Attack1	1024x1024
+Teammate3_Mucus_Attack2	1024x1024
+Teammate3_Normal_Attack1	1024x1024
+Teammate3_Normal_Attack2	1024x1024
+Teammate3_Thunder_Attack1	1024x1024
+Teammate3_Thunder_Attack2	1024x1024
+Teammate3_Venom_Attack1	1024x1024
+Teammate3_Venom_Attack2	1024x1024
+Teammate3_Void_Attack1	1024x1024
+Teammate3_Void_Attack2	1024x1024
+Teammate42_1	128x256
+Teammate42_2	128x256
+Teammate42_3	128x256
+Teammate42_shader 1	128x256
+Teammate42_shader 2	128x256
+Teammate42_shader 3	128x256
+Teammate4Wall 1	512x512
+Teammate4Wall 2	512x512
+Teammate4Wall 3	512x512
+Teammate4WallSprite	512x512
+Teammate4WallSprite2	512x512
+Teammate4WallSprite3	512x512
+Teammate4Wall_shader	512x512
+Teammate4Wall_shader2	512x512
+Teammate4Wall_shader3	512x512
+Teammate4_1	128x256
+Teammate4_2	128x256
+Teammate4_3	128x256
+Teammate4_BasePillar1	128x256
+Teammate4_BasePillar2	128x256
+Teammate4_BasePillar3	128x256
+Teammate4_shader	128x256
+Teammate4_shader2	128x256
+Teammate4_shader3	128x256
+Teammates1_Attack	128x128
+Teammates1_Attack	128x128
+Teammates1_Attack	256x128
+Teammates1_Attack	256x128
+Teammates1red_Attack	128x128
+Teammates7	512x512
+Teammates7_Normal	512x512
+Teammates7_Worm	128x128
+Teammates7_Wormblack	128x128
+Teammates7_black	512x512
+Teammates_Fire	512x512
+Teammates_Frozen	512x512
+Teammates_Monster	512x512
+Teammates_Mucus	512x512
+Teammates_Player	512x512
+Teammates_Thunder	512x512
+Teammates_Venom	512x512
+Teammates_Void	512x512
+Thunder_Attack	256x128
+Trail73	512x256
+Trail74	512x128
+TrailStarFrozen	256x256
+TrailStarVoid	256x256
+Trail_TaperedSoft	128x128
+Venom_Attack	256x128
+VoidBullet	256x256
+Void_Idle	256x1280
+Void_Loop	256x768
+Void_Open	256x2048
+WindNoise	256x256
+_CircleOutline	256x256
+body	896x819
+boss5921	128x128
+boss5922	128x128
+boss5923	128x128
+boss5924	128x128
+bubble_round2	256x256
+cfxr electric small anim 4x2	256x128
+circle	256x256
+cordFrozen	1024x128
+cordMucus	1024x128
+cordVenom	1024x128
+cordVoid	1024x128
+fire	128x128
+frozen	128x128
+frozenAttack	128x128
+glow1	256x256
+glow2	512x512
+glow2	512x512
+glow_smoke_dusty	512x512
+gourndTrace	512x512
+jiantou2	128x128
+lightning_v2_3x3	1024x512
+lightray2	1024x256
+magic_blast	512x512
+magic_orb2	256x256
+monster	128x128
+monster318	256x256
+monster318_glow	256x256
+monster318_tail1	128x128
+monster318_tail2	128x128
+monster318_tail3	128x128
+monster318_tail4	128x128
+monster320_Shadow	256x128
+monster325_Frame	1024x1024
+monster331	256x256
+monster331_head	144x144
+monster331_saw	256x256
+mucus	128x128
+mucusAttack	128x128
+nova_3x3	512x512
+player	128x128
+portal1016	1024x1024
+ring1016	512x512
+ringSpell1014	128x128
+ring_shockwave	512x512
+slash_circle01	512x512
+snakeHead	256x256
+thunder	128x128
+thunderAttack	128x128
+trail_168_01_c 1	1024x512
+triangle_curve	512x512
+venom	128x128
+venomAttack	128x128
+void	128x128
+weapon	2048x1024

@@ -1,0 +1,15 @@
+Bathroom_Ground	128x128
+Bathroom_WallRight	128x512
+Bathroom_Wall_CornerUpRight 1	64x256
+Bathroom_Wall_Down	256x256
+Bathroom_Wall_RightDown	128x128
+Bathroom_Wall_UpRightDown 1	128x64
+Bedroom_Bed	512x512
+Bedroom_CoatHanger	256x128
+Bedroom_Door_Close	256x256
+Bedroom_Door_Open	128x256
+Bedroom_Ground	512x512
+Bedroom_Wall_LeftUpRight 1	64x256
+Bedroom_Wall_Right	64x512
+Bedroom_Wall_RightDownLeft	64x128
+Bedroom_Wall_UpRight	128x256

@@ -1,0 +1,788 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "magicraft:item/spell_icon_1001"
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "custom_model_data": 1
+      },
+      "model": "magicraft:item/spell_1001"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 2
+      },
+      "model": "magicraft:item/spell_1002"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 3
+      },
+      "model": "magicraft:item/spell_1003"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 4
+      },
+      "model": "magicraft:item/spell_1004"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 5
+      },
+      "model": "magicraft:item/spell_1005"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 6
+      },
+      "model": "magicraft:item/spell_1006"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 7
+      },
+      "model": "magicraft:item/spell_1007"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 8
+      },
+      "model": "magicraft:item/spell_1008"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 9
+      },
+      "model": "magicraft:item/spell_1009"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 10
+      },
+      "model": "magicraft:item/spell_1010"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 11
+      },
+      "model": "magicraft:item/spell_1011"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 12
+      },
+      "model": "magicraft:item/spell_1012"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 13
+      },
+      "model": "magicraft:item/spell_1013"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 14
+      },
+      "model": "magicraft:item/spell_1014"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 15
+      },
+      "model": "magicraft:item/spell_1015"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 16
+      },
+      "model": "magicraft:item/spell_1016"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 17
+      },
+      "model": "magicraft:item/spell_1017"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 18
+      },
+      "model": "magicraft:item/spell_1018"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 19
+      },
+      "model": "magicraft:item/spell_1019"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 20
+      },
+      "model": "magicraft:item/spell_1020"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 21
+      },
+      "model": "magicraft:item/spell_1021"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 22
+      },
+      "model": "magicraft:item/spell_1022"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 23
+      },
+      "model": "magicraft:item/spell_1023"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 24
+      },
+      "model": "magicraft:item/spell_1024"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 25
+      },
+      "model": "magicraft:item/spell_1025"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 26
+      },
+      "model": "magicraft:item/spell_1026"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 27
+      },
+      "model": "magicraft:item/spell_1027"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 28
+      },
+      "model": "magicraft:item/spell_1028"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 29
+      },
+      "model": "magicraft:item/spell_1029"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 30
+      },
+      "model": "magicraft:item/spell_1030"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 31
+      },
+      "model": "magicraft:item/spell_1031"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 32
+      },
+      "model": "magicraft:item/spell_1032"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 33
+      },
+      "model": "magicraft:item/spell_1033"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 34
+      },
+      "model": "magicraft:item/spell_1034"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 35
+      },
+      "model": "magicraft:item/spell_1035"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 36
+      },
+      "model": "magicraft:item/spell_1036"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 37
+      },
+      "model": "magicraft:item/spell_2001"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 38
+      },
+      "model": "magicraft:item/spell_2002"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 39
+      },
+      "model": "magicraft:item/spell_2003"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 40
+      },
+      "model": "magicraft:item/spell_2004"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 41
+      },
+      "model": "magicraft:item/spell_2005"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 42
+      },
+      "model": "magicraft:item/spell_2006"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 43
+      },
+      "model": "magicraft:item/spell_2007"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 44
+      },
+      "model": "magicraft:item/spell_3001"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 45
+      },
+      "model": "magicraft:item/spell_3002"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 46
+      },
+      "model": "magicraft:item/spell_3003"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 47
+      },
+      "model": "magicraft:item/spell_3004"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 48
+      },
+      "model": "magicraft:item/spell_3005"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 49
+      },
+      "model": "magicraft:item/spell_3006"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 50
+      },
+      "model": "magicraft:item/spell_3007"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 51
+      },
+      "model": "magicraft:item/spell_3008"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 52
+      },
+      "model": "magicraft:item/spell_3009"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 53
+      },
+      "model": "magicraft:item/spell_3010"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 54
+      },
+      "model": "magicraft:item/spell_3011"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 55
+      },
+      "model": "magicraft:item/spell_3012"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 56
+      },
+      "model": "magicraft:item/spell_3013"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 57
+      },
+      "model": "magicraft:item/spell_3014"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 58
+      },
+      "model": "magicraft:item/spell_3015"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 59
+      },
+      "model": "magicraft:item/spell_3101"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 60
+      },
+      "model": "magicraft:item/spell_3102"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 61
+      },
+      "model": "magicraft:item/spell_3103"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 62
+      },
+      "model": "magicraft:item/spell_3104"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 63
+      },
+      "model": "magicraft:item/spell_3105"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 64
+      },
+      "model": "magicraft:item/spell_3106"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 65
+      },
+      "model": "magicraft:item/spell_3107"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 66
+      },
+      "model": "magicraft:item/spell_3108"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 67
+      },
+      "model": "magicraft:item/spell_3109"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 68
+      },
+      "model": "magicraft:item/spell_3110"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 69
+      },
+      "model": "magicraft:item/spell_3111"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 70
+      },
+      "model": "magicraft:item/spell_3112"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 71
+      },
+      "model": "magicraft:item/spell_3113"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 72
+      },
+      "model": "magicraft:item/spell_3114"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 73
+      },
+      "model": "magicraft:item/spell_3115"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 74
+      },
+      "model": "magicraft:item/spell_3116"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 75
+      },
+      "model": "magicraft:item/spell_3117"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 76
+      },
+      "model": "magicraft:item/spell_3118"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 77
+      },
+      "model": "magicraft:item/spell_3119"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 78
+      },
+      "model": "magicraft:item/spell_3120"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 79
+      },
+      "model": "magicraft:item/spell_3121"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 80
+      },
+      "model": "magicraft:item/spell_3122"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 81
+      },
+      "model": "magicraft:item/spell_3123"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 82
+      },
+      "model": "magicraft:item/spell_3124"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 83
+      },
+      "model": "magicraft:item/spell_3125"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 84
+      },
+      "model": "magicraft:item/spell_3126"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 85
+      },
+      "model": "magicraft:item/spell_3127"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 86
+      },
+      "model": "magicraft:item/spell_3128"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 87
+      },
+      "model": "magicraft:item/spell_3129"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 88
+      },
+      "model": "magicraft:item/spell_3130"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 89
+      },
+      "model": "magicraft:item/spell_3131"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 90
+      },
+      "model": "magicraft:item/spell_3132"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 91
+      },
+      "model": "magicraft:item/spell_3134"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 92
+      },
+      "model": "magicraft:item/spell_3135"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 93
+      },
+      "model": "magicraft:item/spell_3201"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 94
+      },
+      "model": "magicraft:item/spell_3202"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 95
+      },
+      "model": "magicraft:item/spell_3203"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 96
+      },
+      "model": "magicraft:item/spell_3204"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 97
+      },
+      "model": "magicraft:item/spell_3205"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 98
+      },
+      "model": "magicraft:item/spell_4001"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 99
+      },
+      "model": "magicraft:item/spell_4002"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 100
+      },
+      "model": "magicraft:item/spell_4003"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 101
+      },
+      "model": "magicraft:item/spell_4004"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 102
+      },
+      "model": "magicraft:item/spell_4005"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 103
+      },
+      "model": "magicraft:item/spell_4006"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 104
+      },
+      "model": "magicraft:item/spell_4007"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 105
+      },
+      "model": "magicraft:item/spell_4008"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 106
+      },
+      "model": "magicraft:item/spell_4010"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 107
+      },
+      "model": "magicraft:item/spell_4011"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 108
+      },
+      "model": "magicraft:item/spell_4012"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 109
+      },
+      "model": "magicraft:item/spell_4013"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 110
+      },
+      "model": "magicraft:item/spell_4014"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 111
+      },
+      "model": "magicraft:item/spell_4015"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 112
+      },
+      "model": "magicraft:item/spell_4016"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 113
+      },
+      "model": "magicraft:item/spell_4017"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 114
+      },
+      "model": "magicraft:item/spell_4018"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 115
+      },
+      "model": "magicraft:item/spell_4019"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 116
+      },
+      "model": "magicraft:item/spell_4020"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 117
+      },
+      "model": "magicraft:item/spell_4021"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 118
+      },
+      "model": "magicraft:item/spell_4022"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 119
+      },
+      "model": "magicraft:item/spell_4023"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 120
+      },
+      "model": "magicraft:item/spell_4024"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 121
+      },
+      "model": "magicraft:item/spell_4025"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 122
+      },
+      "model": "magicraft:item/spell_4026"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 123
+      },
+      "model": "magicraft:item/spell_4027"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 124
+      },
+      "model": "magicraft:item/spell_4028"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 125
+      },
+      "model": "magicraft:item/spell_4029"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 126
+      },
+      "model": "magicraft:item/spell_4030"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 127
+      },
+      "model": "magicraft:item/spell_4031"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 128
+      },
+      "model": "magicraft:item/spell_4032"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 129
+      },
+      "model": "magicraft:item/spell_4033"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 130
+      },
+      "model": "magicraft:item/spell_4034"
+    }
+  ]
+}

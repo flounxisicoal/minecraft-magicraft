@@ -1,0 +1,4711 @@
+{
+ "501321": {
+  "Boss13_Stage2": {
+   "__error__": "ValueError: Expected to read 488 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  },
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  }
+ },
+ "104403": {
+  "Monster44": {
+   "__error__": "ValueError: Expected to read 288 bytes, but only read 32 bytes"
+  },
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  }
+ },
+ "104401": {
+  "Monster44": {
+   "__error__": "ValueError: Expected to read 288 bytes, but only read 32 bytes"
+  },
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  }
+ },
+ "104402": {
+  "Monster44": {
+   "__error__": "ValueError: Expected to read 288 bytes, but only read 32 bytes"
+  },
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  }
+ },
+ "500101": {
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  },
+  "Boss1": {
+   "__error__": "ValueError: Expected to read 300 bytes, but only read 32 bytes"
+  },
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "BossDeadCreateEffect": {
+   "__error__": "ValueError: Expected to read 92 bytes, but only read 32 bytes"
+  }
+ },
+ "102023": {
+  "Monster20_Invisible": {
+   "__error__": "ValueError: Expected to read 92 bytes, but only read 32 bytes"
+  },
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  }
+ },
+ "102024": {
+  "Monster20_Invisible": {
+   "__error__": "ValueError: Expected to read 92 bytes, but only read 32 bytes"
+  },
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  }
+ },
+ "102094": {
+  "Monster20_Invisible": {
+   "__error__": "ValueError: Expected to read 92 bytes, but only read 32 bytes"
+  },
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  }
+ },
+ "102061": {
+  "Monster20_Invisible": {
+   "__error__": "ValueError: Expected to read 92 bytes, but only read 32 bytes"
+  },
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  }
+ },
+ "102062": {
+  "Monster20_Invisible": {
+   "__error__": "ValueError: Expected to read 92 bytes, but only read 32 bytes"
+  },
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  }
+ },
+ "102063": {
+  "Monster20_Invisible": {
+   "__error__": "ValueError: Expected to read 92 bytes, but only read 32 bytes"
+  },
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  }
+ },
+ "102022": {
+  "Monster20_Invisible": {
+   "__error__": "ValueError: Expected to read 92 bytes, but only read 32 bytes"
+  },
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  }
+ },
+ "102092": {
+  "Monster20_Invisible": {
+   "__error__": "ValueError: Expected to read 92 bytes, but only read 32 bytes"
+  },
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  }
+ },
+ "102095": {
+  "Monster20_Invisible": {
+   "__error__": "ValueError: Expected to read 92 bytes, but only read 32 bytes"
+  },
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  }
+ },
+ "102021": {
+  "Monster20_Invisible": {
+   "__error__": "ValueError: Expected to read 92 bytes, but only read 32 bytes"
+  },
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  }
+ },
+ "102096": {
+  "Monster20_Invisible": {
+   "__error__": "ValueError: Expected to read 92 bytes, but only read 32 bytes"
+  },
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  }
+ },
+ "102091": {
+  "Monster20_Invisible": {
+   "__error__": "ValueError: Expected to read 92 bytes, but only read 32 bytes"
+  },
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  }
+ },
+ "102064": {
+  "Monster20_Invisible": {
+   "__error__": "ValueError: Expected to read 92 bytes, but only read 32 bytes"
+  },
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  }
+ },
+ "102093": {
+  "Monster20_Invisible": {
+   "__error__": "ValueError: Expected to read 92 bytes, but only read 32 bytes"
+  },
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  }
+ },
+ "103272": {
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  },
+  "Monster32": {
+   "__error__": "ValueError: Expected to read 292 bytes, but only read 32 bytes"
+  },
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  }
+ },
+ "103242": {
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  },
+  "Monster32": {
+   "__error__": "ValueError: Expected to read 292 bytes, but only read 32 bytes"
+  },
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  }
+ },
+ "103241": {
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  },
+  "Monster32": {
+   "__error__": "ValueError: Expected to read 292 bytes, but only read 32 bytes"
+  },
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  }
+ },
+ "103202": {
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  },
+  "Monster32": {
+   "__error__": "ValueError: Expected to read 292 bytes, but only read 32 bytes"
+  },
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  }
+ },
+ "103271": {
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  },
+  "Monster32": {
+   "__error__": "ValueError: Expected to read 292 bytes, but only read 32 bytes"
+  },
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  }
+ },
+ "103201": {
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  },
+  "Monster32": {
+   "__error__": "ValueError: Expected to read 292 bytes, but only read 32 bytes"
+  },
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  }
+ },
+ "506001": {
+  "Boss60": {
+   "__error__": "ValueError: Expected to read 2348 bytes, but only read 32 bytes"
+  },
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "BossDeadCreateEffect": {
+   "__error__": "ValueError: Expected to read 92 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  },
+  "LayerCorrect": {
+   "__error__": "ValueError: Expected to read 60 bytes, but only read 32 bytes"
+  }
+ },
+ "700202": {
+  "EffectTransparencyController": {
+   "__error__": "ValueError: Expected to read 64 bytes, but only read 32 bytes"
+  },
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  },
+  "Teammate2": {
+   "__error__": "ValueError: Expected to read 516 bytes, but only read 32 bytes"
+  }
+ },
+ "700403": {
+  "EffectTransparencyController": {
+   "__error__": "ValueError: Expected to read 64 bytes, but only read 32 bytes"
+  },
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  },
+  "EffectDisableWhenZeroTransparency": {
+   "__error__": "ValueError: Expected to read 176 bytes, but only read 32 bytes"
+  },
+  "Teammate4": {
+   "__error__": "ValueError: Expected to read 600 bytes, but only read 32 bytes"
+  }
+ },
+ "501301": {
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  },
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Boss13": {
+   "__error__": "ValueError: Expected to read 536 bytes, but only read 32 bytes"
+  }
+ },
+ "501341": {
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  },
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "LayerCorrect": {
+   "__error__": "ValueError: Expected to read 60 bytes, but only read 32 bytes"
+  },
+  "Boss13Stage3FollowMissile": {
+   "__error__": "ValueError: Expected to read 348 bytes, but only read 32 bytes"
+  }
+ },
+ "501351": {
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  },
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "LayerCorrect": {
+   "__error__": "ValueError: Expected to read 60 bytes, but only read 32 bytes"
+  },
+  "Boss13Stage3FollowMissile": {
+   "__error__": "ValueError: Expected to read 348 bytes, but only read 32 bytes"
+  }
+ },
+ "103441": {
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  },
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Monster34": {
+   "__error__": "ValueError: Expected to read 224 bytes, but only read 32 bytes"
+  }
+ },
+ "103401": {
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  },
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Monster34": {
+   "__error__": "ValueError: Expected to read 224 bytes, but only read 32 bytes"
+  }
+ },
+ "102501": {
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  },
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Monster25": {
+   "__error__": "ValueError: Expected to read 404 bytes, but only read 32 bytes"
+  }
+ },
+ "102542": {
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  },
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Monster25": {
+   "__error__": "ValueError: Expected to read 788 bytes, but only read 32 bytes"
+  }
+ },
+ "102502": {
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  },
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Monster25": {
+   "__error__": "ValueError: Expected to read 788 bytes, but only read 32 bytes"
+  }
+ },
+ "102541": {
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  },
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Monster25": {
+   "__error__": "ValueError: Expected to read 404 bytes, but only read 32 bytes"
+  }
+ },
+ "505921": {
+  "Unity.Physics.Authoring.PhysicsBodyAuthoring": {
+   "__error__": "ValueError: Expected to read 160 bytes, but only read 32 bytes"
+  },
+  "Boss5921Authoring": {
+   "__error__": "ValueError: Expected to read 568 bytes, but only read 32 bytes"
+  },
+  "PathFindingAuthoring": {
+   "__error__": "ValueError: Expected to read 36 bytes, but only read 32 bytes"
+  },
+  "LockMotionZAuthoring": {
+   "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 28412
+   },
+   "m_Enabled": 1,
+   "m_Script": {
+    "m_FileID": 1,
+    "m_PathID": 2162
+   },
+   "m_Name": ""
+  },
+  "Unity.Physics.Authoring.PhysicsShapeAuthoring": {
+   "__error__": "ValueError: Expected to read 496 bytes, but only read 32 bytes"
+  },
+  "LayerCorrectAuthoring": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  }
+ },
+ "300302": {
+  "BossDeadCreateEffect": {
+   "__error__": "ValueError: Expected to read 92 bytes, but only read 32 bytes"
+  },
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Elite3": {
+   "__error__": "ValueError: Expected to read 132 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  }
+ },
+ "301501": {
+  "BossDeadCreateEffect": {
+   "__error__": "ValueError: Expected to read 92 bytes, but only read 32 bytes"
+  },
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  },
+  "Elite15": {
+   "__error__": "ValueError: Expected to read 376 bytes, but only read 32 bytes"
+  }
+ },
+ "101541": {
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  },
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Monster15": {
+   "__error__": "ValueError: Expected to read 192 bytes, but only read 32 bytes"
+  }
+ },
+ "101501": {
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  },
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Monster15": {
+   "__error__": "ValueError: Expected to read 192 bytes, but only read 32 bytes"
+  }
+ },
+ "301001": {
+  "Elite10": {
+   "__error__": "ValueError: Expected to read 1180 bytes, but only read 32 bytes"
+  },
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  },
+  "LayerCorrect": {
+   "__error__": "ValueError: Expected to read 60 bytes, but only read 32 bytes"
+  },
+  "BossDeadCreateEffect": {
+   "__error__": "ValueError: Expected to read 92 bytes, but only read 32 bytes"
+  }
+ },
+ "301521": {
+  "Elite15_Child": {
+   "__error__": "ValueError: Expected to read 104 bytes, but only read 32 bytes"
+  },
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  }
+ },
+ "301423": {
+  "Elite14_Child": {
+   "__error__": "ValueError: Expected to read 476 bytes, but only read 32 bytes"
+  },
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  }
+ },
+ "301422": {
+  "Elite14_Child": {
+   "__error__": "ValueError: Expected to read 476 bytes, but only read 32 bytes"
+  },
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  }
+ },
+ "301424": {
+  "Elite14_Child": {
+   "__error__": "ValueError: Expected to read 476 bytes, but only read 32 bytes"
+  },
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  }
+ },
+ "301421": {
+  "Elite14_Child": {
+   "__error__": "ValueError: Expected to read 476 bytes, but only read 32 bytes"
+  },
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  }
+ },
+ "105302": {
+  "Monster53": {
+   "__error__": "ValueError: Expected to read 356 bytes, but only read 32 bytes"
+  },
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  }
+ },
+ "105301": {
+  "Monster53": {
+   "__error__": "ValueError: Expected to read 356 bytes, but only read 32 bytes"
+  },
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  }
+ },
+ "103301": {
+  "Monster33": {
+   "__error__": "ValueError: Expected to read 172 bytes, but only read 32 bytes"
+  },
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  }
+ },
+ "103341": {
+  "Monster33": {
+   "__error__": "ValueError: Expected to read 172 bytes, but only read 32 bytes"
+  },
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  }
+ },
+ "300501": {
+  "BossDeadCreateEffect": {
+   "__error__": "ValueError: Expected to read 92 bytes, but only read 32 bytes"
+  },
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Elite5": {
+   "__error__": "ValueError: Expected to read 1012 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  }
+ },
+ "103501": {
+  "Monster35": {
+   "__error__": "ValueError: Expected to read 728 bytes, but only read 32 bytes"
+  },
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "LayerCorrect": {
+   "__error__": "ValueError: Expected to read 60 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  }
+ },
+ "500521": {
+  "Boss5_Hand": {
+   "__error__": "ValueError: Expected to read 224 bytes, but only read 32 bytes"
+  },
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  }
+ },
+ "306321": {
+  "BossDeadCreateEffect": {
+   "__error__": "ValueError: Expected to read 92 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  },
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Elite63Corner": {
+   "__error__": "ValueError: Expected to read 324 bytes, but only read 32 bytes"
+  }
+ },
+ "700412": {
+  "EffectTransparencyController": {
+   "__error__": "ValueError: Expected to read 64 bytes, but only read 32 bytes"
+  },
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Teammate4WallHItBox": {
+   "__error__": "ValueError: Expected to read 100 bytes, but only read 32 bytes"
+  }
+ },
+ "700401": {
+  "EffectTransparencyController": {
+   "__error__": "ValueError: Expected to read 64 bytes, but only read 32 bytes"
+  },
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  },
+  "EffectDisableWhenZeroTransparency": {
+   "__error__": "ValueError: Expected to read 176 bytes, but only read 32 bytes"
+  },
+  "Teammate4": {
+   "__error__": "ValueError: Expected to read 600 bytes, but only read 32 bytes"
+  }
+ },
+ "700411": {
+  "EffectTransparencyController": {
+   "__error__": "ValueError: Expected to read 64 bytes, but only read 32 bytes"
+  },
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Teammate4FuseController": {
+   "__error__": "ValueError: Expected to read 176 bytes, but only read 32 bytes"
+  }
+ },
+ "301441": {
+  "BossDeadCreateEffect": {
+   "__error__": "ValueError: Expected to read 92 bytes, but only read 32 bytes"
+  },
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  },
+  "Elite14_Stage2": {
+   "__error__": "ValueError: Expected to read 548 bytes, but only read 32 bytes"
+  }
+ },
+ "301401": {
+  "BossDeadCreateEffect": {
+   "__error__": "ValueError: Expected to read 92 bytes, but only read 32 bytes"
+  },
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Elite14": {
+   "__error__": "ValueError: Expected to read 552 bytes, but only read 32 bytes"
+  }
+ },
+ "505401": {
+  "BossDeadCreateEffect": {
+   "__error__": "ValueError: Expected to read 92 bytes, but only read 32 bytes"
+  },
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Boss54_Spawner": {
+   "__error__": "ValueError: Expected to read 132 bytes, but only read 32 bytes"
+  }
+ },
+ "300941": {
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  },
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  }
+ },
+ "300701": {
+  "BossDeadCreateEffect": {
+   "__error__": "ValueError: Expected to read 92 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  },
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Elite7": {
+   "__error__": "ValueError: Expected to read 564 bytes, but only read 32 bytes"
+  }
+ },
+ "305201": {
+  "BossDeadCreateEffect": {
+   "__error__": "ValueError: Expected to read 92 bytes, but only read 32 bytes"
+  },
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  },
+  "Elite52": {
+   "__error__": "ValueError: Expected to read 160 bytes, but only read 32 bytes"
+  }
+ },
+ "306101": {
+  "BossDeadCreateEffect": {
+   "__error__": "ValueError: Expected to read 92 bytes, but only read 32 bytes"
+  },
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  },
+  "Elite61": {
+   "__error__": "ValueError: Expected to read 516 bytes, but only read 32 bytes"
+  }
+ },
+ "305801": {
+  "BossDeadCreateEffect": {
+   "__error__": "ValueError: Expected to read 92 bytes, but only read 32 bytes"
+  },
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  },
+  "LayerCorrect": {
+   "__error__": "ValueError: Expected to read 60 bytes, but only read 32 bytes"
+  },
+  "Elite58": {
+   "__error__": "ValueError: Expected to read 252 bytes, but only read 32 bytes"
+  }
+ },
+ "300101": {
+  "BossDeadCreateEffect": {
+   "__error__": "ValueError: Expected to read 92 bytes, but only read 32 bytes"
+  },
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Elite1": {
+   "__error__": "ValueError: Expected to read 240 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  }
+ },
+ "306001": {
+  "BossDeadCreateEffect": {
+   "__error__": "ValueError: Expected to read 92 bytes, but only read 32 bytes"
+  },
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Elite60": {
+   "__error__": "ValueError: Expected to read 264 bytes, but only read 32 bytes"
+  }
+ },
+ "305701": {
+  "BossDeadCreateEffect": {
+   "__error__": "ValueError: Expected to read 92 bytes, but only read 32 bytes"
+  },
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  },
+  "Elite57": {
+   "__error__": "ValueError: Expected to read 328 bytes, but only read 32 bytes"
+  }
+ },
+ "305901": {
+  "BossDeadCreateEffect": {
+   "__error__": "ValueError: Expected to read 92 bytes, but only read 32 bytes"
+  },
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  },
+  "LayerCorrect": {
+   "__error__": "ValueError: Expected to read 60 bytes, but only read 32 bytes"
+  },
+  "Elite59": {
+   "__error__": "ValueError: Expected to read 220 bytes, but only read 32 bytes"
+  }
+ },
+ "305301": {
+  "BossDeadCreateEffect": {
+   "__error__": "ValueError: Expected to read 92 bytes, but only read 32 bytes"
+  },
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  },
+  "Elite53": {
+   "__error__": "ValueError: Expected to read 204 bytes, but only read 32 bytes"
+  }
+ },
+ "305001": {
+  "BossDeadCreateEffect": {
+   "__error__": "ValueError: Expected to read 92 bytes, but only read 32 bytes"
+  },
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "LayerCorrect": {
+   "__error__": "ValueError: Expected to read 60 bytes, but only read 32 bytes"
+  },
+  "Elite50": {
+   "__error__": "ValueError: Expected to read 332 bytes, but only read 32 bytes"
+  }
+ },
+ "305501": {
+  "BossDeadCreateEffect": {
+   "__error__": "ValueError: Expected to read 92 bytes, but only read 32 bytes"
+  },
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  },
+  "Elite55": {
+   "__error__": "ValueError: Expected to read 264 bytes, but only read 32 bytes"
+  }
+ },
+ "305601": {
+  "BossDeadCreateEffect": {
+   "__error__": "ValueError: Expected to read 92 bytes, but only read 32 bytes"
+  },
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  },
+  "Elite56": {
+   "__error__": "ValueError: Expected to read 316 bytes, but only read 32 bytes"
+  }
+ },
+ "110602": {
+  "Monster106": {
+   "__error__": "ValueError: Expected to read 172 bytes, but only read 32 bytes"
+  },
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  }
+ },
+ "506121": {
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  },
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Boss61ElectricNode": {
+   "__error__": "ValueError: Expected to read 272 bytes, but only read 32 bytes"
+  }
+ },
+ "110701": {
+  "Monster107": {
+   "__error__": "ValueError: Expected to read 192 bytes, but only read 32 bytes"
+  },
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  }
+ },
+ "500551": {
+  "Boss5_Child": {
+   "__error__": "ValueError: Expected to read 220 bytes, but only read 32 bytes"
+  },
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "LayerCorrect": {
+   "__error__": "ValueError: Expected to read 60 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  }
+ },
+ "300301": {
+  "BossDeadCreateEffect": {
+   "__error__": "ValueError: Expected to read 92 bytes, but only read 32 bytes"
+  },
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Elite3": {
+   "__error__": "ValueError: Expected to read 132 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  }
+ },
+ "103901": {
+  "Monster39": {
+   "__error__": "ValueError: Expected to read 588 bytes, but only read 32 bytes"
+  },
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  }
+ },
+ "101122": {
+  "Monster11_Body": {
+   "__error__": "ValueError: Expected to read 224 bytes, but only read 32 bytes"
+  },
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  }
+ },
+ "101121": {
+  "Monster11_Body": {
+   "__error__": "ValueError: Expected to read 224 bytes, but only read 32 bytes"
+  },
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  }
+ },
+ "104603": {
+  "Monster45_Egg": {
+   "__error__": "ValueError: Expected to read 132 bytes, but only read 32 bytes"
+  },
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  }
+ },
+ "103121": {
+  "Monster31_EyeUnit": {
+   "__error__": "ValueError: Expected to read 80 bytes, but only read 32 bytes"
+  },
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  }
+ },
+ "501221": {
+  "Boss12_Show": {
+   "__error__": "ValueError: Expected to read 100 bytes, but only read 32 bytes"
+  },
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "BossDeadCreateEffect": {
+   "__error__": "ValueError: Expected to read 92 bytes, but only read 32 bytes"
+  }
+ },
+ "800001": {
+  "PlayerController": {
+   "__error__": "ValueError: Expected to read 352 bytes, but only read 32 bytes"
+  },
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "UmbrellaShieldController": {
+   "__error__": "ValueError: Expected to read 112 bytes, but only read 32 bytes"
+  }
+ },
+ "300901": {
+  "Elite9": {
+   "__error__": "ValueError: Expected to read 1052 bytes, but only read 32 bytes"
+  },
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  },
+  "BossDeadCreateEffect": {
+   "__error__": "ValueError: Expected to read 92 bytes, but only read 32 bytes"
+  }
+ },
+ "500425": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Boss4_Tentacle": {
+   "__error__": "ValueError: Expected to read 176 bytes, but only read 32 bytes"
+  }
+ },
+ "104102": {
+  "Monster41": {
+   "__error__": "ValueError: Expected to read 436 bytes, but only read 32 bytes"
+  },
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  }
+ },
+ "101543": {
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  },
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Monster15": {
+   "__error__": "ValueError: Expected to read 192 bytes, but only read 32 bytes"
+  }
+ },
+ "101503": {
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  },
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Monster15": {
+   "__error__": "ValueError: Expected to read 192 bytes, but only read 32 bytes"
+  }
+ },
+ "306201": {
+  "Elite62": {
+   "__error__": "ValueError: Expected to read 988 bytes, but only read 32 bytes"
+  },
+  "BossDeadCreateEffect": {
+   "__error__": "ValueError: Expected to read 92 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  },
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  }
+ },
+ "199701": {
+  "Monster997": {
+   "__error__": "ValueError: Expected to read 120 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  },
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  }
+ },
+ "110501": {
+  "Monster105": {
+   "__error__": "ValueError: Expected to read 292 bytes, but only read 32 bytes"
+  },
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  }
+ },
+ "305401": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "BossDeadCreateEffect": {
+   "__error__": "ValueError: Expected to read 92 bytes, but only read 32 bytes"
+  },
+  "Elite54": {
+   "__error__": "ValueError: Expected to read 256 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  }
+ },
+ "101201": {
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  },
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Monster12": {
+   "__error__": "ValueError: Expected to read 200 bytes, but only read 32 bytes"
+  }
+ },
+ "101902": {
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  },
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Monster19": {
+   "__error__": "ValueError: Expected to read 256 bytes, but only read 32 bytes"
+  }
+ },
+ "101901": {
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  },
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Monster19": {
+   "__error__": "ValueError: Expected to read 1036 bytes, but only read 32 bytes"
+  }
+ },
+ "199501": {
+  "LayerCorrect": {
+   "__error__": "ValueError: Expected to read 60 bytes, but only read 32 bytes"
+  },
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Monster995": {
+   "__error__": "ValueError: Expected to read 324 bytes, but only read 32 bytes"
+  }
+ },
+ "199401": {
+  "LayerCorrect": {
+   "__error__": "ValueError: Expected to read 60 bytes, but only read 32 bytes"
+  },
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  },
+  "Monster994": {
+   "__error__": "ValueError: Expected to read 192 bytes, but only read 32 bytes"
+  }
+ },
+ "103101": {
+  "Monster31": {
+   "__error__": "ValueError: Expected to read 176 bytes, but only read 32 bytes"
+  },
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  }
+ },
+ "103102": {
+  "Monster31": {
+   "__error__": "ValueError: Expected to read 176 bytes, but only read 32 bytes"
+  },
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  }
+ },
+ "102741": {
+  "Monster27": {
+   "__error__": "ValueError: Expected to read 304 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  },
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  }
+ },
+ "102702": {
+  "Monster27": {
+   "__error__": "ValueError: Expected to read 304 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  },
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  }
+ },
+ "102742": {
+  "Monster27": {
+   "__error__": "ValueError: Expected to read 304 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  },
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  }
+ },
+ "102701": {
+  "Monster27": {
+   "__error__": "ValueError: Expected to read 304 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  },
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  }
+ },
+ "102273": {
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  },
+  "Monster22": {
+   "__error__": "ValueError: Expected to read 256 bytes, but only read 32 bytes"
+  },
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  }
+ },
+ "102202": {
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  },
+  "Monster22": {
+   "__error__": "ValueError: Expected to read 256 bytes, but only read 32 bytes"
+  },
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  }
+ },
+ "102201": {
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  },
+  "Monster22": {
+   "__error__": "ValueError: Expected to read 256 bytes, but only read 32 bytes"
+  },
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  }
+ },
+ "102243": {
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  },
+  "Monster22": {
+   "__error__": "ValueError: Expected to read 256 bytes, but only read 32 bytes"
+  },
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  }
+ },
+ "102272": {
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  },
+  "Monster22": {
+   "__error__": "ValueError: Expected to read 256 bytes, but only read 32 bytes"
+  },
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  }
+ },
+ "102203": {
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  },
+  "Monster22": {
+   "__error__": "ValueError: Expected to read 256 bytes, but only read 32 bytes"
+  },
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  }
+ },
+ "102242": {
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  },
+  "Monster22": {
+   "__error__": "ValueError: Expected to read 256 bytes, but only read 32 bytes"
+  },
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  }
+ },
+ "700402": {
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  },
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "EffectDisableWhenZeroTransparency": {
+   "__error__": "ValueError: Expected to read 176 bytes, but only read 32 bytes"
+  },
+  "EffectTransparencyController": {
+   "__error__": "ValueError: Expected to read 64 bytes, but only read 32 bytes"
+  },
+  "Teammate4": {
+   "__error__": "ValueError: Expected to read 600 bytes, but only read 32 bytes"
+  }
+ },
+ "505923": {
+  "LockMotionZAuthoring": {
+   "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 78169
+   },
+   "m_Enabled": 1,
+   "m_Script": {
+    "m_FileID": 1,
+    "m_PathID": 2162
+   },
+   "m_Name": ""
+  },
+  "Unity.Physics.Authoring.PhysicsShapeAuthoring": {
+   "__error__": "ValueError: Expected to read 496 bytes, but only read 32 bytes"
+  },
+  "PathFindingAuthoring": {
+   "__error__": "ValueError: Expected to read 36 bytes, but only read 32 bytes"
+  },
+  "LayerCorrectAuthoring": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  },
+  "Unity.Physics.Authoring.PhysicsBodyAuthoring": {
+   "__error__": "ValueError: Expected to read 160 bytes, but only read 32 bytes"
+  },
+  "Boss5921Authoring": {
+   "__error__": "ValueError: Expected to read 568 bytes, but only read 32 bytes"
+  }
+ },
+ "501451": {
+  "LayerCorrect": {
+   "__error__": "ValueError: Expected to read 60 bytes, but only read 32 bytes"
+  },
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  },
+  "Boss14_Barrier": {
+   "__error__": "ValueError: Expected to read 72 bytes, but only read 32 bytes"
+  }
+ },
+ "500552": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Boss5_Child": {
+   "__error__": "ValueError: Expected to read 220 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  },
+  "LayerCorrect": {
+   "__error__": "ValueError: Expected to read 60 bytes, but only read 32 bytes"
+  }
+ },
+ "100902": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Monster9": {
+   "__error__": "ValueError: Expected to read 200 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  }
+ },
+ "101302": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Monster13": {
+   "__error__": "ValueError: Expected to read 172 bytes, but only read 32 bytes"
+  }
+ },
+ "101542": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Monster15": {
+   "__error__": "ValueError: Expected to read 192 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  }
+ },
+ "300401": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Elite4": {
+   "__error__": "ValueError: Expected to read 212 bytes, but only read 32 bytes"
+  },
+  "BossDeadCreateEffect": {
+   "__error__": "ValueError: Expected to read 92 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  }
+ },
+ "101004": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Monster10": {
+   "__error__": "ValueError: Expected to read 196 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  }
+ },
+ "101303": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Monster13": {
+   "__error__": "ValueError: Expected to read 172 bytes, but only read 32 bytes"
+  }
+ },
+ "101001": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Monster10": {
+   "__error__": "ValueError: Expected to read 196 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  }
+ },
+ "300821": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "UnityEngine.Rendering.Universal.Light2D": {
+   "__error__": "ValueError: Expected to read 272 bytes, but only read 32 bytes"
+  },
+  "Elite8_Child": {
+   "__error__": "ValueError: Expected to read 124 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  }
+ },
+ "101044": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Monster10": {
+   "__error__": "ValueError: Expected to read 196 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  }
+ },
+ "300421": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Elite4_Child": {
+   "__error__": "ValueError: Expected to read 148 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  }
+ },
+ "101043": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Monster10": {
+   "__error__": "ValueError: Expected to read 196 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  }
+ },
+ "101502": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Monster15": {
+   "__error__": "ValueError: Expected to read 192 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  }
+ },
+ "300921": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Elite9_BodyInvisible": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  }
+ },
+ "101301": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Monster13": {
+   "__error__": "ValueError: Expected to read 172 bytes, but only read 32 bytes"
+  }
+ },
+ "500501": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Boss5_MainAttack": {
+   "__error__": "ValueError: Expected to read 184 bytes, but only read 32 bytes"
+  },
+  "BossDeadCreateEffect": {
+   "__error__": "ValueError: Expected to read 92 bytes, but only read 32 bytes"
+  },
+  "Boss5": {
+   "__error__": "ValueError: Expected to read 668 bytes, but only read 32 bytes"
+  },
+  "Boss5_Ground": {
+   "__error__": "ValueError: Expected to read 108 bytes, but only read 32 bytes"
+  }
+ },
+ "500201": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Boss2": {
+   "__error__": "ValueError: Expected to read 332 bytes, but only read 32 bytes"
+  },
+  "BossDeadCreateEffect": {
+   "__error__": "ValueError: Expected to read 92 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  }
+ },
+ "300801": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  },
+  "Elite8": {
+   "__error__": "ValueError: Expected to read 560 bytes, but only read 32 bytes"
+  },
+  "BossDeadCreateEffect": {
+   "__error__": "ValueError: Expected to read 92 bytes, but only read 32 bytes"
+  }
+ },
+ "101003": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Monster10": {
+   "__error__": "ValueError: Expected to read 196 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  }
+ },
+ "300601": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Elite6": {
+   "__error__": "ValueError: Expected to read 280 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  },
+  "BossDeadCreateEffect": {
+   "__error__": "ValueError: Expected to read 92 bytes, but only read 32 bytes"
+  }
+ },
+ "101042": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Monster10": {
+   "__error__": "ValueError: Expected to read 196 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  }
+ },
+ "101041": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Monster10": {
+   "__error__": "ValueError: Expected to read 196 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  }
+ },
+ "101006": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  },
+  "Monster10_2": {
+   "__error__": "ValueError: Expected to read 124 bytes, but only read 32 bytes"
+  }
+ },
+ "100501": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Monster5": {
+   "__error__": "ValueError: Expected to read 176 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  }
+ },
+ "100901": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Monster9": {
+   "__error__": "ValueError: Expected to read 200 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  }
+ },
+ "500554": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Boss5_Rock": {
+   "__error__": "ValueError: Expected to read 92 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  }
+ },
+ "505721": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  },
+  "Boss57_Child": {
+   "__error__": "ValueError: Expected to read 116 bytes, but only read 32 bytes"
+  }
+ },
+ "101047": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Monster10_2": {
+   "__error__": "ValueError: Expected to read 124 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  }
+ },
+ "100321": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Monster3_Child": {
+   "__error__": "ValueError: Expected to read 160 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  }
+ },
+ "101046": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  },
+  "Monster10_2": {
+   "__error__": "ValueError: Expected to read 124 bytes, but only read 32 bytes"
+  }
+ },
+ "101007": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Monster10_2": {
+   "__error__": "ValueError: Expected to read 124 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  }
+ },
+ "101045": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  },
+  "Monster10_2": {
+   "__error__": "ValueError: Expected to read 124 bytes, but only read 32 bytes"
+  }
+ },
+ "101002": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Monster10": {
+   "__error__": "ValueError: Expected to read 196 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  }
+ },
+ "500553": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  },
+  "Boss5_LargeTentacle": {
+   "__error__": "ValueError: Expected to read 136 bytes, but only read 32 bytes"
+  },
+  "LayerCorrect": {
+   "__error__": "ValueError: Expected to read 60 bytes, but only read 32 bytes"
+  }
+ },
+ "100541": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Monster5": {
+   "__error__": "ValueError: Expected to read 176 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  }
+ },
+ "101005": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  },
+  "Monster10_2": {
+   "__error__": "ValueError: Expected to read 124 bytes, but only read 32 bytes"
+  }
+ },
+ "100741": {
+  "Monster7": {
+   "__error__": "ValueError: Expected to read 344 bytes, but only read 32 bytes"
+  },
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  }
+ },
+ "100701": {
+  "Monster7": {
+   "__error__": "ValueError: Expected to read 344 bytes, but only read 32 bytes"
+  },
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  }
+ },
+ "100771": {
+  "Monster7": {
+   "__error__": "ValueError: Expected to read 344 bytes, but only read 32 bytes"
+  },
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  }
+ },
+ "100143": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  },
+  "Monster1": {
+   "__error__": "ValueError: Expected to read 296 bytes, but only read 32 bytes"
+  }
+ },
+ "100103": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  },
+  "Monster1": {
+   "__error__": "ValueError: Expected to read 296 bytes, but only read 32 bytes"
+  }
+ },
+ "100141": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  },
+  "Monster1": {
+   "__error__": "ValueError: Expected to read 296 bytes, but only read 32 bytes"
+  }
+ },
+ "100142": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  },
+  "Monster1": {
+   "__error__": "ValueError: Expected to read 296 bytes, but only read 32 bytes"
+  }
+ },
+ "100101": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  },
+  "Monster1": {
+   "__error__": "ValueError: Expected to read 296 bytes, but only read 32 bytes"
+  }
+ },
+ "100171": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  },
+  "Monster1": {
+   "__error__": "ValueError: Expected to read 296 bytes, but only read 32 bytes"
+  }
+ },
+ "100172": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  },
+  "Monster1": {
+   "__error__": "ValueError: Expected to read 296 bytes, but only read 32 bytes"
+  }
+ },
+ "100102": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  },
+  "Monster1": {
+   "__error__": "ValueError: Expected to read 296 bytes, but only read 32 bytes"
+  }
+ },
+ "100173": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  },
+  "Monster1": {
+   "__error__": "ValueError: Expected to read 296 bytes, but only read 32 bytes"
+  }
+ },
+ "101922": {
+  "Monster19_Team": {
+   "__error__": "ValueError: Expected to read 108 bytes, but only read 32 bytes"
+  },
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  }
+ },
+ "101921": {
+  "Monster19_Team": {
+   "__error__": "ValueError: Expected to read 108 bytes, but only read 32 bytes"
+  },
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  }
+ },
+ "500621": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Boss6_Stage2": {
+   "__error__": "ValueError: Expected to read 1800 bytes, but only read 32 bytes"
+  },
+  "Boss6_MeteorGenerator": {
+   "__error__": "ValueError: Expected to read 48 bytes, but only read 32 bytes"
+  }
+ },
+ "103872": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Monster38": {
+   "__error__": "ValueError: Expected to read 236 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  },
+  "LayerCorrect": {
+   "__error__": "ValueError: Expected to read 60 bytes, but only read 32 bytes"
+  }
+ },
+ "110101": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  },
+  "Monster101": {
+   "__error__": "ValueError: Expected to read 416 bytes, but only read 32 bytes"
+  }
+ },
+ "104201": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Monster42": {
+   "__error__": "ValueError: Expected to read 676 bytes, but only read 32 bytes"
+  }
+ },
+ "500901": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Boss9": {
+   "__error__": "ValueError: Expected to read 496 bytes, but only read 32 bytes"
+  },
+  "BossDeadCreateEffect": {
+   "__error__": "ValueError: Expected to read 92 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  }
+ },
+ "102802": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Monster28": {
+   "__error__": "ValueError: Expected to read 236 bytes, but only read 32 bytes"
+  }
+ },
+ "105202": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Monster52": {
+   "__error__": "ValueError: Expected to read 248 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  }
+ },
+ "104202": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Monster42": {
+   "__error__": "ValueError: Expected to read 676 bytes, but only read 32 bytes"
+  }
+ },
+ "102842": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Monster28": {
+   "__error__": "ValueError: Expected to read 236 bytes, but only read 32 bytes"
+  }
+ },
+ "104501": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Monster45": {
+   "__error__": "ValueError: Expected to read 248 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  }
+ },
+ "102074": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Monster20": {
+   "__error__": "ValueError: Expected to read 304 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  }
+ },
+ "102101": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Monster21": {
+   "__error__": "ValueError: Expected to read 324 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  }
+ },
+ "105541": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Monster55": {
+   "__error__": "ValueError: Expected to read 260 bytes, but only read 32 bytes"
+  }
+ },
+ "199801": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  },
+  "UnitBase": {
+   "__error__": "ValueError: Expected to read 64 bytes, but only read 32 bytes"
+  }
+ },
+ "105401": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  },
+  "Monster54": {
+   "__error__": "ValueError: Expected to read 260 bytes, but only read 32 bytes"
+  }
+ },
+ "111002": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Monster110": {
+   "__error__": "ValueError: Expected to read 156 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  }
+ },
+ "102072": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Monster20": {
+   "__error__": "ValueError: Expected to read 304 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  }
+ },
+ "505423": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "BossDeadCreateEffect": {
+   "__error__": "ValueError: Expected to read 92 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  },
+  "LayerCorrect": {
+   "__error__": "ValueError: Expected to read 60 bytes, but only read 32 bytes"
+  },
+  "Boss54": {
+   "__error__": "ValueError: Expected to read 456 bytes, but only read 32 bytes"
+  }
+ },
+ "103702": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Monster37": {
+   "__error__": "ValueError: Expected to read 212 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  }
+ },
+ "105501": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Monster55": {
+   "__error__": "ValueError: Expected to read 260 bytes, but only read 32 bytes"
+  }
+ },
+ "306221": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  },
+  "BossDeadCreateEffect": {
+   "__error__": "ValueError: Expected to read 92 bytes, but only read 32 bytes"
+  },
+  "Elite62Body": {
+   "__error__": "ValueError: Expected to read 188 bytes, but only read 32 bytes"
+  }
+ },
+ "505701": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "BossDeadCreateEffect": {
+   "__error__": "ValueError: Expected to read 92 bytes, but only read 32 bytes"
+  },
+  "Boss57": {
+   "__error__": "ValueError: Expected to read 652 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  }
+ },
+ "101641": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Monster16": {
+   "__error__": "ValueError: Expected to read 164 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  }
+ },
+ "500801": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Boss8": {
+   "__error__": "ValueError: Expected to read 876 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  }
+ },
+ "104222": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Monster42_Head": {
+   "__error__": "ValueError: Expected to read 76 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  }
+ },
+ "104802": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Monster48": {
+   "__error__": "ValueError: Expected to read 188 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  }
+ },
+ "100844": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  },
+  "Monster8_3": {
+   "__error__": "ValueError: Expected to read 296 bytes, but only read 32 bytes"
+  }
+ },
+ "101102": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Monster11": {
+   "__error__": "ValueError: Expected to read 176 bytes, but only read 32 bytes"
+  }
+ },
+ "501331": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Boss13_Stage3": {
+   "__error__": "ValueError: Expected to read 2616 bytes, but only read 32 bytes"
+  }
+ },
+ "505802": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "BossDeadCreateEffect": {
+   "__error__": "ValueError: Expected to read 92 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  },
+  "Boss58_2": {
+   "__error__": "ValueError: Expected to read 1028 bytes, but only read 32 bytes"
+  },
+  "LayerCorrect": {
+   "__error__": "ValueError: Expected to read 60 bytes, but only read 32 bytes"
+  }
+ },
+ "301601": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  },
+  "Elite16": {
+   "__error__": "ValueError: Expected to read 212 bytes, but only read 32 bytes"
+  }
+ },
+ "110401": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  },
+  "Monster104": {
+   "__error__": "ValueError: Expected to read 244 bytes, but only read 32 bytes"
+  }
+ },
+ "102141": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Monster21": {
+   "__error__": "ValueError: Expected to read 324 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  }
+ },
+ "104301": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Monster43": {
+   "__error__": "ValueError: Expected to read 392 bytes, but only read 32 bytes"
+  },
+  "LayerCorrect": {
+   "__error__": "ValueError: Expected to read 60 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  }
+ },
+ "505201": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "BossDeadCreateEffect": {
+   "__error__": "ValueError: Expected to read 92 bytes, but only read 32 bytes"
+  },
+  "LayerCorrect": {
+   "__error__": "ValueError: Expected to read 60 bytes, but only read 32 bytes"
+  },
+  "Boss52": {
+   "__error__": "ValueError: Expected to read 1504 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  }
+ },
+ "505001": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "BossDeadCreateEffect": {
+   "__error__": "ValueError: Expected to read 92 bytes, but only read 32 bytes"
+  },
+  "Boss50": {
+   "__error__": "ValueError: Expected to read 932 bytes, but only read 32 bytes"
+  },
+  "LayerCorrect": {
+   "__error__": "ValueError: Expected to read 60 bytes, but only read 32 bytes"
+  }
+ },
+ "301202": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "BossDeadCreateEffect": {
+   "__error__": "ValueError: Expected to read 92 bytes, but only read 32 bytes"
+  },
+  "Elite12_2": {
+   "__error__": "ValueError: Expected to read 572 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  }
+ },
+ "105502": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Monster55": {
+   "__error__": "ValueError: Expected to read 260 bytes, but only read 32 bytes"
+  }
+ },
+ "500651": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Boss6_LongChild": {
+   "__error__": "ValueError: Expected to read 372 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  }
+ },
+ "101601": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Monster16": {
+   "__error__": "ValueError: Expected to read 164 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  }
+ },
+ "104801": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Monster48": {
+   "__error__": "ValueError: Expected to read 188 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  }
+ },
+ "505424": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "BossDeadCreateEffect": {
+   "__error__": "ValueError: Expected to read 92 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  },
+  "LayerCorrect": {
+   "__error__": "ValueError: Expected to read 60 bytes, but only read 32 bytes"
+  },
+  "Boss54": {
+   "__error__": "ValueError: Expected to read 456 bytes, but only read 32 bytes"
+  }
+ },
+ "101642": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Monster16": {
+   "__error__": "ValueError: Expected to read 188 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  }
+ },
+ "505101": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "BossDeadCreateEffect": {
+   "__error__": "ValueError: Expected to read 92 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  },
+  "LayerCorrect": {
+   "__error__": "ValueError: Expected to read 60 bytes, but only read 32 bytes"
+  },
+  "Boss51_Hand": {
+   "__error__": "ValueError: Expected to read 188 bytes, but only read 32 bytes"
+  },
+  "Boss51": {
+   "__error__": "ValueError: Expected to read 844 bytes, but only read 32 bytes"
+  }
+ },
+ "100802": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  },
+  "Monster8": {
+   "__error__": "ValueError: Expected to read 184 bytes, but only read 32 bytes"
+  }
+ },
+ "102943": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Monster29": {
+   "__error__": "ValueError: Expected to read 128 bytes, but only read 32 bytes"
+  }
+ },
+ "110901": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  },
+  "Monster109": {
+   "__error__": "ValueError: Expected to read 148 bytes, but only read 32 bytes"
+  }
+ },
+ "102044": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Monster20": {
+   "__error__": "ValueError: Expected to read 304 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  }
+ },
+ "110202": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  },
+  "Monster102": {
+   "__error__": "ValueError: Expected to read 352 bytes, but only read 32 bytes"
+  }
+ },
+ "501001": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Boss10": {
+   "__error__": "ValueError: Expected to read 1116 bytes, but only read 32 bytes"
+  }
+ },
+ "105002": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Monster50": {
+   "__error__": "ValueError: Expected to read 212 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  }
+ },
+ "111101": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Monster111": {
+   "__error__": "ValueError: Expected to read 160 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  }
+ },
+ "102944": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Monster29": {
+   "__error__": "ValueError: Expected to read 128 bytes, but only read 32 bytes"
+  }
+ },
+ "103602": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Monster36": {
+   "__error__": "ValueError: Expected to read 332 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  }
+ },
+ "110801": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Monster108": {
+   "__error__": "ValueError: Expected to read 216 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  }
+ },
+ "301301": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "BossDeadCreateEffect": {
+   "__error__": "ValueError: Expected to read 92 bytes, but only read 32 bytes"
+  },
+  "Elite13": {
+   "__error__": "ValueError: Expected to read 1272 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  }
+ },
+ "102941": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Monster29": {
+   "__error__": "ValueError: Expected to read 128 bytes, but only read 32 bytes"
+  }
+ },
+ "105621": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  },
+  "Monster56": {
+   "__error__": "ValueError: Expected to read 452 bytes, but only read 32 bytes"
+  }
+ },
+ "104221": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Monster42_Head": {
+   "__error__": "ValueError: Expected to read 76 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  }
+ },
+ "110201": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  },
+  "Monster102": {
+   "__error__": "ValueError: Expected to read 352 bytes, but only read 32 bytes"
+  }
+ },
+ "501201": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Boss12": {
+   "__error__": "ValueError: Expected to read 396 bytes, but only read 32 bytes"
+  },
+  "BossDeadCreateEffect": {
+   "__error__": "ValueError: Expected to read 92 bytes, but only read 32 bytes"
+  }
+ },
+ "105602": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  },
+  "Monster56": {
+   "__error__": "ValueError: Expected to read 452 bytes, but only read 32 bytes"
+  }
+ },
+ "301101": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "BossDeadCreateEffect": {
+   "__error__": "ValueError: Expected to read 92 bytes, but only read 32 bytes"
+  },
+  "Elite11_Spawner": {
+   "__error__": "ValueError: Expected to read 60 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  },
+  "Elite11": {
+   "__error__": "ValueError: Expected to read 952 bytes, but only read 32 bytes"
+  }
+ },
+ "500831": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Boss8_SkullBullet": {
+   "__error__": "ValueError: Expected to read 76 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  }
+ },
+ "102841": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Monster28": {
+   "__error__": "ValueError: Expected to read 236 bytes, but only read 32 bytes"
+  }
+ },
+ "104901": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Monster49": {
+   "__error__": "ValueError: Expected to read 204 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  }
+ },
+ "102071": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Monster20": {
+   "__error__": "ValueError: Expected to read 304 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  }
+ },
+ "101101": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Monster11": {
+   "__error__": "ValueError: Expected to read 176 bytes, but only read 32 bytes"
+  }
+ },
+ "102002": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Monster20": {
+   "__error__": "ValueError: Expected to read 304 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  }
+ },
+ "501421": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  },
+  "Boss14_Body": {
+   "__error__": "ValueError: Expected to read 308 bytes, but only read 32 bytes"
+  }
+ },
+ "104122": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Monster41_Head": {
+   "__error__": "ValueError: Expected to read 84 bytes, but only read 32 bytes"
+  }
+ },
+ "104101": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Monster41": {
+   "__error__": "ValueError: Expected to read 436 bytes, but only read 32 bytes"
+  }
+ },
+ "105321": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Monster53_Invisible": {
+   "__error__": "ValueError: Expected to read 180 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  }
+ },
+ "103701": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Monster37": {
+   "__error__": "ValueError: Expected to read 212 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  }
+ },
+ "102003": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Monster20": {
+   "__error__": "ValueError: Expected to read 304 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  }
+ },
+ "505601": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "BossDeadCreateEffect": {
+   "__error__": "ValueError: Expected to read 92 bytes, but only read 32 bytes"
+  },
+  "LayerCorrect": {
+   "__error__": "ValueError: Expected to read 60 bytes, but only read 32 bytes"
+  },
+  "Boss56": {
+   "__error__": "ValueError: Expected to read 2560 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  }
+ },
+ "103921": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Monster39_Drone": {
+   "__error__": "ValueError: Expected to read 268 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  }
+ },
+ "104602": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  }
+ },
+ "100874": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  },
+  "Monster8_3": {
+   "__error__": "ValueError: Expected to read 296 bytes, but only read 32 bytes"
+  }
+ },
+ "500601": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Boss6": {
+   "__error__": "ValueError: Expected to read 2032 bytes, but only read 32 bytes"
+  },
+  "Boss6_DirtGenerator": {
+   "__error__": "ValueError: Expected to read 152 bytes, but only read 32 bytes"
+  }
+ },
+ "500701": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Boss7": {
+   "__error__": "ValueError: Expected to read 784 bytes, but only read 32 bytes"
+  },
+  "BossDeadCreateEffect": {
+   "__error__": "ValueError: Expected to read 92 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  }
+ },
+ "100843": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  },
+  "Monster8_3": {
+   "__error__": "ValueError: Expected to read 296 bytes, but only read 32 bytes"
+  }
+ },
+ "102004": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Monster20": {
+   "__error__": "ValueError: Expected to read 304 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  }
+ },
+ "104302": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Monster43": {
+   "__error__": "ValueError: Expected to read 440 bytes, but only read 32 bytes"
+  },
+  "LayerCorrect": {
+   "__error__": "ValueError: Expected to read 60 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  }
+ },
+ "104002": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  },
+  "Monster40": {
+   "__error__": "ValueError: Expected to read 428 bytes, but only read 32 bytes"
+  }
+ },
+ "105102": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  },
+  "Monster51": {
+   "__error__": "ValueError: Expected to read 312 bytes, but only read 32 bytes"
+  }
+ },
+ "103802": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Monster38": {
+   "__error__": "ValueError: Expected to read 236 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  },
+  "LayerCorrect": {
+   "__error__": "ValueError: Expected to read 60 bytes, but only read 32 bytes"
+  }
+ },
+ "105201": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Monster52": {
+   "__error__": "ValueError: Expected to read 248 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  }
+ },
+ "103801": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Monster38": {
+   "__error__": "ValueError: Expected to read 236 bytes, but only read 32 bytes"
+  },
+  "LayerCorrect": {
+   "__error__": "ValueError: Expected to read 60 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  }
+ },
+ "102001": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Monster20": {
+   "__error__": "ValueError: Expected to read 304 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  }
+ },
+ "104121": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Monster41_Head": {
+   "__error__": "ValueError: Expected to read 84 bytes, but only read 32 bytes"
+  }
+ },
+ "105601": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  },
+  "Monster56": {
+   "__error__": "ValueError: Expected to read 452 bytes, but only read 32 bytes"
+  }
+ },
+ "110103": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  },
+  "Monster101": {
+   "__error__": "ValueError: Expected to read 416 bytes, but only read 32 bytes"
+  }
+ },
+ "111001": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  },
+  "Monster110": {
+   "__error__": "ValueError: Expected to read 156 bytes, but only read 32 bytes"
+  }
+ },
+ "110102": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  },
+  "Monster101": {
+   "__error__": "ValueError: Expected to read 416 bytes, but only read 32 bytes"
+  }
+ },
+ "101802": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Monster18": {
+   "__error__": "ValueError: Expected to read 252 bytes, but only read 32 bytes"
+  }
+ },
+ "104701": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Monster47": {
+   "__error__": "ValueError: Expected to read 196 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  }
+ },
+ "110601": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Monster106": {
+   "__error__": "ValueError: Expected to read 172 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  }
+ },
+ "100873": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  },
+  "Monster8_3": {
+   "__error__": "ValueError: Expected to read 296 bytes, but only read 32 bytes"
+  }
+ },
+ "103842": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Monster38": {
+   "__error__": "ValueError: Expected to read 236 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  },
+  "LayerCorrect": {
+   "__error__": "ValueError: Expected to read 60 bytes, but only read 32 bytes"
+  }
+ },
+ "301121": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Elite11_Child": {
+   "__error__": "ValueError: Expected to read 316 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  }
+ },
+ "105542": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Monster55": {
+   "__error__": "ValueError: Expected to read 260 bytes, but only read 32 bytes"
+  }
+ },
+ "104502": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Monster45_2": {
+   "__error__": "ValueError: Expected to read 64 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  }
+ },
+ "105101": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  },
+  "Monster51": {
+   "__error__": "ValueError: Expected to read 312 bytes, but only read 32 bytes"
+  }
+ },
+ "100803": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  },
+  "Monster8_3": {
+   "__error__": "ValueError: Expected to read 272 bytes, but only read 32 bytes"
+  }
+ },
+ "102902": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Monster29": {
+   "__error__": "ValueError: Expected to read 128 bytes, but only read 32 bytes"
+  }
+ },
+ "105622": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  },
+  "Monster56": {
+   "__error__": "ValueError: Expected to read 452 bytes, but only read 32 bytes"
+  }
+ },
+ "102942": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Monster29": {
+   "__error__": "ValueError: Expected to read 128 bytes, but only read 32 bytes"
+  }
+ },
+ "505501": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "BossDeadCreateEffect": {
+   "__error__": "ValueError: Expected to read 92 bytes, but only read 32 bytes"
+  },
+  "Boss55": {
+   "__error__": "ValueError: Expected to read 916 bytes, but only read 32 bytes"
+  },
+  "LayerCorrect": {
+   "__error__": "ValueError: Expected to read 60 bytes, but only read 32 bytes"
+  }
+ },
+ "102901": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Monster29": {
+   "__error__": "ValueError: Expected to read 128 bytes, but only read 32 bytes"
+  }
+ },
+ "100804": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  },
+  "Monster8_3": {
+   "__error__": "ValueError: Expected to read 272 bytes, but only read 32 bytes"
+  }
+ },
+ "506101": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "BossDeadCreateEffect": {
+   "__error__": "ValueError: Expected to read 92 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  },
+  "Boss61": {
+   "__error__": "ValueError: Expected to read 5544 bytes, but only read 32 bytes"
+  }
+ },
+ "101801": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Monster18": {
+   "__error__": "ValueError: Expected to read 252 bytes, but only read 32 bytes"
+  }
+ },
+ "500821": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  },
+  "Boss8_Knife": {
+   "__error__": "ValueError: Expected to read 112 bytes, but only read 32 bytes"
+  }
+ },
+ "105322": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Monster53_Invisible": {
+   "__error__": "ValueError: Expected to read 180 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  }
+ },
+ "501401": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "BossDeadCreateEffect": {
+   "__error__": "ValueError: Expected to read 92 bytes, but only read 32 bytes"
+  },
+  "Boss14": {
+   "__error__": "ValueError: Expected to read 468 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  }
+ },
+ "102801": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Monster28": {
+   "__error__": "ValueError: Expected to read 236 bytes, but only read 32 bytes"
+  }
+ },
+ "110702": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Monster107_2": {
+   "__error__": "ValueError: Expected to read 240 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  }
+ },
+ "505901": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "BossDeadCreateEffect": {
+   "__error__": "ValueError: Expected to read 92 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  },
+  "Boss59": {
+   "__error__": "ValueError: Expected to read 1224 bytes, but only read 32 bytes"
+  },
+  "LayerCorrect": {
+   "__error__": "ValueError: Expected to read 60 bytes, but only read 32 bytes"
+  }
+ },
+ "505421": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "BossDeadCreateEffect": {
+   "__error__": "ValueError: Expected to read 92 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  },
+  "LayerCorrect": {
+   "__error__": "ValueError: Expected to read 60 bytes, but only read 32 bytes"
+  },
+  "Boss54": {
+   "__error__": "ValueError: Expected to read 456 bytes, but only read 32 bytes"
+  }
+ },
+ "500622": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Boss6_Body": {
+   "__error__": "ValueError: Expected to read 436 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  }
+ },
+ "105402": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  },
+  "Monster54": {
+   "__error__": "ValueError: Expected to read 260 bytes, but only read 32 bytes"
+  }
+ },
+ "199802": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  },
+  "UnitBase": {
+   "__error__": "ValueError: Expected to read 64 bytes, but only read 32 bytes"
+  }
+ },
+ "104001": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  },
+  "Monster40": {
+   "__error__": "ValueError: Expected to read 428 bytes, but only read 32 bytes"
+  }
+ },
+ "110301": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Monster103": {
+   "__error__": "ValueError: Expected to read 372 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  }
+ },
+ "505801": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "BossDeadCreateEffect": {
+   "__error__": "ValueError: Expected to read 92 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  },
+  "Boss58_1": {
+   "__error__": "ValueError: Expected to read 1404 bytes, but only read 32 bytes"
+  },
+  "LayerCorrect": {
+   "__error__": "ValueError: Expected to read 60 bytes, but only read 32 bytes"
+  }
+ },
+ "100872": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  },
+  "Monster8": {
+   "__error__": "ValueError: Expected to read 196 bytes, but only read 32 bytes"
+  }
+ },
+ "102041": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Monster20": {
+   "__error__": "ValueError: Expected to read 304 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  }
+ },
+ "103603": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Monster36": {
+   "__error__": "ValueError: Expected to read 332 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  }
+ },
+ "105001": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Monster50": {
+   "__error__": "ValueError: Expected to read 212 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  }
+ },
+ "505422": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "BossDeadCreateEffect": {
+   "__error__": "ValueError: Expected to read 92 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  },
+  "LayerCorrect": {
+   "__error__": "ValueError: Expected to read 60 bytes, but only read 32 bytes"
+  },
+  "Boss54": {
+   "__error__": "ValueError: Expected to read 456 bytes, but only read 32 bytes"
+  }
+ },
+ "301201": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "BossDeadCreateEffect": {
+   "__error__": "ValueError: Expected to read 92 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  },
+  "Elite12_1": {
+   "__error__": "ValueError: Expected to read 608 bytes, but only read 32 bytes"
+  }
+ },
+ "500652": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Boss6_LongChildBody": {
+   "__error__": "ValueError: Expected to read 276 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  }
+ },
+ "102042": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Monster20": {
+   "__error__": "ValueError: Expected to read 304 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  }
+ },
+ "103521": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  },
+  "Monster35_Barrier": {
+   "__error__": "ValueError: Expected to read 228 bytes, but only read 32 bytes"
+  }
+ },
+ "110203": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  },
+  "Monster102": {
+   "__error__": "ValueError: Expected to read 352 bytes, but only read 32 bytes"
+  }
+ },
+ "110603": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  },
+  "Monster106_3": {
+   "__error__": "ValueError: Expected to read 192 bytes, but only read 32 bytes"
+  }
+ },
+ "102073": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Monster20": {
+   "__error__": "ValueError: Expected to read 304 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  }
+ },
+ "102043": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Monster20": {
+   "__error__": "ValueError: Expected to read 304 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  }
+ },
+ "103601": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Monster36": {
+   "__error__": "ValueError: Expected to read 332 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  }
+ },
+ "102171": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Monster21": {
+   "__error__": "ValueError: Expected to read 324 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  }
+ },
+ "100842": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  },
+  "Monster8": {
+   "__error__": "ValueError: Expected to read 208 bytes, but only read 32 bytes"
+  }
+ },
+ "500653": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Boss6_Child": {
+   "__error__": "ValueError: Expected to read 640 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  }
+ },
+ "111201": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Monster112": {
+   "__error__": "ValueError: Expected to read 144 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  }
+ },
+ "501501": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "BossDeadCreateEffect": {
+   "__error__": "ValueError: Expected to read 92 bytes, but only read 32 bytes"
+  },
+  "Boss15": {
+   "__error__": "ValueError: Expected to read 2852 bytes, but only read 32 bytes"
+  },
+  "LayerCorrect": {
+   "__error__": "ValueError: Expected to read 60 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  }
+ },
+ "101602": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Monster16": {
+   "__error__": "ValueError: Expected to read 188 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  }
+ },
+ "505301": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "BossDeadCreateEffect": {
+   "__error__": "ValueError: Expected to read 92 bytes, but only read 32 bytes"
+  },
+  "LayerCorrect": {
+   "__error__": "ValueError: Expected to read 60 bytes, but only read 32 bytes"
+  },
+  "Boss53": {
+   "__error__": "ValueError: Expected to read 2532 bytes, but only read 32 bytes"
+  }
+ },
+ "104601": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Monster45": {
+   "__error__": "ValueError: Expected to read 248 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  }
+ },
+ "100601": {
+  "Monster6": {
+   "__error__": "ValueError: Expected to read 272 bytes, but only read 32 bytes"
+  },
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  }
+ },
+ "500422": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Boss4_Leech": {
+   "__error__": "ValueError: Expected to read 180 bytes, but only read 32 bytes"
+  }
+ },
+ "500421": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Boss4_Leech": {
+   "__error__": "ValueError: Expected to read 180 bytes, but only read 32 bytes"
+  }
+ },
+ "100272": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Monster2_2": {
+   "__error__": "ValueError: Expected to read 136 bytes, but only read 32 bytes"
+  }
+ },
+ "100203": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Monster2_2": {
+   "__error__": "ValueError: Expected to read 136 bytes, but only read 32 bytes"
+  }
+ },
+ "100274": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Monster2": {
+   "__error__": "ValueError: Expected to read 120 bytes, but only read 32 bytes"
+  }
+ },
+ "100273": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Monster2_2": {
+   "__error__": "ValueError: Expected to read 136 bytes, but only read 32 bytes"
+  }
+ },
+ "100244": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Monster2": {
+   "__error__": "ValueError: Expected to read 120 bytes, but only read 32 bytes"
+  }
+ },
+ "100241": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Monster2": {
+   "__error__": "ValueError: Expected to read 120 bytes, but only read 32 bytes"
+  }
+ },
+ "100242": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Monster2_2": {
+   "__error__": "ValueError: Expected to read 136 bytes, but only read 32 bytes"
+  }
+ },
+ "100202": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Monster2_2": {
+   "__error__": "ValueError: Expected to read 136 bytes, but only read 32 bytes"
+  }
+ },
+ "100271": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Monster2": {
+   "__error__": "ValueError: Expected to read 120 bytes, but only read 32 bytes"
+  }
+ },
+ "100243": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Monster2_2": {
+   "__error__": "ValueError: Expected to read 136 bytes, but only read 32 bytes"
+  }
+ },
+ "100201": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Monster2": {
+   "__error__": "ValueError: Expected to read 120 bytes, but only read 32 bytes"
+  }
+ },
+ "100204": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Monster2": {
+   "__error__": "ValueError: Expected to read 120 bytes, but only read 32 bytes"
+  }
+ },
+ "300201": {
+  "Elite2": {
+   "__error__": "ValueError: Expected to read 352 bytes, but only read 32 bytes"
+  },
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  },
+  "BossDeadCreateEffect": {
+   "__error__": "ValueError: Expected to read 92 bytes, but only read 32 bytes"
+  }
+ },
+ "103292": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Monster32_Invisible": {
+   "__error__": "ValueError: Expected to read 160 bytes, but only read 32 bytes"
+  }
+ },
+ "199901": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Monster999": {
+   "__error__": "ValueError: Expected to read 148 bytes, but only read 32 bytes"
+  },
+  "BossDeadCreateEffect": {
+   "__error__": "ValueError: Expected to read 92 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  }
+ },
+ "199902": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Monster999_Mother": {
+   "__error__": "ValueError: Expected to read 76 bytes, but only read 32 bytes"
+  }
+ },
+ "501031": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Boss10TNT": {
+   "__error__": "ValueError: Expected to read 236 bytes, but only read 32 bytes"
+  }
+ },
+ "103262": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Monster32_Invisible": {
+   "__error__": "ValueError: Expected to read 160 bytes, but only read 32 bytes"
+  }
+ },
+ "103295": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Monster32_Invisible": {
+   "__error__": "ValueError: Expected to read 160 bytes, but only read 32 bytes"
+  }
+ },
+ "199903": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Monster999": {
+   "__error__": "ValueError: Expected to read 148 bytes, but only read 32 bytes"
+  },
+  "BossDeadCreateEffect": {
+   "__error__": "ValueError: Expected to read 92 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  }
+ },
+ "103261": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Monster32_Invisible": {
+   "__error__": "ValueError: Expected to read 160 bytes, but only read 32 bytes"
+  }
+ },
+ "306401": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "BossDeadCreateEffect": {
+   "__error__": "ValueError: Expected to read 92 bytes, but only read 32 bytes"
+  },
+  "Elite64": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  }
+ },
+ "103291": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Monster32_Invisible": {
+   "__error__": "ValueError: Expected to read 160 bytes, but only read 32 bytes"
+  }
+ },
+ "199904": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "BossDeadCreateEffect": {
+   "__error__": "ValueError: Expected to read 92 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  },
+  "Monster999_BuyGame": {
+   "__error__": "ValueError: Expected to read 64 bytes, but only read 32 bytes"
+  }
+ },
+ "103221": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Monster32_Invisible": {
+   "__error__": "ValueError: Expected to read 160 bytes, but only read 32 bytes"
+  }
+ },
+ "509901": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "BossDeadCreateEffect": {
+   "__error__": "ValueError: Expected to read 92 bytes, but only read 32 bytes"
+  },
+  "Boss99": {
+   "__error__": "ValueError: Expected to read 116 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  }
+ },
+ "103222": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Monster32_Invisible": {
+   "__error__": "ValueError: Expected to read 160 bytes, but only read 32 bytes"
+  }
+ },
+ "100502": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Monster5": {
+   "__error__": "ValueError: Expected to read 176 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  }
+ },
+ "100301": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Monster3": {
+   "__error__": "ValueError: Expected to read 240 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  }
+ },
+ "100543": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Monster5": {
+   "__error__": "ValueError: Expected to read 176 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  }
+ },
+ "100542": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Monster5": {
+   "__error__": "ValueError: Expected to read 176 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  }
+ },
+ "100503": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Monster5": {
+   "__error__": "ValueError: Expected to read 176 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  }
+ },
+ "500301": {
+  "Boss3": {
+   "__error__": "ValueError: Expected to read 312 bytes, but only read 32 bytes"
+  },
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  },
+  "BossDeadCreateEffect": {
+   "__error__": "ValueError: Expected to read 92 bytes, but only read 32 bytes"
+  }
+ },
+ "500401": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  },
+  "BossDeadCreateEffect": {
+   "__error__": "ValueError: Expected to read 92 bytes, but only read 32 bytes"
+  },
+  "Boss4": {
+   "__error__": "ValueError: Expected to read 908 bytes, but only read 32 bytes"
+  }
+ },
+ "705402": {
+  "EffectTransparencyController": {
+   "__error__": "ValueError: Expected to read 64 bytes, but only read 32 bytes"
+  },
+  "LayerCorrect": {
+   "__error__": "ValueError: Expected to read 60 bytes, but only read 32 bytes"
+  },
+  "SpellExplosionBug": {
+   "__error__": "ValueError: Expected to read 432 bytes, but only read 32 bytes"
+  }
+ },
+ "705101": {
+  "EffectTransparencyController": {
+   "__error__": "ValueError: Expected to read 64 bytes, but only read 32 bytes"
+  },
+  "LayerCorrect": {
+   "__error__": "ValueError: Expected to read 60 bytes, but only read 32 bytes"
+  },
+  "SpellWorm": {
+   "__error__": "ValueError: Expected to read 276 bytes, but only read 32 bytes"
+  }
+ },
+ "705401": {
+  "EffectTransparencyController": {
+   "__error__": "ValueError: Expected to read 64 bytes, but only read 32 bytes"
+  },
+  "LayerCorrect": {
+   "__error__": "ValueError: Expected to read 60 bytes, but only read 32 bytes"
+  },
+  "SpellExplosionBug": {
+   "__error__": "ValueError: Expected to read 432 bytes, but only read 32 bytes"
+  }
+ },
+ "103041": {
+  "Monster30": {
+   "__error__": "ValueError: Expected to read 108 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  },
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  }
+ },
+ "103001": {
+  "Monster30": {
+   "__error__": "ValueError: Expected to read 108 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  },
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  }
+ },
+ "103042": {
+  "Monster30": {
+   "__error__": "ValueError: Expected to read 108 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  },
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  }
+ },
+ "103002": {
+  "Monster30": {
+   "__error__": "ValueError: Expected to read 108 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  },
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  }
+ },
+ "199601": {
+  "Monster996": {
+   "__error__": "ValueError: Expected to read 180 bytes, but only read 32 bytes"
+  },
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  }
+ },
+ "102403": {
+  "Monster24": {
+   "__error__": "ValueError: Expected to read 296 bytes, but only read 32 bytes"
+  },
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  }
+ },
+ "505924": {
+  "LockMotionZAuthoring": {
+   "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 76550
+   },
+   "m_Enabled": 1,
+   "m_Script": {
+    "m_FileID": 1,
+    "m_PathID": 2162
+   },
+   "m_Name": ""
+  },
+  "Unity.Physics.Authoring.PhysicsShapeAuthoring": {
+   "__error__": "ValueError: Expected to read 496 bytes, but only read 32 bytes"
+  },
+  "PathFindingAuthoring": {
+   "__error__": "ValueError: Expected to read 36 bytes, but only read 32 bytes"
+  },
+  "LayerCorrectAuthoring": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  },
+  "Unity.Physics.Authoring.PhysicsBodyAuthoring": {
+   "__error__": "ValueError: Expected to read 160 bytes, but only read 32 bytes"
+  },
+  "Boss5921Authoring": {
+   "__error__": "ValueError: Expected to read 568 bytes, but only read 32 bytes"
+  }
+ },
+ "305101": {
+  "BossDeadCreateEffect": {
+   "__error__": "ValueError: Expected to read 92 bytes, but only read 32 bytes"
+  },
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Elite51": {
+   "__error__": "ValueError: Expected to read 388 bytes, but only read 32 bytes"
+  }
+ },
+ "101721": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  },
+  "Monster17_Hat": {
+   "__error__": "ValueError: Expected to read 64 bytes, but only read 32 bytes"
+  }
+ },
+ "102602": {
+  "Monster26": {
+   "__error__": "ValueError: Expected to read 448 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  },
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "LayerCorrect": {
+   "__error__": "ValueError: Expected to read 60 bytes, but only read 32 bytes"
+  }
+ },
+ "102601": {
+  "Monster26": {
+   "__error__": "ValueError: Expected to read 448 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  },
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "LayerCorrect": {
+   "__error__": "ValueError: Expected to read 60 bytes, but only read 32 bytes"
+  }
+ },
+ "505922": {
+  "Boss5921Authoring": {
+   "__error__": "ValueError: Expected to read 568 bytes, but only read 32 bytes"
+  },
+  "Unity.Physics.Authoring.PhysicsBodyAuthoring": {
+   "__error__": "ValueError: Expected to read 160 bytes, but only read 32 bytes"
+  },
+  "LayerCorrectAuthoring": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  },
+  "Unity.Physics.Authoring.PhysicsShapeAuthoring": {
+   "__error__": "ValueError: Expected to read 496 bytes, but only read 32 bytes"
+  },
+  "LockMotionZAuthoring": {
+   "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 61065
+   },
+   "m_Enabled": 1,
+   "m_Script": {
+    "m_FileID": 1,
+    "m_PathID": 2162
+   },
+   "m_Name": ""
+  },
+  "PathFindingAuthoring": {
+   "__error__": "ValueError: Expected to read 36 bytes, but only read 32 bytes"
+  }
+ },
+ "505021": {
+  "Boss50Collider": {
+   "__error__": "ValueError: Expected to read 108 bytes, but only read 32 bytes"
+  },
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  }
+ },
+ "700701": {
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  },
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "_Scripts.Units.Teammate7": {
+   "__error__": "ValueError: Expected to read 144 bytes, but only read 32 bytes"
+  }
+ },
+ "100413": {
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  },
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Monster4": {
+   "__error__": "ValueError: Expected to read 508 bytes, but only read 32 bytes"
+  }
+ },
+ "102402": {
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  },
+  "Monster24": {
+   "__error__": "ValueError: Expected to read 296 bytes, but only read 32 bytes"
+  },
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  }
+ },
+ "700601": {
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  },
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Teammate6": {
+   "__error__": "ValueError: Expected to read 328 bytes, but only read 32 bytes"
+  },
+  "EffectTransparencyController": {
+   "__error__": "ValueError: Expected to read 64 bytes, but only read 32 bytes"
+  }
+ },
+ "700702": {
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  },
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "_Scripts.Units.Teammate7": {
+   "__error__": "ValueError: Expected to read 144 bytes, but only read 32 bytes"
+  }
+ },
+ "100841": {
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  },
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Monster8": {
+   "__error__": "ValueError: Expected to read 196 bytes, but only read 32 bytes"
+  }
+ },
+ "101821": {
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  },
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Monster18_Face": {
+   "__error__": "ValueError: Expected to read 104 bytes, but only read 32 bytes"
+  }
+ },
+ "100443": {
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  },
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Monster4": {
+   "__error__": "ValueError: Expected to read 508 bytes, but only read 32 bytes"
+  }
+ },
+ "100473": {
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  },
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Monster4": {
+   "__error__": "ValueError: Expected to read 508 bytes, but only read 32 bytes"
+  }
+ },
+ "700703": {
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  },
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "_Scripts.Units.Teammate7": {
+   "__error__": "ValueError: Expected to read 144 bytes, but only read 32 bytes"
+  }
+ },
+ "100411": {
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  },
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Monster4": {
+   "__error__": "ValueError: Expected to read 508 bytes, but only read 32 bytes"
+  }
+ },
+ "100412": {
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  },
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Monster4": {
+   "__error__": "ValueError: Expected to read 508 bytes, but only read 32 bytes"
+  }
+ },
+ "100401": {
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  },
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Monster4": {
+   "__error__": "ValueError: Expected to read 508 bytes, but only read 32 bytes"
+  }
+ },
+ "705201": {
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  },
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Teammate52": {
+   "__error__": "ValueError: Expected to read 244 bytes, but only read 32 bytes"
+  }
+ },
+ "102401": {
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  },
+  "Monster24": {
+   "__error__": "ValueError: Expected to read 304 bytes, but only read 32 bytes"
+  },
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  }
+ },
+ "100871": {
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  },
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Monster8": {
+   "__error__": "ValueError: Expected to read 196 bytes, but only read 32 bytes"
+  }
+ },
+ "100441": {
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  },
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Monster4": {
+   "__error__": "ValueError: Expected to read 508 bytes, but only read 32 bytes"
+  }
+ },
+ "100801": {
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  },
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Monster8": {
+   "__error__": "ValueError: Expected to read 184 bytes, but only read 32 bytes"
+  }
+ },
+ "500321": {
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  },
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "BossDeadCreateEffect": {
+   "__error__": "ValueError: Expected to read 92 bytes, but only read 32 bytes"
+  },
+  "Boss3_Stage2": {
+   "__error__": "ValueError: Expected to read 620 bytes, but only read 32 bytes"
+  }
+ },
+ "100402": {
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  },
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Monster4": {
+   "__error__": "ValueError: Expected to read 508 bytes, but only read 32 bytes"
+  }
+ },
+ "100472": {
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  },
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Monster4": {
+   "__error__": "ValueError: Expected to read 508 bytes, but only read 32 bytes"
+  }
+ },
+ "100471": {
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  },
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Monster4": {
+   "__error__": "ValueError: Expected to read 508 bytes, but only read 32 bytes"
+  }
+ },
+ "700602": {
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  },
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Teammate6": {
+   "__error__": "ValueError: Expected to read 328 bytes, but only read 32 bytes"
+  }
+ },
+ "100403": {
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  },
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Monster4": {
+   "__error__": "ValueError: Expected to read 508 bytes, but only read 32 bytes"
+  }
+ },
+ "100442": {
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  },
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Monster4": {
+   "__error__": "ValueError: Expected to read 508 bytes, but only read 32 bytes"
+  }
+ },
+ "506141": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  },
+  "Boss61VenomNode": {
+   "__error__": "ValueError: Expected to read 156 bytes, but only read 32 bytes"
+  }
+ },
+ "700211": {
+  "Teammate2FuseController": {
+   "__error__": "ValueError: Expected to read 384 bytes, but only read 32 bytes"
+  },
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  },
+  "EffectTransparencyController": {
+   "__error__": "ValueError: Expected to read 64 bytes, but only read 32 bytes"
+  }
+ },
+ "101401": {
+  "Monster14": {
+   "__error__": "ValueError: Expected to read 404 bytes, but only read 32 bytes"
+  },
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  }
+ },
+ "101703": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Monster17": {
+   "__error__": "ValueError: Expected to read 152 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  }
+ },
+ "700201": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  },
+  "Teammate2": {
+   "__error__": "ValueError: Expected to read 516 bytes, but only read 32 bytes"
+  },
+  "EffectTransparencyController": {
+   "__error__": "ValueError: Expected to read 64 bytes, but only read 32 bytes"
+  }
+ },
+ "199503": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "LayerCorrect": {
+   "__error__": "ValueError: Expected to read 60 bytes, but only read 32 bytes"
+  },
+  "Monster995": {
+   "__error__": "ValueError: Expected to read 324 bytes, but only read 32 bytes"
+  }
+ },
+ "199502": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Monster995": {
+   "__error__": "ValueError: Expected to read 324 bytes, but only read 32 bytes"
+  },
+  "LayerCorrect": {
+   "__error__": "ValueError: Expected to read 60 bytes, but only read 32 bytes"
+  }
+ },
+ "199504": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "LayerCorrect": {
+   "__error__": "ValueError: Expected to read 60 bytes, but only read 32 bytes"
+  },
+  "Monster995": {
+   "__error__": "ValueError: Expected to read 324 bytes, but only read 32 bytes"
+  }
+ },
+ "700203": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  },
+  "Teammate2": {
+   "__error__": "ValueError: Expected to read 516 bytes, but only read 32 bytes"
+  },
+  "EffectTransparencyController": {
+   "__error__": "ValueError: Expected to read 64 bytes, but only read 32 bytes"
+  }
+ },
+ "306301": {
+  "Elite63": {
+   "__error__": "ValueError: Expected to read 808 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  },
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "BossDeadCreateEffect": {
+   "__error__": "ValueError: Expected to read 92 bytes, but only read 32 bytes"
+  }
+ },
+ "505925": {
+  "Boss59Collider": {
+   "__error__": "ValueError: Expected to read 80 bytes, but only read 32 bytes"
+  },
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  }
+ },
+ "102142": {
+  "Monster21": {
+   "__error__": "ValueError: Expected to read 324 bytes, but only read 32 bytes"
+  },
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  }
+ },
+ "102172": {
+  "Monster21": {
+   "__error__": "ValueError: Expected to read 324 bytes, but only read 32 bytes"
+  },
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  }
+ },
+ "102102": {
+  "Monster21": {
+   "__error__": "ValueError: Expected to read 324 bytes, but only read 32 bytes"
+  },
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  }
+ },
+ "501021": {
+  "Boss10Collider": {
+   "__error__": "ValueError: Expected to read 108 bytes, but only read 32 bytes"
+  },
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  }
+ },
+ "506131": {
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  },
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Boss61FlameNode": {
+   "__error__": "ValueError: Expected to read 168 bytes, but only read 32 bytes"
+  }
+ },
+ "705301": {
+  "SpellWandInvisibleSpellBreaker": {
+   "__error__": "ValueError: Expected to read 244 bytes, but only read 32 bytes"
+  }
+ },
+ "101701": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Monster17": {
+   "__error__": "ValueError: Expected to read 152 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  }
+ },
+ "101702": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Monster17": {
+   "__error__": "ValueError: Expected to read 152 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  }
+ },
+ "102303": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  },
+  "Monster23_2": {
+   "__error__": "ValueError: Expected to read 176 bytes, but only read 32 bytes"
+  }
+ },
+ "102301": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  },
+  "Monster23": {
+   "__error__": "ValueError: Expected to read 248 bytes, but only read 32 bytes"
+  }
+ },
+ "102302": {
+  "UnitProperty": {
+   "__error__": "ValueError: Expected to read 88 bytes, but only read 32 bytes"
+  },
+  "Shadow": {
+   "__error__": "ValueError: Expected to read 56 bytes, but only read 32 bytes"
+  },
+  "Monster23": {
+   "__error__": "ValueError: Expected to read 248 bytes, but only read 32 bytes"
+  }
+ }
+}

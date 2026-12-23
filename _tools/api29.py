@@ -1,0 +1,13 @@
+﻿import zipfile, sys, io
+sys.stdout=io.TextIOWrapper(sys.stdout.buffer,encoding="utf-8",errors="replace")
+z=zipfile.ZipFile(r"D:\minecraft-magicraft-1.21.2\build\moddev\artifacts\neoforge-21.2.1-beta-sources.jar")
+n=z.namelist()
+print([x for x in n if "LootTableLoadEvent" in x])
+print([x for x in n if "/LootPool.java" in x or "LootPool.java" in x])
+print([x for x in n if "LootItem.java" in x or "ItemLootEntry" in x])
+s=z.read("net/minecraft/world/level/storage/loot/LootPool.java").decode()
+print([l.strip()[:110] for l in s.splitlines() if "public static LootPool.Builder lootPool" in l or "public LootPool.Builder add(" in l])
+s2=z.read("net/minecraft/world/level/storage/loot/entries/LootItem.java").decode()
+print([l.strip()[:130] for l in s2.splitlines() if "public static LootPoolSingletonContainer.Builder" in l][:3])
+s3=z.read("net/neoforged/neoforge/event/LootTableLoadEvent.java").decode()
+print([l.strip()[:110] for l in s3.splitlines() if "public LootTable getTable" in l or "public ResourceLocation getName" in l])

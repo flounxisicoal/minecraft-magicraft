@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "magicraft:block/deepslate_spell_crystal_ore"
+  }
+}

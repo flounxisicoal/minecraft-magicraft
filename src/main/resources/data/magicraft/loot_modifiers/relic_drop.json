@@ -1,0 +1,16 @@
+{
+  "type": "magicraft:relic_drop",
+  "chance": 0.06,
+  "conditions": [
+    {
+      "condition": "minecraft:killed_by_player"
+    },
+    {
+      "condition": "minecraft:entity_properties",
+      "entity": "this",
+      "predicate": {
+        "type": "#minecraft:undead"
+      }
+    }
+  ]
+}

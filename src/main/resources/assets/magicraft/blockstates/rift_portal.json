@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "axis=x": {
+      "model": "magicraft:block/rift_portal_ns"
+    },
+    "axis=z": {
+      "model": "magicraft:block/rift_portal_ew"
+    }
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "magicraft:block/spell_crystal_block"
+    }
+  }
+}

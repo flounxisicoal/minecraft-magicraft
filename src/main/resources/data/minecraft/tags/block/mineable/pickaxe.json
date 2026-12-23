@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "magicraft:spell_crystal_ore",
+    "magicraft:deepslate_spell_crystal_ore",
+    "magicraft:spell_crystal_block"
+  ]
+}

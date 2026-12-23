@@ -1,0 +1,133 @@
+﻿========== Boss1
+		public class Boss1 : UnitBase, IDotsCollisionReceiver, IDotsPhysicsReciever
+		private Vector3 sprintDir;
+		private Vector3 lastVelocity;
+		stateExistTime = 0f;
+		if (GameMgr.IsMobile_Static)
+		sprintForwardForce *= 0.8f;
+		spellLandForwardSpeed *= 0.8f;
+		perimeter = base.CC_Self.radius * MathF.PI * 2f;
+		if (GameMgr.IsMobile_Static)
+		sprintForwardForce *= 0.8f;
+		spellLandForwardSpeed *= 0.8f;
+		ssp = UnitDotsSyncSystem.GetSpellPrototype(90011);
+		sSPModifier.Gravity = 0f - spellLandGravity;
+		if (GameMgr.IsHarmony_Static)
+		if (base.IsLocked)
+		if (stateQuit)
+		else
+		switch (state)
+		case MonsterState.BornIdle  #case MonsterState.BornIdle:
+		if (bornIdleTimer >= 0.5f)
+		if (base.HaveTarget)
+		else
+		case MonsterState.NoTargetMove  #case MonsterState.NoTargetMove:
+		if (changedState)
+		base.Rigid.linearVelocity += Tool2D.GetDir() * base.MoveSpeed * Time.deltaTime;
+		if (noTargetSpeedLimit * noTargetSpeedLimit > base.Rigid.linearVelocity.sqrMagnitude)
+		if (jumpIntervalTimer >= sprintInterval.result)
+		jumpIntervalTimer = 0f;
+		if (madnessIntervalTimer >= madnessInterval.result)
+		madnessIntervalTimer = 0f;
+		if (checkTargetIntervalTimer >= 1f)
+		checkTargetIntervalTimer = 0f;
+		if (base.HaveTarget)
+		case MonsterState.MoveToTarget  #case MonsterState.MoveToTarget:
+		if (!base.HaveTarget)
+		if (!base.HaveTarget)
+		if (jumpIntervalTimer >= sprintInterval.result)
+		jumpIntervalTimer = 0f;
+		if (madnessIntervalTimer >= madnessInterval.result)
+		madnessIntervalTimer = 0f;
+		case MonsterState.SprintBefore  #case MonsterState.SprintBefore:
+		if (changedState)
+		base.Rigid.linearVelocity = Vector3.Lerp(base.Rigid.linearVelocity, Vector3.zero, moveLerp * Time.deltaTime);
+		case MonsterState.SprintJumping  #case MonsterState.SprintJumping:
+		if (changedState)
+		if (base.HaveTarget)
+		else
+		sprintDir = Tool2D.GetDir();
+		Vector3 velocity2 = sprintDir * sprintForwardForce;
+		RotateForMove(velocity2);
+		if (base.transform.position.z >= 0f && base.isFalling)
+		base.transform.position = Tool2D.IgnoreZPoint(base.transform);
+		UnitProperty_Dots componentData3 = GetComponentData<UnitProperty_Dots>();
+		componentData3.IsVelocityDeclice = false;
+		SetComponentData(componentData3);
+		case MonsterState.Sprinting  #case MonsterState.Sprinting:
+		if (base.Rigid.linearVelocity != sprintDir * sprintForwardForce)
+		if (sprintDurationTimer >= sprintMaxDuration)
+		sprintDurationTimer = 0f;
+		if (base.HaveTarget)
+		else
+		case MonsterState.Flying  #case MonsterState.Flying:
+		if (changedState)
+		if (base.transform.position.z >= 0f && base.isFalling)
+		base.transform.position = Tool2D.IgnoreZPoint(base.transform);
+		UnitProperty_Dots componentData2 = GetComponentData<UnitProperty_Dots>();
+		componentData2.IsVelocityDeclice = false;
+		SetComponentData(componentData2);
+		sprintDurationTimer = 0f;
+		case MonsterState.FlyLand  #case MonsterState.FlyLand:
+		if (changedState)
+		base.Rigid.linearVelocity = Vector3.Lerp(base.Rigid.linearVelocity, Vector3.zero, moveLerp * Time.deltaTime);
+		case MonsterState.MadnessBefore  #case MonsterState.MadnessBefore:
+		if (changedState)
+		base.Rigid.linearVelocity = Vector3.Lerp(base.Rigid.linearVelocity, Vector3.zero, moveLerp * Time.deltaTime);
+		case MonsterState.MadnessJumping  #case MonsterState.MadnessJumping:
+		if (changedState)
+		if (base.HaveTarget)
+		else
+		if (base.transform.position.z >= 0f && base.isFalling)
+		base.transform.position = Tool2D.IgnoreZPoint(base.transform);
+		UnitProperty_Dots componentData4 = GetComponentData<UnitProperty_Dots>();
+		componentData4.IsVelocityDeclice = false;
+		SetComponentData(componentData4);
+		if (madnessJumpTimer == madnessJumpTime)
+		madnessJumpTimer = 0;
+		else
+		case MonsterState.MadnessJumpAgain  #case MonsterState.MadnessJumpAgain:
+		if (changedState)
+		base.Rigid.linearVelocity = Vector3.Lerp(base.Rigid.linearVelocity, Vector3.zero, moveLerp * Time.deltaTime);
+		default  #default:
+		case MonsterState.Die  #case MonsterState.Die:
+		if (changedState)
+		base.transform.position = Tool2D.IgnoreZPoint(base.transform.position);
+		if (deadRotate)
+		Vector3 velocity = Vector3.right * sprintForwardForce;
+		private void RotateForMove(Vector3 velocity)
+		Vector3 vector = new Vector3(velocity.y / perimeter * 360f, 0f, (0f - velocity.x) / perimeter * 360f);
+		SEMgr.Inst.boss1Land.PlaySE();
+		if (!GameMgr.IsHarmony_Static)
+		float num = 360f / (float)landingBulletCount;
+		sSPModifier.CurrentFallSpeed = 0f - spellLandUpSpeed;
+		for (int i = 0; i < landingBulletCount; i++)
+		sSPModifier.Direction = Tool2D.GetDir(num * (float)i);
+		sSPModifier.SpawnPosition = base.transform.position + Tool2D.GetDir(num * (float)i) * landSpellOffset;
+		flag = componentData.ColliderPtr->GetCollisionFilter().BelongsTo == 256;
+		if (thisFrameKnockedWall)
+		if (flag)
+		Vector3 vector = collision.CollisionDetails.FirstContactPosition;
+		vector.z = Mathf.Min(0f, vector.z);
+		float magnitude = Tool2D.IgnoreZPoint(lastVelocity).magnitude;
+		if (magnitude < minRamMagnitude)
+		SEMgr.Inst.boss1Land.PlaySE();
+		for (int i = 0; i < num; i++)
+		float degree = UnityEngine.Random.Range((0f - collisionBulletAngleForNormal) / 2f, collisionBulletAngleForNormal / 2f);
+		Vector3 vector2 = Tool2D.IgnoreZPoint(-collision.GetNormalFrom(myPpt.myEntity));
+		sSPModifier.CurrentFallSpeed = 0f - spellCollideUpSpeed.RandomResult();
+		sSPModifier.Direction = Tool2D.GetDir(vector2, degree);
+		sSPModifier.SpawnPosition = vector + vector2 * collideSpellOffset;
+		if (state == MonsterState.Sprinting)
+		base.Rigid.linearVelocity = Vector3.zero;
+		if (base.deadStayed)
+		switch (animaName)
+		case "Jump"  #case "Jump":
+		case "FlyLandFinish"  #case "FlyLandFinish":
+		if (base.HaveTarget)
+		else
+		case "MadnessJump"  #case "MadnessJump":
+		case "DeadRotateStart"  #case "DeadRotateStart":
+		case "DeadRotateFinish"  #case "DeadRotateFinish":
+		default  #default:
+		Latest version is '11.3.0.10298' (yours is '9.0.0.7889')

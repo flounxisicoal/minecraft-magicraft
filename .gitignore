@@ -1,0 +1,64 @@
+# Build outputs
+build/
+.gradle/
+
+# Game run directories (saves, logs, screenshots, mods)
+run-client/
+run-server/
+logs/
+
+# Local toolchain: gradle distribution, python venv, downloaded jars
+_tools/.venv/
+_tools/gradle*/
+_tools/gen/gradle*/
+_tools/**/*.jar
+_tools/client*.log
+_tools/kind*.log
+_tools/summon*.log
+_tools/*.out
+_tools/*.err
+
+# Original-game ripped assets: third-party copyright, local analysis only
+_gamedata/
+_origicon/
+_origunit/
+_orig*
+_icons/
+
+# Scratch / probe working dirs
+_cls/
+_jc/
+_ref/
+_src/
+net/
+
+# Transient logs and dumps at repo root
+_*.log
+_*.out
+_*.err
+_audit*.txt
+_classpath.txt
+_cp.txt
+_jc.args
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Harness session scratch
+.dsh/
+_err.txt
+
+# Probe console dumps (keep .md notes)
+_tools/_*.txt
+
+# Third-party binaries unpacked for analysis
+_tools/moddev/
+_tools/jdk*.zip
+_tools/gradle*
+_tools/*.jar
+
+# IDE / OS
+.idea/
+.vscode/
+Thumbs.db

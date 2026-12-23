@@ -1,0 +1,10 @@
+{
+  "itemGroup.magicraft": "魔法工艺",
+  "gui.magicraft.wand": "法杖装配",
+  "message.magicraft.no_mana": "魔力不足",
+  "message.magicraft.cooldown": "法杖尚未冷却",
+  "block.magicraft.rift_frame": "裂隙框石",
+  "block.magicraft.rift_portal": "裂隙",
+  "dimension.magicraft.dungeon": "魔法工艺·试炼",
+  "message.magicraft.rift.unlit": "拱门不完整：需要一个 2x3 的开口，四边都被框石封住"
+}

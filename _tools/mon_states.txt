@@ -1,0 +1,241 @@
+﻿#### Monster1
+  enum UnitState: BornIdle, Idle, IdleWalk, MoveToTarget, Attack, PermanentAttack, LongAttackAfter, Fly, JumpPrepare, Jump
+  states-used: BornIdle, Idle, Pattern1, Pattern4, Pattern7, Pattern2, Pattern3, Pattern5, Pattern6, Pattern8, Pattern9, IdleWalk, MoveToTarget, Attack, PermanentAttack, LongAttackAfter, JumpPrepare, Jump, Fly
+  triggers: Idle, Move, Attack, LongAttackBefore, LongAttack, LongAttackOver, Jump
+#### Monster10
+  enum MonsterState: BornIdle, MoveRandom, Attack, MoveAroundTarget
+  states-used: Pattern1, Pattern2, Pattern3, Pattern4, BornIdle, MoveRandom, Attack, MoveAroundTarget
+  triggers: Idle, Walk, Attack
+#### Monster11
+  enum UnitState: BornIdle, AppearIdle, Attack, AttackIdle, Disappear, DisappearIdle, Appear
+  states-used: BornIdle, AttackIdle, Disappear, DisappearIdle, Appear, AppearIdle, Attack
+  triggers: 
+#### Monster12
+  enum MonsterState: BornIdle, CloneCooling, CloneReady, Clone, CloneWait, Flying, Landing, Crawl
+  states-used: BornIdle, CloneCooling, CloneReady, Clone, CloneWait, Flying, Landing, Crawl
+  triggers: CloneCooling, Clone, Landing, Crawl, CloneReady
+#### Monster13
+  enum MonsterState: BornIdle, Crawl, JumpBefore, Jumping
+  states-used: BornIdle, Crawl, JumpBefore, Jumping
+  triggers: Jump
+#### Monster14
+  enum UnitState: BornIdle, Idle, IdleWalk, EyeOpen, FollowTarget, MoveToTargetStop, AttackBefore, Attack, AttackIdle, Hanging, HangDown
+  states-used: BornIdle, Idle, IdleWalk, EyeOpen, FollowTarget, AttackBefore, Attack, AttackIdle, Hanging, HangDown
+  triggers: EyeOpen
+#### Monster15
+  enum MonsterState: BornIdle, Idle, JumpBefore, Jumping, JumpToGround
+  states-used: BornIdle, Idle, Jumping, JumpBefore, JumpToGround, Pattern2, Pattern3, Pattern1
+  triggers: Idle, JumpHigher, Jump, JumpHigherToGround, JumpToGround
+#### Monster16
+  enum MonsterState: BornIdle, Idle, MoveRandom, Gravity
+  states-used: BornIdle, Idle, MoveRandom, Gravity
+  triggers: Idle, Move
+#### Monster17
+  enum MonsterState: BornIdle, MoveRandom, MoveToTarget, WaitActionBefore, Hiding
+  states-used: BornIdle, MoveRandom, MoveToTarget, WaitActionBefore, Hiding
+  triggers: Walk, Hide, Show
+#### Monster18
+  enum MonsterState: BornIdle, Idle, Amaze, RunToTarget
+  states-used: BornIdle, Idle, Amaze, RunToTarget
+  triggers: Amaze, CloseEye
+#### Monster19
+  enum MonsterState: BornIdle, MoveToFriend, NoFriendMotion, InTeam, Blast
+  states-used: BornIdle, MoveToFriend, NoFriendMotion, InTeam, Blast, Pattern1, Pattern2
+  triggers: Idle, Idle2, Attack
+#### Monster2
+  enum UnitState: Idle, Hatching
+  states-used: Idle, Hatching
+  triggers: 
+#### Monster20
+  enum UnitState: BornIdle, Walk
+  states-used: BornIdle, Walk
+  triggers: 
+#### Monster21
+  enum MonsterState: BornIdle, Idle, MoveToTarget, RandomMove, Blink, SummonFly, Avoid
+  states-used: BornIdle, Idle, RandomMove, MoveToTarget, Avoid, Blink, SummonFly
+  triggers: Idle, Walk, Blink
+#### Monster22
+  states-used: Pattern1, Pattern2
+  triggers: Action
+#### Monster23
+  enum UnitState: BornIdle, Roam
+  states-used: BornIdle, Roam
+  triggers: BeHit
+#### Monster24
+  enum UnitState: Reset, AppearWait, FirstAppear, AppearIdle, Disappear, NormalAppear, Appear2Idle, AttackIdle, Attack
+  states-used: Reset, AppearWait, FirstAppear, Up, Right, Down, Left, AppearIdle, Attack, AttackIdle, Disappear, NormalAppear, Pattern1, Pattern2, Pattern3
+  triggers: Blink, Idle, Attack
+#### Monster25
+  enum UnitState: BornIdle, Roam, Attacking
+  states-used: BornIdle, Roam, Attacking
+  triggers: 
+#### Monster26
+  enum MonsterState: BornIdle, JumpBefore, Jump, BigJump, JumpToGround, Idle, AttackBefore, Attacking, AttackingBones, AttackAfter
+  states-used: BornIdle, Idle, Jump, BigJump, AttackingBones, Attacking, JumpToGround, AttackBefore, AttackAfter
+  triggers: Idle, AttackBone, AttackBefore, Jump, JumpToGround, AttackAfter, Attacking
+#### Monster27
+  triggers: Attack
+#### Monster28
+  enum MonsterState: RandomMove, Idle
+  states-used: RandomMove, Idle
+  triggers: 
+#### Monster29
+  enum MonsterState: BornIdle, BornFromMonster28, Fly
+  states-used: BornIdle, Fly, BornFromMonster28
+  triggers: 
+#### Monster3
+  enum UnitState: Idle, ExplosionBefore, Explosion, ExplosionAfter, Merge, MergeAfter
+  states-used: Idle, ExplosionBefore, ExplosionAfter, MergeAfter, Explosion, Merge
+  triggers: Idle, Explosion, ExplosionBefore, RotateStop, ChildEnter, RotateStart
+#### Monster30
+  enum MonsterState: Idle, MirrorBefore, Mirror, RunToTarget, RandomMove
+  states-used: Idle, MirrorBefore, Mirror, RunToTarget, RandomMove
+  triggers: 
+#### Monster31
+  enum Monster31State: HideIdle, Show, ShowIdle, Hide
+  states-used: HideIdle, Show, ShowIdle, Hide
+  triggers: 
+#### Monster32
+  triggers: 
+#### Monster33
+  triggers: 
+#### Monster34
+  enum MonsterState: BornIdle, Stop, Random, Wait, Forward, Detonate
+  states-used: BornIdle, Stop, Random, Wait, Forward, Detonate
+  triggers: 
+#### Monster35
+  enum MonsterState: BornIdle, Idle, IdleWalk, RunToTarget, Shoot, UnderGround, Hide, Show, Jump
+  states-used: BornIdle, Idle, Hide, Show, UnderGround, Jump, Shoot
+  triggers: 
+#### Monster36
+  enum MonsterState: BornIdle, Idle, Move, GetIntoRange, Attack, SideStep, Escape
+  states-used: BornIdle, Move, Idle, GetIntoRange, Attack, SideStep, Escape
+  triggers: 
+#### Monster37
+  enum MonsterState: BornIdle, Charge, Waiting
+  states-used: Charge, Waiting
+  triggers: 
+#### Monster38
+  enum MonsterState: Reset, BornIdle, Attack, RandomFly
+  states-used: Reset, BornIdle, Attack, RandomFly
+  triggers: 
+#### Monster39
+  enum MonsterState: BornIdle, Idle, Attack, RandomMove, Chase, PrepareSpin, Spin, StopSpin
+  states-used: BornIdle, RandomMove, Idle, Chase, Attack, PrepareSpin, Spin, StopSpin
+  triggers: 
+#### Monster4
+  enum MonsterState: BornIdle, Idle, Jump, Jumping, JumpOnGround, OnGroundRise, Spit, Spit2
+  enum LiquidType: Mucus, Venom, Water, Fire
+  states-used: Mucus, Venom, Water, Fire, BornIdle, Idle, Jumping, JumpOnGround, Jump, OnGroundRise, Spit, Spit2, Frozen, Monster
+  triggers: Idle, Spit, Jump, OnGroundRise
+#### Monster40
+  enum MonsterState: BornIdle, Idle, GetIntoRange, FarFormTarget, AroundMove, AroundMoveFake, Attack, RandomMove
+  states-used: BornIdle, RandomMove, GetIntoRange, FarFormTarget, AroundMove, Idle, Attack, AroundMoveFake
+  triggers: 
+#### Monster41
+  enum MonsterState: BornIdle, Idle, Track, Stay, Back
+  states-used: BornIdle, Idle, Track, Stay, Back
+  triggers: 
+#### Monster42
+  enum MonsterState: BornIdle, Idle, MoveUp, MoveDown, LieDown, BackToIdle, Attack, JumpPrepare, Jump, AfterJump
+  states-used: BornIdle, Idle, MoveUp, MoveDown, LieDown
+  triggers: 
+#### Monster43
+  enum MonsterState: BornIdle, Idle, RandomMove, Chase, BeforeDrain, Drain, DrainFinish, ContinueAttack, Attack, AttackFinish
+  enum DrainTargetType: Book, Wand, Player
+  states-used: BornIdle, RandomMove, Attack, ContinueAttack, AttackFinish, Idle, BeforeDrain, Drain, DrainFinish, Chase, Book, Wand, Player
+  triggers: 
+#### Monster44
+  enum MonsterState: BornIdle, Idle, RandomMove, Move, Attack, Amaze, AfterAttack, ChargePrepare, Charge, AfterCharge, MegaAttackPrepare, MegaAttack, SpreadAttack
+  states-used: BornIdle, Idle, RandomMove, Amaze, Move, ChargePrepare, Charge, AfterCharge, Attack, SpreadAttack, AfterAttack, MegaAttackPrepare, MegaAttack
+  triggers: 
+#### Monster45
+  enum MonsterState: BornIdle, Walk, Attack, Egg, dying
+  enum attackType: egg, fog
+  states-used: BornIdle, Walk, Attack, Egg, dying
+  triggers: 
+#### Monster46
+  triggers: 
+#### Monster47
+  enum UnitState: Initiiate, BornIdle, RotateToward, Reach, Pull, Idle, dying, died
+  states-used: Initiiate, BornIdle, RotateToward, Reach, Pull, Idle
+  triggers: 
+#### Monster48
+  triggers: 
+#### Monster49
+  enum UnitState: BornIdle, Idle, IdleWalk, ShootPrepare, Shooting, ShootStop, Trample
+  states-used: BornIdle, Idle, IdleWalk, ShootPrepare, Shooting, ShootStop, Trample
+  triggers: 
+#### Monster5
+  enum MonsterState: BornIdle, AroundSimilar, AroundObj, NoAround
+  states-used: BornIdle, AroundSimilar, AroundObj, NoAround
+  triggers: Idle, Attack, Attack2
+#### Monster50
+  enum MonsterState: BornIdle, Swim, Attack
+  states-used: BornIdle, Swim, Attack
+  triggers: 
+#### Monster51
+  enum MonsterState: BornIdle, Idle, RandomMove, Aim, Attack, MoveToTarget, KeepDistance, Teleport
+  states-used: BornIdle, RandomMove, MoveToTarget, KeepDistance, Idle, Aim, Attack, Teleport
+  triggers: 
+#### Monster52
+  enum MonsterState: BornIdle, Idle, RandomMove, JumpPrepare, Jump, Attack, MoveToTarget
+  states-used: BornIdle, RandomMove, MoveToTarget, Idle, JumpPrepare, Jump, Attack
+  triggers: 
+#### Monster53
+  enum MonsterState: BornIdle, Idle, RandomMove, Move, Attack
+  states-used: BornIdle, Idle, Attack, RandomMove, Move
+  triggers: 
+#### Monster54
+  enum MonsterState: BornIdle, Idle, RandomMove, Attack, MoveToTarget
+  states-used: BornIdle, RandomMove, MoveToTarget, Idle, Attack
+  triggers: 
+#### Monster55
+  enum MonsterState: BornIdle, Idle, Hide, Show, Attack
+  states-used: BornIdle, Idle, Hide, Show, Attack
+  triggers: 
+#### Monster56
+  enum MonsterState: BornIdle, Idle, RandomMove, Move, MoveBreak, Attack, FakeDie, Reborn, RebornIdle, KeepDistance
+  states-used: BornIdle, RebornIdle, Move, MoveBreak, Idle, RandomMove, FakeDie, Reborn, Attack
+  triggers: 
+#### Monster6
+  enum MonsterState: BornIdle, Crawl, JumpBefore, Jumping, JumpToGround, Sucking
+  states-used: BornIdle, Crawl, JumpBefore, Jumping, JumpToGround, Sucking
+  triggers: Crawl, Sucking, JumpToGround, Jump, Jumping
+#### Monster7
+  enum MonsterState: BornIdle, Idle, RandomMove, RunToTarget, SpeedRun, Blink
+  states-used: BornIdle, Idle, RandomMove, SpeedRun, RunToTarget, Blink
+  triggers: Idle, Run, Blink
+#### Monster8
+  enum MonsterState: BornIdle, Idle, IdleWalk, Amaze, RunToTarget
+  states-used: BornIdle, Idle, IdleWalk, Amaze, RunToTarget
+  triggers: Idle, Walk, Walk1, Amaze
+#### Monster9
+  enum UnitState: BornIdle, RandomFly, Avoid, AttackBefore, Attack
+  states-used: BornIdle, RandomFly, Avoid, AttackBefore, Attack
+  triggers: Attack, AttackFinish
+#### Monster994
+  enum SeagullState: ReadyToLand, Patrol, Eat, Fly, Idle, EscapeToLand, Freeze
+  states-used: Freeze, ReadyToLand, Fly, Patrol, Idle, Eat, EscapeToLand
+  triggers: 
+#### Monster995
+  enum UnitState: Idle, Alert, FollowTarget, Jump, Idle2
+  states-used: Idle, Alert, FollowTarget, Idle2, NoLock, Lock, Spike, Curse
+  triggers: 
+#### Monster996
+  enum UnitState: BornIdle, WalkToTarget, GetTargetIdle, NoTargetIdle, WalkToBoundary
+  states-used: Wand, Spell, Relic, Potion, Resource, BornIdle, WalkToTarget, GetTargetIdle, NoTargetIdle, WalkToBoundary
+  triggers: 
+#### Monster997
+  enum MonsterState: Idle, RandomMove, Move, Attack, AttackIdle
+  states-used: Idle, RandomMove, Move, Attack, AttackIdle
+  triggers: 
+#### Monster998
+  triggers: 
+#### Monster999
+  enum UnitState: Idle, Stand, Attack, Win
+  states-used: Attack, Idle, Stand, Win
+  triggers: Win, Attack, Stand
+#### Monster9Laser
+  enum LaserState: Stop, Warning, Attack
+  triggers: 

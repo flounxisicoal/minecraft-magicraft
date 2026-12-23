@@ -1,0 +1,191 @@
+﻿#### Boss1
+  enum MonsterState: BornIdle, NoTargetMove, MoveToTarget, SprintBefore, SprintJumping, Sprinting, Flying, FlyLand, MadnessBefore, MadnessJumping, MadnessJumpAgain, Die
+  states-used: BornIdle, NoTargetMove, MoveToTarget, SprintBefore, SprintJumping, Sprinting, Flying, FlyLand, MadnessBefore, MadnessJumping, MadnessJumpAgain, Die
+  triggers: SprintBefore, FlyLand, MadnessBefore, MadnessLandAndJump, Die
+#### Boss10
+  enum MonsterState: BornIdle, Idle, RandomMove, Move, JumpCharge, Jump, JumpEnd, Uppercut, Summon, Heal, PostCastDelay, PrepareRam, Ram, RamVertigo, Crouch, Smash, FallTnt, ChangeStage, Dead, DeadWhiteScreen
+  states-used: BornIdle, Idle, RandomMove, Move, JumpCharge, Jump, JumpEnd, Uppercut, PostCastDelay, PrepareRam, Ram, RamVertigo, Crouch, Smash, FallTnt, Summon, Heal, ChangeStage, Dead, DeadWhiteScreen
+  triggers: 
+#### Boss11
+  triggers: 
+#### Boss12
+  enum MonsterState: BornIdle, Idle, RandomMove, Move, GunCharge, SectorAttack, FlyAnimation, FallAnimation, FLy, MissileAttack, FalculaAim, FalculaLaunch, FalculaBack, FalculaDrag, Dead
+  states-used: BornIdle, Idle, RandomMove, Move, GunCharge, SectorAttack, FlyAnimation, FallAnimation, FLy, MissileAttack, Dead, FalculaAim, FalculaLaunch, FalculaBack, FalculaDrag
+  triggers: 
+#### Boss13
+  enum MonsterState: BornIdle, Idle, RandomMove, Move, Attack1Load, Attack1Aim, Attack1Fire, Attack2Aim, Attack2Fire, DeviceAim, DeviceFire, DeviceRepeatCD, DashPrepare, Dash, DashFinish, SubStrafeReady, SubStrafe, Dead, DeadAnimation
+  states-used: BornIdle, Idle, RandomMove, Move, Attack1Load, Attack1Aim, Attack1Fire, Attack2Aim, Attack2Fire, DashPrepare, Dash, DashFinish, SubStrafeReady, SubStrafe, Dead, DeadAnimation, DeviceAim, DeviceFire, DeviceRepeatCD
+  triggers: 
+#### Boss14
+  enum MonsterState: BornIdle, Move, Cannon, RollBall, DashPrepare, Dash, DashAfter, Dead, Barrier
+  states-used: Up, Right, Down, Left, Move, Rest, Standby, UpRight, RightDown, DownLeft, LeftUp, BornIdle, RollBall, DashPrepare, Dash, DashAfter, Cannon, Barrier, Dead
+  triggers: 
+#### Boss15
+  enum Boss15ASWStage: None, BowFadeIn, ShootPrepare, Shooting, Phase2VolleyCharge, Phase2VolleyReleaseRecover, TeleportDelay, LandingDelay, BowFadeOut
+  enum Boss15ASWArrowState: Prepared, Flying, StuckOnWall, FadingOut
+  enum Boss15SubHandPose: Floating, Sword, Bow, Laser, RaisedCasting, SwordRelease
+  enum Boss15LHBStage: None, Warning, Laser, WaveEndDelay
+  enum Boss15MSStage: None, RaisingWand, Casting, ReturningWand
+  enum Boss15MoveState: Initial, CloseToPlayer, CustomMotion
+  enum Boss15SkillState: Idle, WaitingForNextSkill, CastingSkill
+  enum Boss15State: Phase1, P1ToP2, Phase2
+  enum Boss15Skills: None = 0, GroundWaveHammer = 3, ArrowShootWallAndTeleport = 7, LaserHitWallAndReboundBullet = 8, SpellBreakerWithThrowBlade = 9, MeteorStrike = 10, ButterflyStorm = 11
+  enum Boss15LHBAttackMode: None, DoubleLaserCenterMove, DoubleLaserLineCenterMove, DoubleLaserSplitFromPlayer, QuadLaserBackSweepToPlayer, RadialLaserCenterMove, QuadLaserSplitFromPlayer
+  enum Boss15SBDStage: None, Charge, SlashStop, SlashGap, ThrowBladeHold, ThrowBladeSpin, ThrowBladeReleaseWait, ThrowBladeFlying, ThrowBladeWallHold, ThrowBladeReturn, ThrowBladeFadeOut, EndDelay, ThrowBladeCatch
+  enum Boss15GWHStage: None, Intro, Warning, WaveInterval, EndDelay
+  enum Boss15WandState: None, FollowHand, SkillControlled, SettlingToHand
+  states-used: None, BowFadeIn, ShootPrepare, Shooting, Phase2VolleyCharge, Phase2VolleyReleaseRecover, TeleportDelay, LandingDelay, BowFadeOut, Prepared, Flying, StuckOnWall, FadingOut, Intro, Warning, WaveInterval, EndDelay, Laser, WaveEndDelay, Charge, SlashStop, SlashGap, ThrowBladeHold, ThrowBladeSpin, ThrowBladeReleaseWait, ThrowBladeFlying, ThrowBladeWallHold, ThrowBladeReturn, ThrowBladeCatch, ThrowBladeFadeOut, SpellBreakerWithThrowBlade, ArrowShootWallAndTeleport, GroundWaveHammer, LaserHitWallAndReboundBullet, MeteorStrike, ButterflyStorm, FollowHand, SettlingToHand, SkillControlled, Initial, CloseToPlayer, CustomMotion, Idle, WaitingForNextSkill, CastingSkill
+  triggers: 
+#### Boss16
+  triggers: 
+#### Boss17
+  triggers: 
+#### Boss18
+  triggers: 
+#### Boss19
+  triggers: 
+#### Boss2
+  enum MonsterState: BornIdle, Breath, VenomPool, GetUp, GetDown, Vomit, VenomRain, VenomRainAfter, Die
+  states-used: BornIdle, Breath, VenomPool, GetUp, VenomRain, VenomRainAfter, GetDown, Vomit, Die
+  triggers: GetDown, GetUp, Die, Pour, Breath, Vomit
+#### Boss20
+  triggers: 
+#### Boss21
+  triggers: 
+#### Boss22
+  triggers: 
+#### Boss23
+  triggers: 
+#### Boss24
+  triggers: 
+#### Boss25
+  triggers: 
+#### Boss26
+  triggers: 
+#### Boss27
+  triggers: 
+#### Boss28
+  triggers: 
+#### Boss29
+  triggers: 
+#### Boss3
+  enum UnitState: BornIdle, Rotate, Stop, RotateAttack
+  enum RotateDir: Left, Up, Right, Down
+  enum AttackState: NoAttack, AttackBefore, Attacking
+  states-used: BornIdle, Rotate, Left, Up, Right, Down, Stop, RotateAttack, NoAttack, AttackBefore, Attacking
+  triggers: Attack, Idle, Dead
+#### Boss30
+  triggers: 
+#### Boss31
+  triggers: 
+#### Boss32
+  triggers: 
+#### Boss33
+  triggers: 
+#### Boss34
+  triggers: 
+#### Boss35
+  triggers: 
+#### Boss36
+  triggers: 
+#### Boss37
+  triggers: 
+#### Boss38
+  triggers: 
+#### Boss39
+  triggers: 
+#### Boss4
+  enum UnitState: BornIdle, RandomFly, CurseAttack, Rotate, ReverseBeamWarning, ReverseBeaming, ReverseBeamAfter, ChangeToStage2, ScreamBefore, ScreamDuration, Stage3FlyToCenter, Stage3Bellow, Stage3ReverseBeamBefore, Stage3ReverseBeam, Stage3CurseAttack, Stage3SpitLeech
+  states-used: Stage1, Stage2, Stage3, BornIdle, RandomFly, CurseAttack, Rotate, ReverseBeamWarning, ReverseBeaming, ReverseBeamAfter, ChangeToStage2, ScreamBefore, ScreamDuration, Stage3FlyToCenter, Stage3Bellow, Stage3ReverseBeamBefore, Stage3ReverseBeam, Stage3CurseAttack, Stage3SpitLeech
+  triggers: EyeStage3Idle, BodyCurseAttack2, BodyRotateL, BodyRotateR, BodyReverseBeamWarning, BodyReverseBeam, BodyIdle, EyeStage2, EyeStage3Scream, EyeStage2Dead, EyeStage3Bellow, EyeStage3CurseAttack, EyeStage3SpitLeech, Die, DieStage3
+#### Boss40
+  triggers: 
+#### Boss41
+  triggers: 
+#### Boss42
+  triggers: 
+#### Boss43
+  triggers: 
+#### Boss44
+  triggers: 
+#### Boss45
+  triggers: 
+#### Boss46
+  triggers: 
+#### Boss47
+  triggers: 
+#### Boss48
+  triggers: 
+#### Boss49
+  triggers: 
+#### Boss5
+  enum MonsterState: BornIdle, Ground, Bubble, Side, Knock, BeforeTornado, Tornado, AfterTornado, Rest, Shield, SecondStage, ThirdStage, SecondStageStart, SecondStageGround, SecondStageRest, SecondStageFinish
+  states-used: BornIdle, Rest, Ground, Bubble, BeforeTornado, Tornado, AfterTornado, SecondStageStart, SecondStageGround, SecondStageRest, SecondStageFinish, SecondStage, Side, Knock, ThirdStage, Shield
+  triggers: 
+#### Boss50
+  enum MonsterState: BornIdle, Idle, RandomMove, Move, ChargeBefore, Charge, ChargeAfter, Dead
+  states-used: Stop, Reloading, Shooting, Aim, StopAim, Shoot, MissileReloading, MissileAim, MissileStopAim, MissileShoot, MissileWait, Mine, StrafeShoot, RapidShootAim, RapidShoot, HiveMissileShoot, CannonMissileWait, BornIdle, Idle, Move, ChargeBefore, Charge, ChargeAfter, Dead, RandomMove
+  triggers: 
+#### Boss51
+  enum MonsterState: BornIdle, Idle, Move, JumpPrepare, Jump, JumpAfter, CannonCharge, Cannon, CannonAfter, StrafeCharge, Strafe, StarfeAfter, DashCharge, DashWarningLine, Dash, DashAfter, MoveStrafeCharge, MoveStrafe, UniformStrafeCharge, UniformStrafe, MoveStrafeAfter, LineAttackPrepare, LineAttack, SplitFirePrepare, SplitFire, TrackingDashCharge, TrackingDashWarningLine, TrackingDash, TrackingDashHitWall, TrackingDashAfter, Dead
+  enum SecondStageOpening: WaitingForSecondStage, JumpPending, Complete
+  states-used: BornIdle, Idle, Move, JumpPrepare, Jump, JumpAfter, CannonCharge, Cannon, CannonAfter, StrafeCharge, Strafe, StarfeAfter, DashCharge, Dash, DashWarningLine, DashAfter, TrackingDashCharge, TrackingDashWarningLine, TrackingDash, TrackingDashHitWall, TrackingDashAfter, MoveStrafeCharge, UniformStrafeCharge, MoveStrafe, UniformStrafe, MoveStrafeAfter, LineAttackPrepare, LineAttack, SplitFirePrepare, SplitFire, Dead
+  triggers: 
+#### Boss52
+  enum Boss52MoveState: Idle, Close, Escape, Dash, StopMotion
+  enum Boss52State: BornIdle, Phase1, PhaseSwitch, Phase2, Dead
+  enum BossDashType: None, ToOpponentPoint, ToPlayerCorner, ToCenterPoint
+  states-used: BornIdle, Phase1, Phase2, PhaseSwitch, Dead, Idle, Close, Escape, Dash, StopMotion, ToOpponentPoint, ToPlayerCorner, ToCenterPoint, RingVAndSunH, CrossVAndSectorH, MatrixV, RingRotateV, ThreeCrossBarScanV, SpeedLerpV, RotateChaseV, RotateCrossRingsV, RotateRingsVAndLockH, DashWideH, DashKeepCastV, DashSunH, DashBurstV, CornerDashSectorV, CornerDashWallHLerpV, RingStarVAndWebH, InnerRingV, None
+  triggers: 
+#### Boss53
+  enum MonsterState: Idle, SelectSkill, PreLeapDownAttack, LeapDownAttack, AfterLeapDownAttack, PreFullSalvo, FullSalvo, AfterFullSalvo, PreMiniLightBullet, MiniLightBullet, AfterMiniLightBullet, PreDodgeMiniLightBullet, DodgeMiniLightBullet, AfterDodgeMiniLightBullet, PreRotateStrafe, RotateStrafe, AfterRotateStrafe, PreChargeLightBullet, ChargeLightBullet, AfterChargeLightBullet, PreTripleChargeLightBullet, TripleChargeLightBullet, AfterTripleChargeLightBullet, PreStraightLaser, StraightLaser, AfterStraightLaser, PreCrossLaser, CrossLaser, AfterCrossLaser, PreRotateLaser, RotateLaser, AfterRotateLaser, PreClusterMissile, ClusterMissile, AfterClusterMissile, PreMultiClusterMissile, MultiClusterMissile, AfterMultiClusterMissile, PreCombinedArmsAttack, CombinedArmsAttack, AfterCombinedArmsAttack, SecondStage, PreMissileCorridor, MissileCorridor, AfterMissileCorridor, PreLaserMissileCorridor, LaserMissileCorridor, AfterLaserMissileCorridor, PreConvergingBombardment, ConvergingBombardment, AfterConvergingBombardment, BornIdle
+  enum MoveState: Idle, LockMove, MoveDecision, FallowPlayer, MoveToTarget, PreJumpToTarget, JumpToTarget, JumpSlide, AfterJumpToTarget, JumpFinished, WallBlockWalk
+  enum Boss53SkillType: LeapDownAttack, FullSalvo, MiniLightBullet, DodgeMiniLightBullet, RotateStrafe, ChargeLightBullet, TripleChargeLightBullet, StraightLaser, CrossLaser, RotateLaser, ClusterMissile, CombinedArmsAttack, MissileCorridor, LaserMissileCorridor, MultiClusterMissile
+  enum Boss53InterferenceType: None, Missile, MiniLightBullet, Random
+  states-used: LockMove, MoveDecision, Idle, FallowPlayer, WallBlockWalk, MoveToTarget, PreJumpToTarget, JumpToTarget, JumpSlide, AfterJumpToTarget, JumpFinished, BornIdle, SelectSkill, SecondStage, PreLeapDownAttack, LeapDownAttack, AfterLeapDownAttack, PreFullSalvo, FullSalvo, AfterFullSalvo, PreConvergingBombardment, ConvergingBombardment, AfterConvergingBombardment, PreMiniLightBullet, MiniLightBullet, AfterMiniLightBullet, PreDodgeMiniLightBullet, DodgeMiniLightBullet, AfterDodgeMiniLightBullet, PreRotateStrafe, RotateStrafe, AfterRotateStrafe, PreChargeLightBullet, ChargeLightBullet, AfterChargeLightBullet, PreTripleChargeLightBullet, TripleChargeLightBullet, AfterTripleChargeLightBullet, PreStraightLaser, StraightLaser, AfterStraightLaser, PreCrossLaser, CrossLaser, AfterCrossLaser, PreRotateLaser, RotateLaser, AfterRotateLaser, PreClusterMissile, ClusterMissile, AfterClusterMissile, PreMultiClusterMissile, MultiClusterMissile, AfterMultiClusterMissile, PreMissileCorridor, MissileCorridor, AfterMissileCorridor, PreLaserMissileCorridor, LaserMissileCorridor, AfterLaserMissileCorridor, PreCombinedArmsAttack, CombinedArmsAttack, AfterCombinedArmsAttack, Missile
+  triggers: 
+#### Boss54
+  enum MonsterState: BornIdle, Split, Idle, RandomMove, Directional, LaserCharge, RotateLaserCharge, Laser, LaserAfter, TrackBullet, StrafeBulletBefore, StrafeBullet, StrafeBulletAfter, Teleport, TeleportAfter, Dead
+  enum BossSize: Large, Medium, Small, ExtraSmall
+  states-used: BornIdle, Split, RandomMove, Idle, Directional, LaserCharge, RotateLaserCharge, Laser, LaserAfter, TrackBullet, StrafeBulletBefore, StrafeBullet, StrafeBulletAfter, Teleport, Dead, TeleportAfter
+  triggers: 
+#### Boss55
+  enum MonsterState: BornIdle, Idle, Move, RandomMove, SwordAttackFollow, CrossAttackPrepare, CrossAttack, CrossAttackAfter, SpinAttackPrepare, SpinAttack, SpinAttackAfter, SwordAttackPrepare, SwordAttack, SwordAttackAfter, SmallLaser, RotateSmallLaser, SpinDashAim, SpinDash, SpinDashAgain, SpinDashAfter, RotateLaserPrepare, RotateLaser, RotateLaserAfter, SideSlash, SwordFreeAttack, CurveSwordAttack, SwitchStage, RotateSlashPrepare, RotateSlash, RotateSlashAfter, Dead, SmallLaserAfter
+  states-used: BornIdle, Idle, Move, RandomMove, CrossAttackPrepare, CrossAttack, CrossAttackAfter, SpinAttackPrepare, SpinAttack, SpinAttackAfter, SpinDashAim, SpinDash, SpinDashAgain, SpinDashAfter, SwordAttackPrepare, SwordAttack, SwordAttackAfter, RotateSlashPrepare, RotateSlash, RotateSlashAfter, RotateLaserPrepare, RotateLaser, RotateLaserAfter, RotateSmallLaser, SwordFreeAttack, SmallLaser, SmallLaserAfter, SideSlash, CurveSwordAttack, SwitchStage, Dead, SwordAttackFollow
+  triggers: 
+#### Boss56
+  enum Boss56ActionType: None, SummonElite, SwitchPhase_SummonToGunBlade, GunBlade, SwitchPhase_GunBladeToMix, Mix
+  enum CommanderGears: None, ScabbardBlade, LHandBlade, LHandPistol, RHandBlade, Controller
+  enum E55Phase: FirstWave, WaitForSecondTeleportWarning, SecondTeleport, WaitForFinalTeleportWarning, FinalTeleport, FinalAttack, Finish
+  enum AnimationActions: None, WalkNoWeapon, WalkWithWeapon, UseRemote, BladeCommand, PistalShoot, ThrowGrenade, IdleNoWeapon, IdleWithWeapon
+  enum Boss56SkillType: None = 0, E51CannonWave = 1, E53RotateBall = 2, E50BombWave = 3, E57MissileWave = 4, E56MissileChain = 6, E55HexAttackCombo = 7, E59LaserRoad = 8, E58ThunderEnchantment = 9, E52BulletRoadRoller = 10, SThrowGrenades = 21, SSlashStabSlash = 22, SFastDashShoot = 23, SStackDonutSlash = 24, SGrenadeRingSlash = 25, SToCenterCrossSlash = 26, SWaveSlash = 27, SDashShoot = 29
+  enum Boss56State: BornIdle, PhaseSwitch, Battle
+  enum Boss56MoveState: Idle, Close, SkillMotion, StopMotion
+  states-used: SummonElite, GunBlade, Mix, SwitchPhase_SummonToGunBlade, SwitchPhase_GunBladeToMix, None, ScabbardBlade, LHandBlade, LHandPistol, RHandBlade, Controller, BornIdle, Battle, PhaseSwitch, E51CannonWave, E53RotateBall, E50BombWave, E57MissileWave, E56MissileChain, E55HexAttackCombo, E59LaserRoad, E58ThunderEnchantment, E52BulletRoadRoller, SThrowGrenades, SSlashStabSlash, SFastDashShoot, SStackDonutSlash, SGrenadeRingSlash, SToCenterCrossSlash, SWaveSlash, SDashShoot, Idle, Close, StopMotion, SkillMotion
+  triggers: 
+#### Boss57
+  enum MonsterState: BornIdle = 0, Idle = 1, RandomMove = 2, Move = 3, LargeBullet = 4, ExplodeBulletPrepare = 8, ExplodeBullet = 9, ExplodeBulletAfter = 10, SurgePrepare = 11, Surge = 12, SurgeAfter = 13, ChargePrepare = 14, Charge = 15, ChargeAgain = 16, ChargeAfter = 17, RotateLaser = 18, BoltPrepare = 19, Bolt = 20, BoltAfter = 21, Summon = 22, SwitchStage = 23, Dead = 24
+  states-used: BornIdle, RandomMove, Idle, Move, LargeBullet, ExplodeBulletPrepare, ExplodeBullet, ExplodeBulletAfter, SurgePrepare, Surge, SurgeAfter, ChargePrepare, Charge, ChargeAgain, ChargeAfter, RotateLaser, BoltPrepare, Bolt, BoltAfter, Summon, SwitchStage, Dead
+  triggers: 
+#### Boss58
+  enum MonsterState: BornIdle, Idle, SelectSkill, Dead, MeteorFanBarrageTest, AfterMeteorFanBarrageTest, PreOrbitMeteorEllipses, OrbitMeteorEllipses, AfterOrbitMeteorEllipses, PreCrossLaserDash, CrossLaserDash, AfterCrossLaserDash
+  enum SkillType: None, MeteorFanBarrageTest, OrbitMeteorEllipses, CrossLaserDash
+  enum MoveState: Disabled, KeepDistance
+  states-used: MeteorFanBarrageTest, OrbitMeteorEllipses, CrossLaserDash, BornIdle, Idle, SelectSkill, AfterMeteorFanBarrageTest, PreOrbitMeteorEllipses, AfterOrbitMeteorEllipses, PreCrossLaserDash, AfterCrossLaserDash, Dead, KeepDistance, Disabled
+  triggers: 
+#### Boss6
+  enum MonsterState: BornIdleHide, BornIdleShow, BornIdleShout, Idle, ContinueAttackBefore, ContinueAttack, ContinueAttackAfter, Hide, UnderGround, Show, KnockGround, Summon, ExplodeCannon, BulletRain, SwitchStageBefore, SwitchStageFly
+  states-used: BornIdleHide, BornIdleShow, Idle, ContinueAttackBefore, ContinueAttack, ContinueAttackAfter, Hide, UnderGround, Show, KnockGround, Summon, ExplodeCannon, SwitchStageBefore, SwitchStageFly, BornIdleShout, BulletRain
+  triggers: 
+#### Boss7
+  enum MonsterState: BornIdle, Move, Idle, RandomMove, Attack, KnockGround, TeleportQuick, TeleportBack, TeleportHide, TeleportShow, SummonSoul, SummonTrap, DashPrepare, Dash, Smash, SmashCancel, SummonLegion, SlashPrepare, Slash, SlashPrepareAgain, SlashAgain
+  states-used: BornIdle, Move, Idle, RandomMove, Attack, SummonTrap, TeleportQuick, TeleportBack, SlashPrepare, Slash, SlashPrepareAgain, SlashAgain, DashPrepare, Dash, Smash, SmashCancel, KnockGround, TeleportHide, TeleportShow, SummonSoul, SummonLegion
+  triggers: 
+#### Boss8
+  enum MonsterState: BornIdle, Phase_1_Idle, Phase_2_Idle, ChangePhase
+  states-used: BornIdle, Phase_1_Idle, Phase_2_Idle, ChangePhase
+  triggers: 
+#### Boss9
+  enum MonsterState: BornIdle, NormalAttack, Dead
+  states-used: BornIdle, NormalAttack, Dead
+  triggers: 

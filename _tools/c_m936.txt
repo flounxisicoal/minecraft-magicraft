@@ -1,0 +1,629 @@
+﻿========== Monster9
+﻿using System;
+using System.Collections.Generic;
+using Unity.Entities;
+using Unity.Physics;
+using Unity.Transforms;
+using UnityEngine;
+public class Monster9 : UnitBase
+	private enum UnitState
+		BornIdle,
+		RandomFly,
+		Avoid,
+		AttackBefore,
+		Attack
+	public VariableFloat randomFlyRadius;
+	[Header("Avoid")]
+	public float avoidCheckInterval;
+	public float avoidCheckRadius;
+	public float avoidDistance;
+	public float avoidMiddlePointDistance;
+	public float avoidTime;
+	[Header("Attack")]
+	public LayerMask laserCheckLayer;
+	public LayerMask laserAttackLayer;
+	public Monster9Laser laser;
+	[Range(0f, 1f)]
+	public float attackChance;
+	public float laserRotateSpeed;
+	public float laserHeight;
+	public float laserDamageInterval;
+	public int laserDamage;
+	public float laserBeforeTime;
+	public float laserDuration;
+	[Header("Force Attack")]
+	public float forceAttackCheckInterval;
+	public float forceAttackDistance;
+	[Range(0f, 1f)]
+	public float beHitAttackChance;
+	public AIPattern pattern;
+	[Header("Pattern2")]
+	public float attackBeforeTime;
+	public float shockRadius;
+	public float shockSpeed;
+	private UnitState state;
+	private Vector3 avoidBeforePoint;
+	private Vector3 avoidToPoint;
+	private Vector3 avoidMiddlePoint;
+	private float avoidCheckIntervalTimer;
+	private float avoidTimer;
+	private Vector3 laserCurrentDir;
+	private float laserBeforeTimer;
+	private float laserDurationTimer;
+	private float laserDamageIntervalTimer;
+	private CollisionFilter avoidFilter = new CollisionFilter
+		BelongsTo = 2048u,
+		CollidesWith = 16777216u,
+		GroupIndex = 0
+	private List<UnitDotsSyncSystem.DistanceHitResult> resultContainer = new List<UnitDotsSyncSystem.DistanceHitResult>();
+	private void OnEnable()
+		EventMgr.SoundVolumeChange = (Action)Delegate.Combine(EventMgr.SoundVolumeChange, new Action(SoundVolumeChange));
+		SoundVolumeChange();
+	private void OnDisable()
+		EventMgr.SoundVolumeChange = (Action)Delegate.Remove(EventMgr.SoundVolumeChange, new Action(SoundVolumeChange));
+	private void SoundVolumeChange()
+	public override void EveryInitialCallback()
+		state = UnitState.BornIdle;
+		avoidCheckIntervalTimer = 0f;
+		avoidTimer = 0f;
+		laserBeforeTimer = 0f;
+		laserDurationTimer = 0f;
+		laserDamageIntervalTimer = 0f;
+		laser.StopImmediately();
+		SetNavMeshArea(8);
+	public override void Update()
+		base.Update();
+		if (base.IsLocked)
+		UnitDotsSyncSystem.RayCastHitResult result2;
+		switch (state)
+		case UnitState.BornIdle:
+			SetMove(Vector3.zero);
+			if (pattern == AIPattern.Pattern2)
+				CheckSpell();
+			bornIdleTimer += Time.deltaTime;
+			if (bornIdleTimer >= 0.5f)
+				state = UnitState.RandomFly;
+				GetNavInfo(LevelMgr.Inst.CurrentRoomCtrller.GetDoorToWalkablePoint(base.transform.position + Tool2D.GetDir() * randomFlyRadius.RandomResult()));
+		case UnitState.RandomFly:
+			if (navInfo.allCornerArrived)
+				GetNavInfo(LevelMgr.Inst.CurrentRoomCtrller.GetDoorToWalkablePoint(base.transform.position + Tool2D.GetDir() * randomFlyRadius.RandomResult()));
+			else
+				SetMove(ToPointDir(navInfo.ToGoPoint) * base.MoveSpeed);
+				CheckNavInfo();
+			if (pattern == AIPattern.Pattern2)
+				CheckSpell();
+			checkTargetIntervalTimer += Time.deltaTime;
+			if (!(checkTargetIntervalTimer >= forceAttackCheckInterval))
+			checkTargetIntervalTimer = 0f;
+			GetNearestTarget(checkWall: true);
+			if (!base.HaveTarget || !(ToTargetDistanceSqr() < forceAttackDistance * forceAttackDistance))
+			state = UnitState.AttackBefore;
+			laserCurrentDir = ToTargetDir();
+			if (pattern == AIPattern.Pattern2)
+				Vector3 vector3 = GetComponentData<LocalTransform>(targetEntity).Position;
+				if (targetEntity == PlayerMgr.Inst.PlayerEtt)
+					laserCurrentDir = ToPointDir(vector3 + PlayerMgr.Inst.PlayerCtrller.CurrentMotion * attackBeforeTime * 2f / 3f);
+				else
+					laserCurrentDir = ToPointDir(vector3 + (Vector3)GetComponentData<UnitBase_Dots>(targetEntity).currentMotion * attackBeforeTime * 2f / 3f);
+			else
+				laserCurrentDir = ToTargetDir();
+		case UnitState.Avoid:
+			avoidTimer += Time.deltaTime;
+			base.transform.position = GeneralTool.QuadraticBezierCurve(avoidBeforePoint, avoidMiddlePoint, avoidToPoint, avoidTimer / avoidTime);
+			LocalTransform componentData = GetComponentData<LocalTransform>();
+			componentData.Position = base.transform.position;
+			SetComponentData(componentData);
+			if (!(avoidTimer >= avoidTime))
+			avoidTimer = 0f;
+			if (UnityEngine.Random.value <= attackChance)
+				GetNearestTarget(checkWall: true);
+				if (base.HaveTarget)
+					state = UnitState.AttackBefore;
+					if (pattern == AIPattern.Pattern2)
+						LocalTransform componentData2 = GetComponentData<LocalTransform>(targetEntity);
+						if (targetEntity == PlayerMgr.Inst.PlayerEtt)
+							PhysicsVelocity componentData3 = GetComponentData<PhysicsVelocity>(targetEntity);
+							laserCurrentDir = ToPointDir(componentData2.Position + componentData3.Linear * attackBeforeTime * 2f / 3f);
+						else
+							UnitBase_Dots componentData4 = GetComponentData<UnitBase_Dots>(targetEntity);
+							laserCurrentDir = ToPointDir(componentData2.Position + componentData4.currentMotion * attackBeforeTime * 2f / 3f);
+					else
+						laserCurrentDir = ToTargetDir();
+			state = UnitState.RandomFly;
+			GetNavInfo(LevelMgr.Inst.CurrentRoomCtrller.GetDoorToWalkablePoint(base.transform.position + Tool2D.GetDir() * randomFlyRadius.RandomResult()));
+		case UnitState.AttackBefore:
+			SetMove(Vector3.zero);
+			if (!base.HaveTarget)
+				GetNearestTarget(checkWall: true);
+			if (base.HaveTarget)
+				laserCurrentDir = Tool2D.DirMoveTowards(laserCurrentDir, ToTargetDir(), laserRotateSpeed * Time.deltaTime);
+			Vector3 vector2 = base.transform.position + new Vector3(0f, 0f, 0f - laserHeight);
+			Vector3 point2 = (UnitDotsSyncSystem.Raycast(vector2, laserCurrentDir, 100f, GameConst.Filter_LaserAim, out result2) ? result2.point : ((!UnitDotsSyncSystem.Raycast(vector2, laserCurrentDir, 100f, GameConst.Filter_Wall, out result2)) ? (vector2 + laserCurrentDir * 100f) : result2.point));
+			laser.SetWarning(vector2, point2);
+			laserBeforeTimer += Time.deltaTime;
+			if (laserBeforeTimer >= laserBeforeTime)
+				laserBeforeTimer = 0f;
+				state = UnitState.Attack;
+				laserDamageIntervalTimer = 999999f;
+				if (pattern == AIPattern.Pattern2)
+					CamController.Inst.SetShock(shockRadius, shockSpeed, laserDamageInterval);
+		case UnitState.Attack:
+			SetMove(Vector3.zero);
+			if (!base.HaveTarget)
+				GetNearestTarget(checkWall: true);
+			if (base.HaveTarget)
+				laserCurrentDir = Tool2D.DirMoveTowards(laserCurrentDir, ToTargetDir(), laserRotateSpeed * Time.deltaTime);
+			Vector3 vector = base.transform.position + new Vector3(0f, 0f, 0f - laserHeight);
+			laserDamageIntervalTimer += Time.deltaTime;
+			Vector3 point;
+			if (!UnitDotsSyncSystem.Raycast(vector, laserCurrentDir, 100f, GameConst.Filter_Laser, out var result))
+				point = ((!UnitDotsSyncSystem.Raycast(vector, laserCurrentDir, 100f, GameConst.Filter_Wall, out result2)) ? (vector + laserCurrentDir * 100f) : result2.point);
+			else
+				point = result.point;
+				if (laserDamageIntervalTimer >= laserDamageInterval)
+					laserDamageIntervalTimer = 0f;
+					if (UnitDotsSyncSystem.HasComponent<UnitProperty_Dots>(result.entity))
+						TakeDamageInfo_Dots info = TakeDamageInfo_Dots.NewInfo(myPpt.myEntity);
+						info.damage = laserDamage;
+						UnitDotsSyncSystem.AddTakeDamageRequest(result.entity, info);
+					if (pattern == AIPattern.Pattern2)
+						CamController.Inst.SetShock(shockRadius, shockSpeed, laserDamageInterval);
+			laser.SetLaser(vector, point);
+			laserDurationTimer += Time.deltaTime;
+			if (laserDurationTimer >= laserDuration)
+				laserDurationTimer = 0f;
+				state = UnitState.RandomFly;
+				GetNavInfo(LevelMgr.Inst.CurrentRoomCtrller.GetDoorToWalkablePoint(base.transform.position + Tool2D.GetDir() * randomFlyRadius.RandomResult()));
+				laser.Stop();
+		default:
+	private void CheckSpell()
+		avoidCheckIntervalTimer += Time.deltaTime;
+		if (!(avoidCheckIntervalTimer >= avoidCheckInterval))
+		avoidCheckIntervalTimer = 0f;
+		UnitDotsSyncSystem.GetCollidersInRange(base.transform.position, avoidCheckRadius, avoidFilter, resultContainer);
+		if (resultContainer.Count <= 0)
+		Entity entity = default(Entity);
+		float num = 9999999f;
+		Vector3 vector = Vector3.zero;
+		for (int i = 0; i < resultContainer.Count; i++)
+			UnitDotsSyncSystem.DistanceHitResult distanceHitResult = resultContainer[i];
+			if (!(distanceHitResult.distance > num) && UnitDotsSyncSystem.TryGetComponent<SpellConfigComponentData>(distanceHitResult.entity, out var result) && !myPpt.unitCfg.IsSameCamp(result.ShooterType))
+				num = distanceHitResult.distance;
+				entity = distanceHitResult.entity;
+				vector = distanceHitResult.point;
+		if (entity != Entity.Null)
+			state = UnitState.Avoid;
+			avoidBeforePoint = base.transform.position;
+			Vector3 vector2 = UnitDotsSyncSystem.GetComponentData<SpellMovementComponentData>(entity).Direction;
+			Vector3 vector3 = base.transform.position + Tool2D.GetDir(vector2, 90f) * avoidDistance;
+			Vector3 vector4 = base.transform.position + Tool2D.GetDir(vector2, -90f) * avoidDistance;
+			if ((vector - vector3).sqrMagnitude < (vector - vector4).sqrMagnitude)
+				avoidToPoint = Tool2D.GetNavMeshPointIngoreZ(vector4);
+			else
+				avoidToPoint = Tool2D.GetNavMeshPointIngoreZ(vector3);
+			avoidMiddlePoint = (base.transform.position + avoidToPoint) / 2f + vector2 * avoidMiddlePointDistance;
+	public override void AfterTakeDamage_Dots(ref TakeDamageInfo_Dots info)
+		if (state != UnitState.RandomFly)
+		GetNearestTarget(checkWall: true);
+		if (!base.HaveTarget || !(UnityEngine.Random.value <= beHitAttackChance))
+		state = UnitState.AttackBefore;
+		if (pattern == AIPattern.Pattern2)
+			Vector3 vector = GetComponentData<LocalTransform>(targetEntity).Position;
+			if (targetEntity == PlayerMgr.Inst.PlayerEtt)
+				laserCurrentDir = ToPointDir(vector + PlayerMgr.Inst.PlayerCtrller.CurrentMotion * attackBeforeTime * 2f / 3f);
+			else
+				laserCurrentDir = ToPointDir(vector + (Vector3)GetComponentData<UnitBase_Dots>(targetEntity).currentMotion * attackBeforeTime * 2f / 3f);
+		else
+			laserCurrentDir = ToTargetDir();
+You are not using the latest version of the tool, please update.
+Latest version is '11.3.0.10298' (yours is '9.0.0.7889')
+========== Monster36
+﻿using System;
+using UnityEngine;
+public class Monster36 : UnitBase
+	public enum MonsterState
+		BornIdle,
+		Idle,
+		Move,
+		GetIntoRange,
+		Attack,
+		SideStep,
+		Escape
+	[Header("移动")]
+	public float actChanceRecovery;
+	public VariableFloat randomFlyRadius;
+	public float chaseTargetChance;
+	public float theme6MoveTimeLimit;
+	[Header("攻击")]
+	public float spellSpeed;
+	private SpellInitialParameter sipBullet = new SpellInitialParameter();
+	public VariableFloat spellSpeedFix;
+	public VariableFloat launchAngle;
+	public float spellDuration;
+	public int spellDamage;
+	public float spellHeight;
+	public float bulletCount;
+	public VariableFloat bulletRotateSpeed;
+	public VariableFloat attackPointOffset;
+	private Vector3 attackPoint;
+	public float attackChance;
+	public float closeRange;
+	public float moveOffsetAngle;
+	public float escapeDistance;
+	public VariableFloat escapeAngle;
+	public VariableFloat attackRadius;
+	[Header("翅膀")]
+	public float wingInterval;
+	private float wingTimer;
+	private bool isFirstWing;
+	private Vector3 toGoPoint;
+	[Header("二模式")]
+	public float multiAttackTime;
+	public float multiAttackTimer;
+	private float rotateRight;
+	public float sideStepAngle;
+	[Header("音效")]
+	[Header("状态机")]
+	public MonsterState _state;
+	private bool stateQuit;
+	private bool changedState;
+	private float stateExistTime;
+	public AIPattern pattern;
+	private SpellSpawnParams ssp;
+	public MonsterState state
+		get
+			return _state;
+		set
+			stateExistTime = 0f;
+			stateQuit = true;
+			_state = value;
+	private void OnEnable()
+		EventMgr.SoundVolumeChange = (Action)Delegate.Combine(EventMgr.SoundVolumeChange, new Action(SoundChange));
+		SoundChange();
+	private void OnDisable()
+		EventMgr.SoundVolumeChange = (Action)Delegate.Remove(EventMgr.SoundVolumeChange, new Action(SoundChange));
+	private void SoundChange()
+	public override void SingleInitialCallback()
+		navAreaMask = 32;
+		ssp = UnitDotsSyncSystem.GetSpellPrototype(90111);
+		UnitSpellModifier sSPModifier = UnitBase.GetSSPModifier(in ssp);
+		sSPModifier.Speed = spellSpeed;
+		sSPModifier.Duration = spellDuration;
+		sSPModifier.Damage = spellDamage;
+		sSPModifier.Shooter = myPpt.myEntity;
+		sSPModifier.ApplyToSSP(ref ssp);
+		if (GameMgr.IsMobile_Static)
+			bulletCount *= 0.6f;
+	public override void EveryInitialCallback()
+		state = MonsterState.BornIdle;
+	protected override void SetFlip(float motionX)
+	public override void Update()
+		base.Update();
+		if (base.IsLocked)
+		if (stateQuit)
+			stateQuit = false;
+			changedState = true;
+		else
+			changedState = false;
+		stateExistTime += Time.deltaTime;
+		wingTimer += Time.deltaTime;
+		if (wingTimer > wingInterval)
+			wingTimer = 0f;
+			isFirstWing = !isFirstWing;
+			if (isFirstWing)
+			else
+		switch (state)
+		case MonsterState.BornIdle:
+			if (changedState)
+				bornIdleTimer = 0f;
+				base.CurrentMotion = Vector3.zero;
+			bornIdleTimer += Time.deltaTime;
+			if (bornIdleTimer > 0.5f)
+				state = MonsterState.Move;
+			SetMove(Vector3.zero);
+		case MonsterState.Move:
+			if (changedState)
+				randomFlyRadius.RandomResult();
+				GetNearestTarget();
+				if (UnityEngine.Random.Range(0f, 1f) < chaseTargetChance && base.HaveTarget)
+					GetNavInfo(Tool2D.GetNavMeshPointIngoreZ(base.transform.position + ToTargetDir() * randomFlyRadius.result, navAreaMask));
+					theme6MoveTimeLimit = ToPointDistance(navInfo.ToGoPoint) / base.MoveSpeed;
+				else
+					GetNavInfo(Tool2D.GetNavMeshPointIngoreZ(base.transform.position, randomFlyRadius, navAreaMask));
+					theme6MoveTimeLimit = ToPointDistance(navInfo.ToGoPoint) / base.MoveSpeed;
+			CheckNavInfo();
+			if (navInfo.allCornerArrived || (stateExistTime > theme6MoveTimeLimit && (LevelMgr.Inst.CurrentRoomCfg.themeType == RoomThemeType.Theme6_Chapter3 || LevelMgr.Inst.CurrentRoomCfg.themeType == RoomThemeType.Theme22_Chapter3_Shortcut1)))
+				state = MonsterState.Idle;
+			else
+				SetMove(ToPointDir(navInfo.ToGoPoint) * base.MoveSpeed);
+		case MonsterState.Idle:
+			if (changedState)
+			SetMove(Vector3.zero);
+			checkTargetIntervalTimer += Time.deltaTime;
+			if ((double)checkTargetIntervalTimer >= 0.2)
+				GetNearestTarget();
+			if (!(Time.time % actChanceRecovery < 0.1f))
+			if (base.HaveTarget)
+				if (ToTargetDistanceSqr() < closeRange * closeRange)
+					if ((float)UnityEngine.Random.Range(0, 1) < attackChance)
+						state = MonsterState.GetIntoRange;
+				else
+					state = MonsterState.Move;
+			else
+				state = MonsterState.Move;
+		case MonsterState.GetIntoRange:
+			if (changedState)
+				if (!base.HaveTarget)
+					state = MonsterState.Idle;
+				toGoPoint = Tool2D.GetNavMeshPointIngoreZ(base.TargetPoint, attackRadius, -ToTargetDir(), moveOffsetAngle, navAreaMask);
+				GetNavInfo(toGoPoint);
+				theme6MoveTimeLimit = ToPointDistance(navInfo.ToGoPoint) / base.MoveSpeed;
+			CheckNavInfo();
+			if (navInfo.allCornerArrived || (stateExistTime > theme6MoveTimeLimit && (LevelMgr.Inst.CurrentRoomCfg.themeType == RoomThemeType.Theme6_Chapter3 || LevelMgr.Inst.CurrentRoomCfg.themeType == RoomThemeType.Theme22_Chapter3_Shortcut1)))
+				multiAttackTimer = 1f;
+				state = MonsterState.Attack;
+			else
+				SetMove(ToPointDir(navInfo.ToGoPoint) * base.MoveSpeed);
+		case MonsterState.Attack:
+			if (changedState)
+			if (base.HaveTarget)
+				SetFlip(ToTargetDir().x);
+			SetMove(Vector3.zero, isFlip: false);
+		case MonsterState.SideStep:
+			if (changedState)
+				multiAttackTimer += 1f;
+				if (!base.HaveTarget)
+					state = MonsterState.Idle;
+				rotateRight = ((!((double)UnityEngine.Random.Range(0, 1) > 0.5)) ? 1 : (-1));
+				toGoPoint = base.TargetPointIgnoreZ + Tool2D.GetDir(base.transform.position - base.TargetPoint, rotateRight * sideStepAngle);
+				GetNavInfo(toGoPoint);
+				theme6MoveTimeLimit = ToPointDistance(navInfo.ToGoPoint) / base.MoveSpeed;
+			CheckNavInfo();
+			if (navInfo.allCornerArrived || (stateExistTime > theme6MoveTimeLimit && (LevelMgr.Inst.CurrentRoomCfg.themeType == RoomThemeType.Theme6_Chapter3 || LevelMgr.Inst.CurrentRoomCfg.themeType == RoomThemeType.Theme22_Chapter3_Shortcut1)))
+				state = MonsterState.Attack;
+			else
+				SetMove(ToPointDir(navInfo.ToGoPoint) * base.MoveSpeed);
+		case MonsterState.Escape:
+			if (changedState)
+				if (!base.HaveTarget)
+					state = MonsterState.Idle;
+				escapeAngle.RandomResult();
+				toGoPoint = base.transform.position + Tool2D.GetDir(base.transform.position - base.TargetPoint, escapeAngle.result).normalized * escapeDistance;
+				GetNavInfo(toGoPoint);
+				theme6MoveTimeLimit = ToPointDistance(navInfo.ToGoPoint) / base.MoveSpeed;
+			CheckNavInfo();
+			if (navInfo.allCornerArrived || (stateExistTime > theme6MoveTimeLimit && (LevelMgr.Inst.CurrentRoomCfg.themeType == RoomThemeType.Theme6_Chapter3 || LevelMgr.Inst.CurrentRoomCfg.themeType == RoomThemeType.Theme22_Chapter3_Shortcut1)))
+				state = MonsterState.Idle;
+			else
+				SetMove(ToPointDir(navInfo.ToGoPoint) * base.MoveSpeed);
+	public override void AfterDead(ref TakeDamageInfo_Dots info)
+		base.AfterDead(ref info);
+		if (pattern == AIPattern.Pattern2)
+			if (base.HaveTarget)
+				attackPoint = base.TargetPointIgnoreZ;
+			else
+				attackRadius.RandomResult();
+				attackPoint = base.transform.position + Tool2D.GetDir() * attackRadius.result;
+			UnitSpellModifier sSPModifier = UnitBase.GetSSPModifier(in ssp);
+			sSPModifier.SpawnPosition = base.transform.position + new Vector3(0f, 0f, 0f - spellHeight);
+			for (int i = 0; (float)i < bulletCount; i++)
+				bulletRotateSpeed.RandomResult();
+				attackPointOffset.RandomResult();
+				launchAngle.RandomResult();
+				spellSpeedFix.RandomResult();
+				Vector3 vector = Tool2D.GetDir() * attackPointOffset.result;
+				sSPModifier.Speed = spellSpeed * spellSpeedFix.result;
+				Vector3 vector2 = attackPoint + vector;
+				sSPModifier.Float1 = vector2.x;
+				sSPModifier.Float2 = vector2.y;
+				sSPModifier.Float3 = bulletRotateSpeed.result;
+				sSPModifier.Direction = Tool2D.GetDir(base.transform.position - attackPoint, launchAngle.result).normalized;
+				sSPModifier.ApplyToSSP(ref ssp);
+				ShootSpell(ssp);
+		if (!(animaName == "Attack"))
+			if (animaName == "AttackFinish")
+				state = MonsterState.Idle;
+		if (base.HaveTarget)
+			attackPoint = base.TargetPointIgnoreZ;
+		else
+			attackRadius.RandomResult();
+			attackPoint = base.transform.position + Tool2D.GetDir() * attackRadius.result;
+		if (pattern == AIPattern.Pattern1)
+			for (int i = 0; (float)i < bulletCount; i++)
+				bulletRotateSpeed.RandomResult();
+				attackPointOffset.RandomResult();
+				launchAngle.RandomResult();
+				spellSpeedFix.RandomResult();
+				Vector3 vector = Tool2D.GetDir() * attackPointOffset.result;
+				Vector3 vector2 = attackPoint + vector;
+				UnitSpellModifier sSPModifier = UnitBase.GetSSPModifier(in ssp);
+				sSPModifier.Speed = spellSpeed * spellSpeedFix.result;
+				sSPModifier.SpawnPosition = base.transform.position + new Vector3(0f, 0f, 0f - spellHeight);
+				sSPModifier.Direction = Tool2D.GetDir(Tool2D.IgnoreZPoint(base.transform.position - attackPoint), launchAngle.result).normalized;
+				sSPModifier.Float1 = vector2.x;
+				sSPModifier.Float2 = vector2.y;
+				sSPModifier.Float3 = bulletRotateSpeed.result;
+				sSPModifier.ApplyToSSP(ref ssp);
+				ShootSpell(ssp);
+				sSPModifier.Direction = Tool2D.GetDir(base.transform.position - attackPoint, 0f - launchAngle.result).normalized;
+				sSPModifier.ApplyToSSP(ref ssp);
+				ShootSpell(ssp);
+		else
+			for (int j = 0; (float)j < bulletCount; j++)
+				bulletRotateSpeed.RandomResult();
+				attackPointOffset.RandomResult();
+				launchAngle.RandomResult();
+				spellSpeedFix.RandomResult();
+				Vector3 vector3 = Tool2D.GetDir() * attackPointOffset.result;
+				Vector3 vector4 = attackPoint + vector3;
+				sipBullet.shootDirection = Tool2D.GetDir(base.transform.position - attackPoint, launchAngle.result).normalized;
+				UnitSpellModifier sSPModifier2 = UnitBase.GetSSPModifier(in ssp);
+				sSPModifier2.Speed = spellSpeed * spellSpeedFix.result;
+				sSPModifier2.SpawnPosition = base.transform.position + new Vector3(0f, 0f, 0f - spellHeight);
+				sSPModifier2.Direction = Tool2D.GetDir(Tool2D.IgnoreZPoint(base.transform.position - attackPoint), launchAngle.result).normalized;
+				sSPModifier2.Float1 = vector4.x;
+				sSPModifier2.Float2 = vector4.y;
+				sSPModifier2.Float3 = bulletRotateSpeed.result;
+				sSPModifier2.ApplyToSSP(ref ssp);
+				ShootSpell(ssp);
+You are not using the latest version of the tool, please update.
+Latest version is '11.3.0.10298' (yours is '9.0.0.7889')
+========== Monster34
+﻿using System;
+using UnityEngine;
+public class Monster34 : UnitBase
+	private enum MonsterState
+		BornIdle,
+		Stop,
+		Random,
+		Wait,
+		Forward,
+		Detonate
+	public float forwardTurnRate = 1f;
+	public Transform bone9Transform;
+	public float forwardTime = 1f;
+	public float forwardSpeedMultiply = 7f;
+	public float waitTime = 1f;
+	private float waitTimer;
+	private float forwardTimer;
+	private Vector3 curDir;
+	public float bombTime = 0.5f;
+	private float bombTimer;
+	public float idleInterval = 4f;
+	private float idleTimer;
+	public float turnDirInterval = 4f;
+	private float turnDirTimer;
+	public float backTime = 0.2f;
+	public float backSpeed = 4f;
+	private bool startShine;
+	private float shineIntervalTime = 0.2f;
+	private float shineTimer;
+	public GameObject model;
+	private Vector3 originModelScale;
+	private Vector3 originModelLocalPosition;
+	private Vector2 berlinSeed;
+	[Header("Pattern2")]
+	public AIPattern pattern;
+	public int fragmentAmount;
+	public VariableFloat fragmentDistance;
+	private MonsterState state = MonsterState.Random;
+	private MonsterState preState;
+	private MonsterState tempState;
+	[Header("和谐")]
+	private void OnEnable()
+		EventMgr.SoundVolumeChange = (Action)Delegate.Combine(EventMgr.SoundVolumeChange, new Action(SoundChange));
+		SoundChange();
+	private void OnDisable()
+		EventMgr.SoundVolumeChange = (Action)Delegate.Remove(EventMgr.SoundVolumeChange, new Action(SoundChange));
+	private void SoundChange()
+		audioSource.volume = DataMgr.settingData.GetFinalSound();
+	public override void SingleInitialCallback()
+		originModelLocalPosition = model.transform.localPosition;
+		if (pattern == AIPattern.Pattern2 && GameMgr.IsHarmony_Static)
+	public override void EveryInitialCallback()
+		waitTimer = 0f;
+		startShine = false;
+		curDir = Tool2D.GetDir();
+		state = MonsterState.BornIdle;
+		model.transform.localPosition = originModelLocalPosition;
+		berlinSeed = new Vector2(UnityEngine.Random.Range(-1f, 1f), UnityEngine.Random.Range(-1f, 1f));
+		bornIdleTimer = 0f;
+	public override void Update()
+		Vector3 vector = bone9Transform.position - base.transform.position;
+		if (base.IsFlipped)
+			fire.transform.localPosition = new Vector3(0f - vector.x, vector.y, 0f);
+		else
+			fire.transform.position = bone9Transform.position;
+		base.Update();
+		if (base.IsLocked)
+		bool flag = false;
+		preState = tempState;
+		tempState = state;
+		if (preState != state)
+			flag = true;
+		if (startShine)
+			if (!audioSource.isPlaying)
+				audioSource.Play();
+			if (shineTimer >= shineIntervalTime)
+				shineTimer = 0f;
+			if (shineTimer == 0f)
+			if (shineTimer > shineIntervalTime / 2f)
+			shineTimer += Time.deltaTime;
+		switch (state)
+		case MonsterState.BornIdle:
+			if (flag)
+				bornIdleTimer = 0f;
+			bornIdleTimer += Time.deltaTime;
+			if (bornIdleTimer > 0.5f)
+				state = MonsterState.Random;
+		case MonsterState.Stop:
+			if (flag)
+				idleTimer = 0f;
+			SetMove(Vector3.zero);
+			idleTimer += Time.deltaTime;
+			if (idleTimer > idleInterval)
+				idleTimer = 0f;
+				if (UnityEngine.Random.Range(0, 10) < 5)
+					state = MonsterState.Random;
+		case MonsterState.Random:
+			if (flag)
+				curDir = Tool2D.GetDir();
+				turnDirTimer = 0f;
+			turnDirTimer += Time.deltaTime;
+			if (turnDirTimer > turnDirInterval)
+				turnDirTimer = 0f;
+				if (UnityEngine.Random.Range(0, 10) >= 5)
+					state = MonsterState.Stop;
+				curDir = Tool2D.GetDir();
+			GetNavInfo(curDir * 4f);
+			SetMove(ToPointDir(navInfo.ToGoPoint) * base.MoveSpeed);
+		case MonsterState.Wait:
+			if (flag)
+				alert.Play();
+				waitTimer = 0f;
+			waitTimer += Time.deltaTime;
+			SetMove(Vector3.zero);
+			if (waitTimer > waitTime)
+				state = MonsterState.Forward;
+		case MonsterState.Forward:
+			if (flag)
+				fire.Play();
+				forwardTimer = 0f;
+			startShine = true;
+			forwardTimer += Time.deltaTime;
+			if (forwardTimer > forwardTime)
+				state = MonsterState.Detonate;
+			if (!base.HaveTarget)
+				GetNearestTarget();
+			if (!base.HaveTarget)
+				SetMove(Vector3.zero);
+			if (targetPpt == PlayerMgr.Inst.PlayerPpt && !PlayerMgr.Inst.PlayerCtrller.IsVisible)
+				SetMove(Vector3.zero);
+			GetNavInfo(base.TargetPoint);
+			SetMove(ToPointDir(navInfo.ToGoPoint) * base.MoveSpeed * forwardSpeedMultiply);
+			if ((base.transform.position - PlayerMgr.Inst.PlayerPoint).sqrMagnitude < 1f)
+				state = MonsterState.Detonate;
+		case MonsterState.Detonate:
+			if (flag)
+				bombTimer = 0f;
+			startShine = true;
+			bombTimer += Time.deltaTime;
+			SetMove(Vector3.zero);
+			if (bombTimer > bombTime)
+				DotsAnnouncedDeath();
+			Vector2 vector2 = berlinSeed * bombTimer * 16f;
+			float x = Mathf.PerlinNoise(vector2.x, vector2.y) - 0.5f;
+			float y = Mathf.PerlinNoise(vector2.y, vector2.x) - 0.5f;
+			model.transform.localPosition = originModelLocalPosition + new Vector3(x, y, 0f) * 2f * bombTimer / bombTime;
+	public override void AfterTakeDamage_Dots(ref TakeDamageInfo_Dots info)
+		targetEntity = info.attackerEntity;
+		if (state != MonsterState.Wait && state != MonsterState.Detonate && state != MonsterState.Forward)
+			state = MonsterState.Wait;
+	public override void AfterDead(ref TakeDamageInfo_Dots info)
+		base.AfterDead(ref info);
+		if (GetComponentData<UnitProperty_Dots>().unitCfg.currentHP <= 0.0)
+		else if (pattern == AIPattern.Pattern2)
+			for (int i = 0; i < fragmentAmount; i++)
+		else
+You are not using the latest version of the tool, please update.
+Latest version is '11.3.0.10298' (yours is '9.0.0.7889')

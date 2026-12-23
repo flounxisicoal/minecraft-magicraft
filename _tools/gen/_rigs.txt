@@ -1,0 +1,112 @@
+    /** 啵啵: a teardrop of goo with a shining base and two flippers. */
+    public static final List<PartSpec> POP = new Builder()
+            .box("body", 12, 8, 12, -6.0f, -8.0f, -6.0f)
+            .box("crown", 9, 5, 9, -4.5f, -13.0f, -4.5f)
+            .box("tip", 4, 3, 4, -2.0f, -16.0f, -2.0f)
+            .box("base", 14, 2, 14, -7.0f, -2.0f, -7.0f)
+            .box("glow_eye_l", 3, 3, 2, -4.0f, -11.0f, -7.0f)
+            .box("glow_eye_r", 3, 3, 2, 1.0f, -11.0f, -7.0f)
+            .hinge("fin_l", 2, 4, 3, -7.0f, -8.0f, -1.5f, -5.0f, -6.0f, 0.0f, 0.0f, 0.0f, 0.6f)
+            .hinge("fin_r", 2, 4, 3, 5.0f, -8.0f, -1.5f, 5.0f, -6.0f, 0.0f, 0.0f, 0.0f, -0.6f)
+            .build();
+
+    /**
+     * 克总之颅: a heavy cranium with a hinged jaw and six tentacle segments trailing down the front.
+     *
+     * <p>The segments are flat siblings rather than a chain — a layer definition hangs every part off
+     * the root — so the curve comes from giving each segment its own base angle.</p>
+     */
+    public static final List<PartSpec> SKULL = new Builder()
+            .box("cranium", 12, 9, 11, -6.0f, -18.0f, -5.5f)
+            .box("brow", 12, 2, 3, -6.0f, -16.0f, -8.5f)
+            .hinge("jaw", 8, 3, 8, -4.0f, -12.0f, -4.0f, 0.0f, -9.0f, 0.0f, 0.0f, 0.0f, 0.0f)
+            .box("glow_eye_l", 3, 3, 2, -4.0f, -16.0f, -7.5f)
+            .box("glow_eye_r", 3, 3, 2, 1.0f, -16.0f, -7.5f)
+            .hinge("tent_l_a", 3, 8, 3, -6.0f, -8.0f, -1.0f, -5.0f, -8.0f, 0.0f, 0.30f, 0.0f, 0.0f)
+            .hinge("tent_l_b", 3, 7, 3, -6.0f, -1.0f, 1.0f, -6.0f, -1.0f, 1.0f, 0.55f, 0.0f, 0.0f)
+            .hinge("tent_r_a", 3, 8, 3, 3.0f, -8.0f, -1.0f, 4.0f, -8.0f, 0.0f, 0.30f, 0.0f, 0.0f)
+            .hinge("tent_r_b", 3, 7, 3, 3.0f, -1.0f, 1.0f, 3.0f, -1.0f, 1.0f, 0.55f, 0.0f, 0.0f)
+            .hinge("tent_c_a", 3, 8, 3, -1.5f, -8.0f, 2.0f, 0.0f, -8.0f, 2.0f, 0.45f, 0.0f, 0.0f)
+            .hinge("tent_c_b", 3, 7, 3, -1.5f, -1.0f, 4.0f, 0.0f, -1.0f, 4.0f, 0.80f, 0.0f, 0.0f)
+            .build();
+
+    /** 克总之手: a forearm rising from the floor, palm up, four fingers and a thumb splayed. */
+    public static final List<PartSpec> HAND = new Builder()
+            .box("forearm", 5, 9, 5, -2.5f, -9.0f, -2.5f)
+            .box("palm", 8, 4, 7, -4.0f, -13.0f, -3.5f)
+            .hinge("glow_core", 3, 2, 3, -1.5f, -13.0f, -1.5f, 0.0f, -13.0f, 0.0f, 0.0f, 0.0f, 0.0f)
+            .hinge("finger_a_a", 2, 6, 2, -4.0f, -19.0f, -1.0f, -3.0f, -13.0f, 0.0f, 0.0f, 0.0f, 0.38f)
+            .hinge("finger_a_b", 2, 5, 2, -6.0f, -24.0f, -1.0f, -4.0f, -19.0f, 0.0f, 0.0f, 0.0f, 0.62f)
+            .hinge("finger_b_a", 2, 6, 2, -1.5f, -19.0f, -1.0f, -0.5f, -13.0f, 0.0f, 0.0f, 0.0f, 0.12f)
+            .hinge("finger_b_b", 2, 5, 2, -2.0f, -24.0f, -1.0f, -1.0f, -19.0f, 0.0f, 0.0f, 0.0f, 0.20f)
+            .hinge("finger_c_a", 2, 6, 2, 1.0f, -19.0f, -1.0f, 2.0f, -13.0f, 0.0f, 0.0f, 0.0f, -0.12f)
+            .hinge("finger_c_b", 2, 5, 2, 1.0f, -24.0f, -1.0f, 2.0f, -19.0f, 0.0f, 0.0f, 0.0f, -0.20f)
+            .hinge("finger_d_a", 2, 6, 2, 3.5f, -19.0f, -1.0f, 4.5f, -13.0f, 0.0f, 0.0f, 0.0f, -0.38f)
+            .hinge("finger_d_b", 2, 5, 2, 4.0f, -24.0f, -1.0f, 4.0f, -19.0f, 0.0f, 0.0f, 0.0f, -0.62f)
+            .hinge("thumb_a", 2, 5, 2, -6.0f, -16.0f, 1.0f, -4.0f, -12.0f, 2.0f, -0.45f, 0.0f, 0.55f)
+            .hinge("thumb_b", 2, 4, 2, -8.0f, -20.0f, 2.0f, -6.0f, -16.0f, 3.0f, -0.55f, 0.0f, 0.75f)
+            .build();
+
+    /**
+     * 光之柱: a crystal column on a stepped base, four fins, a floating ring and a bright tip.
+     *
+     * <p>The four fins are one box shape repeated: each sits at the same radius and is turned a
+     * quarter turn further round the shaft, so one row type gives a cross section.</p>
+     */
+    public static final List<PartSpec> LIGHT = new Builder()
+            .box("pedestal", 9, 3, 9, -4.5f, -3.0f, -4.5f)
+            .box("shaft", 5, 25, 5, -2.5f, -28.0f, -2.5f)
+            .hinge("fin_a", 2, 20, 2, -1.0f, -25.0f, -4.5f, 0.0f, -5.0f, 0.0f, 0.0f, 0.0f, 0.0f)
+            .hinge("fin_b", 2, 20, 2, -1.0f, -25.0f, -4.5f, 0.0f, -5.0f, 0.0f, 0.0f, 1.5708f, 0.0f)
+            .hinge("fin_c", 2, 20, 2, -1.0f, -25.0f, -4.5f, 0.0f, -5.0f, 0.0f, 0.0f, 3.1416f, 0.0f)
+            .hinge("fin_d", 2, 20, 2, -1.0f, -25.0f, -4.5f, 0.0f, -5.0f, 0.0f, 0.0f, 4.7124f, 0.0f)
+            .box("crown", 7, 3, 7, -3.5f, -31.0f, -3.5f)
+            .box("glow_tip", 3, 4, 3, -1.5f, -35.0f, -1.5f)
+            .hinge("glow_ring", 13, 2, 13, -6.5f, -20.0f, -6.5f, 0.0f, -20.0f, 0.0f,
+                    0.0f, 0.7854f, 0.0f)
+            .build();
+
+    /** 自行魔导书: an open book held together by a spine, with a quill standing in it. */
+    public static final List<PartSpec> GRIMOIRE = new Builder()
+            .box("spine", 2, 2, 13, -1.0f, -7.0f, -6.5f)
+            .hinge("cover_l", 8, 1, 12, -8.0f, -6.0f, -6.0f, 0.0f, -6.0f, 0.0f, 0.0f, 0.0f, 0.20f)
+            .hinge("cover_r", 8, 1, 12, 0.0f, -6.0f, -6.0f, 0.0f, -6.0f, 0.0f, 0.0f, 0.0f, -0.20f)
+            .hinge("page_l", 7, 1, 11, -7.0f, -7.0f, -5.5f, 0.0f, -7.0f, 0.0f, 0.0f, 0.0f, 0.20f)
+            .hinge("page_r", 7, 1, 11, 0.0f, -7.0f, -5.5f, 0.0f, -7.0f, 0.0f, 0.0f, 0.0f, -0.20f)
+            .hinge("glow_seal", 5, 1, 5, -2.5f, -8.0f, -2.5f, 0.0f, -8.0f, 0.0f, 0.0f, 0.0f, 0.0f)
+            .hinge("quill", 1, 9, 1, 2.0f, -15.0f, 2.0f, 2.0f, -6.0f, 2.0f, 0.35f, 0.0f, -0.25f)
+            .box("glow_nib", 2, 2, 2, 2.0f, -16.0f, 2.0f)
+            .hinge("ribbon", 2, 6, 1, 3.0f, -6.0f, 5.5f, 3.0f, -6.0f, 6.0f, 0.0f, 0.0f, 0.35f)
+            .build();
+
+    /** 巨灵: a horned beast's head on a collar, crowned with three stacked flames. */
+    public static final List<PartSpec> GENIE = new Builder()
+            .box("collar", 16, 4, 16, -8.0f, -4.0f, -8.0f)
+            .box("skull", 14, 10, 13, -7.0f, -14.0f, -6.5f)
+            .box("brow", 14, 2, 4, -7.0f, -13.0f, -9.5f)
+            .hinge("jaw", 12, 4, 11, -6.0f, -4.0f, -5.5f, 0.0f, -4.0f, 0.0f, 0.0f, 0.0f, 0.0f)
+            .box("glow_eye_l", 4, 4, 2, -5.0f, -12.0f, -9.0f)
+            .box("glow_eye_r", 4, 4, 2, 1.0f, -12.0f, -9.0f)
+            .hinge("horn_l", 3, 8, 3, -9.0f, -19.0f, 1.0f, -7.0f, -13.0f, 2.0f, -0.5f, 0.0f, 0.5f)
+            .hinge("horn_r", 3, 8, 3, 6.0f, -19.0f, 1.0f, 7.0f, -13.0f, 2.0f, -0.5f, 0.0f, -0.5f)
+            .hinge("tusk_l", 2, 6, 2, -4.0f, -6.0f, -6.0f, -4.0f, -4.0f, -6.0f, 0.35f, 0.0f, 0.15f)
+            .hinge("tusk_r", 2, 6, 2, 2.0f, -6.0f, -6.0f, 2.0f, -4.0f, -6.0f, 0.35f, 0.0f, -0.15f)
+            .hinge("glow_flame_a", 8, 5, 8, -4.0f, -19.0f, -4.0f, 0.0f, -14.0f, 0.0f, 0.0f, 0.0f, 0.0f)
+            .hinge("glow_flame_b", 6, 5, 6, -3.0f, -24.0f, -3.0f, 0.0f, -19.0f, 0.0f, 0.0f, 0.0f, 0.0f)
+            .hinge("glow_flame_c", 3, 4, 3, -1.5f, -28.0f, -1.5f, 0.0f, -24.0f, 0.0f, 0.0f, 0.0f, 0.0f)
+            .build();
+
+    /** 自爆虫巢: a lumpy red mass with four lobes, glowing pores and two hanging tendrils. */
+    public static final List<PartSpec> HIVE = new Builder()
+            .box("mass", 14, 10, 14, -7.0f, -10.0f, -7.0f)
+            .hinge("lobe_a", 6, 5, 6, -9.0f, -11.0f, -3.0f, -7.0f, -10.0f, 0.0f, 0.0f, 0.0f, 0.35f)
+            .hinge("lobe_b", 6, 5, 6, 3.0f, -11.0f, -3.0f, 7.0f, -10.0f, 0.0f, 0.0f, 0.0f, -0.35f)
+            .hinge("lobe_c", 5, 4, 5, -3.0f, -14.0f, 1.0f, -2.5f, -10.0f, 2.5f, 0.20f, 0.0f, 0.25f)
+            .hinge("lobe_d", 5, 4, 5, 1.0f, -13.0f, -5.0f, 1.5f, -10.0f, -3.5f, -0.25f, 0.0f, -0.20f)
+            .box("glow_pore_a", 3, 3, 2, -4.0f, -9.0f, -8.0f)
+            .box("glow_pore_b", 2, 2, 2, 2.0f, -6.0f, -8.0f)
+            .box("glow_pore_c", 3, 3, 2, -1.0f, -12.0f, -8.0f)
+            .hinge("tendril_l", 2, 7, 2, -6.0f, -3.0f, -6.0f, -5.0f, -3.0f, -5.0f, 0.45f, 0.0f, 0.0f)
+            .hinge("tendril_r", 2, 7, 2, 4.0f, -3.0f, -6.0f, 5.0f, -3.0f, -5.0f, 0.45f, 0.0f, 0.0f)
+            .build();
+

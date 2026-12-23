@@ -1,0 +1,275 @@
+﻿========== Boss2
+		public class Boss2 : UnitBase
+		[Range(0f, 1f)]
+		public Boss2_VenomPool pfb_VenomPool;
+		public Boss2_VenomPool pfb_VenomPoolMobile;
+		public Vector3 venomPoolOffset;
+		[Range(0f, 1f)]
+		[Range(0f, 1f)]
+		[Range(0f, 1f)]
+		private Boss2_VenomPool venomPool;
+		ssp_Bullet = UnitDotsSyncSystem.GetSpellPrototype(90011);
+		ssp_Bullet.MovementComponentData.CurrentFallSpeed = 0f - bulletUpSpeed;
+		ssp_Bullet.MovementComponentData.Gravity = 0f - bulletGravity;
+		ssp_Bullet.ElementComponentData.VenomApplyCount = 2.0;
+		ssp_Bullet.ElementComponentData.VenomDuration = 4f;
+		ssp_RollBall = UnitDotsSyncSystem.GetSpellPrototype(10021);
+		ssp_RollBall.ConfigComponentData.CriticalChance = -999999f;
+		ssp_RollBall.ElementComponentData.VenomApplyCount = 2.0;
+		ssp_RollBall.ElementComponentData.VenomDuration = 4f;
+		ssp_RollBall.SpellExtraSizeRatio = 0.6f;
+		if (base.IsLocked)
+		if (state == MonsterState.GetDown || state == MonsterState.GetUp || state == MonsterState.VenomRain || state == MonsterState.VenomRainAfter)
+		if (isVenomRain)
+		else
+		if (base.deadStayed)
+		SetMove(Vector3.zero);
+		switch (state)
+		case MonsterState.BornIdle  #case MonsterState.BornIdle:
+		if (bornIdleTimer >= 0.5f)
+		case MonsterState.Breath  #case MonsterState.Breath:
+		if (breathTimer >= breathTime.result)
+		breathTimer = 0f;
+		case MonsterState.VenomPool  #case MonsterState.VenomPool:
+		if (pourTimer >= venomPoolTime)
+		pourTimer = 0f;
+		case MonsterState.GetUp  #case MonsterState.GetUp:
+		if (isVenomRain)
+		if (venomRainBulletIntervalTimer >= venomRainBulletInterval.result)
+		venomRainBulletIntervalTimer = 0f;
+		Vector3 vector2 = base.transform.position + new Vector3(0f, 0f, 0f - tsf_BulletPoint.position.y);
+		ssp_Bullet.SpawnPosition = vector2;
+		ssp_Bullet.MovementComponentData.Direction = Tool2D.GetDir();
+		if (venomRainTimer >= venomRainTime.result)
+		venomRainTimer = 0f;
+		case MonsterState.VenomRain  #case MonsterState.VenomRain:
+		if (!base.HaveTarget)
+		if (base.HaveTarget)
+		if (ToTargetDistanceSqr() > 0.040000003f)
+		else
+		SetMove(Vector3.zero, isFlip: false);
+		if (venomRainBulletIntervalTimer >= venomRainBulletInterval.result)
+		venomRainBulletIntervalTimer = 0f;
+		float num3 = tsf_BulletPoint.position.y - base.transform.position.y;
+		Vector3 vector = base.transform.position + new Vector3(0f, 0f, 0f - num3);
+		ssp_Bullet.MovementComponentData.Direction = Tool2D.GetDir();
+		if (venomRainTimer >= venomRainTime.result)
+		venomRainTimer = 0f;
+		case MonsterState.VenomRainAfter  #case MonsterState.VenomRainAfter:
+		if (venomRainAfterTimer >= venomRainAfterTime)
+		venomRainAfterTimer = 0f;
+		default  #default:
+		case MonsterState.GetDown  #case MonsterState.GetDown:
+		case MonsterState.Vomit  #case MonsterState.Vomit:
+		case MonsterState.Die  #case MonsterState.Die:
+		if (venomPool != null)
+		emission.rateOverTime = new ParticleSystem.MinMaxCurve(0f);
+		if (tsf_VenomPoolPreant != null && state == MonsterState.VenomPool)
+		if (GameMgr.IsMobile_Static)
+		venomPool = Object.Instantiate(pfb_VenomPoolMobile, Tool2D.IgnoreZPoint(base.transform.position + venomPoolOffset), Tool2D.GetRotation(), tsf_VenomPoolPreant);
+		else
+		venomPool = Object.Instantiate(pfb_VenomPool, Tool2D.IgnoreZPoint(base.transform.position + venomPoolOffset), Tool2D.GetRotation(), tsf_VenomPoolPreant);
+		if (venomPool != null)
+		if (base.deadStayed)
+		switch (animaName)
+		case "GetUpSE"  #case "GetUpSE":
+		SEMgr.Inst.boss2_GetUp.PlaySE();
+		case "GetDownSE"  #case "GetDownSE":
+		SEMgr.Inst.boss2_GetDown.PlaySE();
+		case "Land"  #case "Land":
+		SEMgr.Inst.monster15Land.PlaySE();
+		case "RopeExplode"  #case "RopeExplode":
+		for (int i = 0; i < ropeExplosionCount; i++)
+		ObjPoolMgr.Inst.GetGO("Prefabs/EF/EF_Dead_Bone", base.transform.position - new Vector3(0f, 0f, tsf_ropeExplodeRoot.position.y - base.transform.position.y + (float)i * ropeExplotionInterval), 2f);
+		SEMgr.Inst.boss2_Fall.PlaySE();
+		case "GetUpFinish"  #case "GetUpFinish":
+		if (isVenomRain)
+		base.transform.position = Tool2D.GetNavMeshPointIngoreZ(PlayerMgr.Inst.PlayerPoint, landPlayerRadius);
+		case "GetDownFinish"  #case "GetDownFinish":
+		if (Random.value <= venomPoolChance)
+		if (Random.value <= venomRainChance)
+		else
+		else
+		case "Vomit"  #case "Vomit":
+		if (base.CurrentHPRatio <= spitTwoBallHPRatio)
+		Vector3 vector;
+		Vector3 vector2;
+		Vector3 vector3;
+		Vector3 vector4;
+		if (base.HaveTarget)
+		vector = ToTargetDir(0f - rollBallAngle);
+		vector2 = ToTargetDir(rollBallAngle);
+		vector3 = base.transform.position + vector;
+		vector4 = base.transform.position + vector2;
+		else
+		vector = Tool2D.GetDir();
+		vector2 = Tool2D.GetDir();
+		vector3 = base.transform.position + vector * rollBallOffset;
+		vector4 = base.transform.position + vector2 * rollBallOffset;
+		ssp_RollBall.SpawnPosition = vector3;
+		ssp_RollBall.MovementComponentData.Direction = vector2;
+		ssp_RollBall.MovementComponentData.ChaseTarget = LevelMgr.Inst.CurrentRoomCtrller.GetMinimalAngleTargetableEntity(base.transform.position, vector2);
+		ssp_RollBall.SpawnPosition = vector4;
+		else
+		Vector3 vector5 = ((!base.HaveTarget) ? Tool2D.GetDir() : ToTargetDir((Random.Range(0, 2) == 0) ? (0f - rollBallAngle) : rollBallAngle));
+		Vector3 vector6 = base.transform.position + vector5 * rollBallOffset;
+		ssp_RollBall.MovementComponentData.Direction = vector5;
+		ssp_RollBall.MovementComponentData.ChaseTarget = LevelMgr.Inst.CurrentRoomCtrller.GetMinimalAngleTargetableEntity(base.transform.position, vector5);
+		ssp_RollBall.SpawnPosition = vector6;
+		case "VomitFinish"  #case "VomitFinish":
+		case "TouchFalse"  #case "TouchFalse":
+		case "TouchTrue"  #case "TouchTrue":
+		default  #default:
+		if (state == MonsterState.Breath)
+		breathTimer = 0f;
+		if (Random.value <= spitBallChance)
+		else
+		else if (state == MonsterState.VenomPool && pourTimer > venomPoolDelay && canEnterVenomRain)
+		pourTimer = 0f;
+		Latest version is '11.3.0.10298' (yours is '9.0.0.7889')
+========== Boss3
+		public class Boss3 : UnitBase
+		[Range(0f, 1f)]
+		[Header("Stage2")]
+		public int stage2ID;
+		private Boss3Laser laserL;
+		private Boss3Laser laserR;
+		ObjPoolMgr.Inst.PreloadGO("Prefabs/Units/" + stage2ID, 1f, ObjPoolMgr.PreloadType.Unit);
+		invisibleRotateGO.transform.position = LevelMgr.Inst.CurrentRoomCtrller.CenterPoint + new Vector3(0f, 1f, 0f);
+		if (GameMgr.IsMobile_Static)
+		rotateSpeed *= 0.9f;
+		rotateAttackRotateSpeed *= 0.8f;
+		rotateMoveSpeed = base.CC_Self.radius * 2f / (90f / rotateSpeed);
+		attackBeforeTime = 90f / rotateSpeed * 2f + rotateStopTime * 2f;
+		laserL = UnityEngine.Object.Instantiate(pfb_Laser, base.transform.parent).GetComponent<Boss3Laser>();
+		laserR = UnityEngine.Object.Instantiate(pfb_Laser, base.transform.parent).GetComponent<Boss3Laser>();
+		if (!GameMgr.IsHarmony_Static)
+		if (animatorOverrideController[text] != null)
+		if (attackState == AttackState.Attacking)
+		Vector3 vector = base.transform.position - invisibleRotateGO.transform.right * laserOffset + new Vector3(0f, 0f, 0f - laserHeight);
+		Vector3 vector2 = base.transform.position + invisibleRotateGO.transform.right * laserOffset + new Vector3(0f, 0f, 0f - laserHeight);
+		Vector3 vector3 = vector - invisibleRotateGO.transform.right * laserMaxLength;
+		if (UnitDotsSyncSystem.Raycast(vector, -invisibleRotateGO.transform.right, laserMaxLength, GameConst.Filter_Laser, out var result))
+		vector3 = result.point;
+		else if (UnitDotsSyncSystem.Raycast(vector, -invisibleRotateGO.transform.right, laserMaxLength, GameConst.Filter_Wall, out result))
+		vector3 = result.point;
+		Vector3 vector4 = vector2 + invisibleRotateGO.transform.right * laserMaxLength;
+		if (UnitDotsSyncSystem.Raycast(vector2, invisibleRotateGO.transform.right, laserMaxLength, GameConst.Filter_Laser, out result))
+		vector4 = result.point;
+		else if (UnitDotsSyncSystem.Raycast(vector, -invisibleRotateGO.transform.right, laserMaxLength, GameConst.Filter_Wall, out result))
+		vector3 = result.point;
+		if (damageIntervalTimer >= damageInterval)
+		damageIntervalTimer = 0f;
+		UnitDotsSyncSystem.RayCastHitResult[] array = UnitDotsSyncSystem.SphereCastAll(vector, -invisibleRotateGO.transform.right, laserWidth, Vector3.Distance(vector, vector3), GameConst.Filter_MonsterAoeNoSpell);
+		for (int i = 0; i < array.Length; i++)
+		if (EntityIsValid(array[i].entity))
+		if (componentData.unitCfg.unitType != 0)
+		array = UnitDotsSyncSystem.SphereCastAll(vector2, invisibleRotateGO.transform.right, laserWidth, Vector3.Distance(vector2, vector4), GameConst.Filter_MonsterAoeNoSpell);
+		for (int j = 0; j < array.Length; j++)
+		if (EntityIsValid(array[j].entity))
+		UnitProperty_Dots componentData2 = GetComponentData<UnitProperty_Dots>(array[j].entity);
+		TakeDamageInfo_Dots info2 = TakeDamageInfo_Dots.NewInfo(myPpt.myEntity);
+		info2.damage = damage;
+		if (componentData2.unitCfg.unitType != 0)
+		info2.damage *= (BigDouble)summonDamageRatio;
+		UnitDotsSyncSystem.AddTakeDamageRequest(array[j].entity, info2);
+		laserL.SetLaser(vector, vector3);
+		laserR.SetLaser(vector2, vector4);
+		if (base.IsLocked)
+		switch (unitState)
+		case UnitState.BornIdle  #case UnitState.BornIdle:
+		if (bornIdleTimer >= 0.5f)
+		case UnitState.Rotate  #case UnitState.Rotate:
+		float num2 = rotateSpeed * Time.deltaTime;
+		rotateAngleCounter += num2;
+		if (rotateAngleCounter >= 90f)
+		num2 = 90f - (rotateAngleCounter - num2);
+		rotateAngleCounter = 0f;
+		switch (rotateDir)
+			case RotateDir.Left  #case RotateDir.Left:
+		invisibleRotateGO.transform.Rotate(0f, num2, 0f, Space.World);
+		base.transform.Translate((0f - rotateMoveSpeed) * Time.deltaTime, 0f, 0f, Space.World);
+			case RotateDir.Up  #case RotateDir.Up:
+		invisibleRotateGO.transform.Rotate(num2, 0f, 0f, Space.World);
+		base.transform.Translate(0f, rotateMoveSpeed * Time.deltaTime, 0f, Space.World);
+			case RotateDir.Right  #case RotateDir.Right:
+		invisibleRotateGO.transform.Rotate(0f, 0f - num2, 0f, Space.World);
+		base.transform.Translate(rotateMoveSpeed * Time.deltaTime, 0f, 0f, Space.World);
+			case RotateDir.Down  #case RotateDir.Down:
+		invisibleRotateGO.transform.Rotate(0f - num2, 0f, 0f, Space.World);
+		base.transform.Translate(0f, (0f - rotateMoveSpeed) * Time.deltaTime, 0f, Space.World);
+			default  #default:
+		if (unitState != UnitState.Stop || !(attackIntervalTimer >= attackInterval.result))
+		Ray ray2 = new Ray(invisibleRotateGO.transform.position, invisibleRotateGO.transform.right);
+		bool num3 = UnitDotsSyncSystem.Raycast(ray, 100f, GameConst.Filter_Wall);
+		bool flag = UnitDotsSyncSystem.Raycast(ray2, 100f, GameConst.Filter_Wall);
+		if (num3 || flag)
+		attackIntervalTimer = 0f;
+		if (UnityEngine.Random.value <= rotateAttackChance)
+		rotateAttackRotateLeft = UnityEngine.Random.Range(0, 2) == 0;
+		case UnitState.Stop  #case UnitState.Stop:
+		if (stopTimer >= rotateStopTime)
+		stopTimer = 0f;
+		case UnitState.RotateAttack  #case UnitState.RotateAttack:
+		if (attackState == AttackState.Attacking)
+		if (rotateAttackRotateCounter >= rotateAttackRotateAngle)
+		rotateAttackRotateCounter = 0f;
+		if (rotateAttackRotateLeft)
+		num = 0f - num;
+		invisibleRotateGO.transform.Rotate(0f, 0f, num, Space.World);
+		shadowGO.transform.Rotate(0f, 0f, num, Space.World);
+		default  #default:
+		switch (attackState)
+		case AttackState.NoAttack  #case AttackState.NoAttack:
+		if (unitState != 0)
+		case AttackState.AttackBefore  #case AttackState.AttackBefore:
+		if (attackBeforeTimer >= attackBeforeTime)
+		attackBeforeTimer = 0f;
+		case AttackState.Attacking  #case AttackState.Attacking:
+		if (unitState != UnitState.RotateAttack)
+		if (attackDurationTimer >= attackDuration)
+		attackDurationTimer = 0f;
+		default  #default:
+		Vector3 vector;
+		if (base.HaveTarget)
+		if (attackState == AttackState.NoAttack)
+		vector = navInfo.ToGoPoint - Tool2D.IgnoreZPoint(base.transform);
+		else
+		vector = Tool2D.IgnoreZPoint(base.TargetPoint - base.transform.position);
+		else
+		vector = Tool2D.GetDir();
+		Vector3 right = invisibleRotateGO.transform.right;
+		if (vector.x > 0f)
+		if (vector.y > 0f)
+		if (attackState == AttackState.NoAttack)
+		if (Mathf.Abs(vector.x) > Mathf.Abs(vector.y))
+		else
+		else if (right == Vector3.right || right == -Vector3.right)
+		else if (right == Vector3.up || right == -Vector3.up)
+		else
+		else if (attackState == AttackState.NoAttack)
+		if (Mathf.Abs(vector.x) > Mathf.Abs(vector.y))
+		else
+		else if (right == Vector3.right || right == -Vector3.right)
+		else if (right == Vector3.up || right == -Vector3.up)
+		else
+		else if (vector.y > 0f)
+		if (attackState == AttackState.NoAttack)
+		if (Mathf.Abs(vector.x) > Mathf.Abs(vector.y))
+		else
+		else if (right == Vector3.right || right == -Vector3.right)
+		else if (right == Vector3.up || right == -Vector3.up)
+		else
+		else if (attackState == AttackState.NoAttack)
+		if (Mathf.Abs(vector.x) > Mathf.Abs(vector.y))
+		else
+		else if (right == Vector3.right || right == -Vector3.right)
+		else if (right == Vector3.up || right == -Vector3.up)
+		else
+		tsf_Model.Rotate(60f, 0f, 0f, Space.World);
+		SEMgr.Inst.boss3Dead2.PlaySE();
+		ObjPoolMgr.Inst.GetGO("Prefabs/Units/" + stage2ID, base.transform.position);
+		for (int i = 0; i < corpseCount; i++)
+		UnityEngine.Object.Instantiate(pfb_Corpses[UnityEngine.Random.Range(0, pfb_Corpses.Length)], base.transform.position, Quaternion.identity, LevelMgr.Inst.CurrentRoomT).GetComponent<Corpse>().Initialize(Vector3.zero);
+		FixedString128Bytes deadEF = myPpt.unitCfg.deadEF;
+		Latest version is '11.3.0.10298' (yours is '9.0.0.7889')

@@ -1,0 +1,4839 @@
+[
+ {
+  "id": 100101,
+  "unitType": 3,
+  "appearChapter": 4,
+  "appearDiffi": 0,
+  "hp": 50,
+  "speed": 3.5,
+  "zh": "蜘蛛",
+  "ctrls": [
+   "Monster1",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 100102,
+  "unitType": 3,
+  "appearChapter": 4,
+  "appearDiffi": 0,
+  "hp": 60,
+  "speed": 3.5,
+  "zh": "红眼蜘蛛",
+  "ctrls": [
+   "Monster1",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 100103,
+  "unitType": 3,
+  "appearChapter": 4,
+  "appearDiffi": 0,
+  "hp": 200,
+  "speed": 3.5,
+  "zh": "狼牙蜘蛛",
+  "ctrls": [
+   "Monster1",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 100141,
+  "unitType": 3,
+  "appearChapter": 4,
+  "appearDiffi": 1,
+  "hp": 50,
+  "speed": 3.5,
+  "zh": "弹跳蜘蛛",
+  "ctrls": [
+   "Monster1",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 100142,
+  "unitType": 3,
+  "appearChapter": 4,
+  "appearDiffi": 1,
+  "hp": 60,
+  "speed": 3.5,
+  "zh": "剧毒蜘蛛",
+  "ctrls": [
+   "Monster1",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 100143,
+  "unitType": 3,
+  "appearChapter": 4,
+  "appearDiffi": 1,
+  "hp": 200,
+  "speed": 3.5,
+  "zh": "双发狼牙蜘蛛",
+  "ctrls": [
+   "Monster1",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 100171,
+  "unitType": 3,
+  "appearChapter": 4,
+  "appearDiffi": 2,
+  "hp": 50,
+  "speed": 5,
+  "zh": "长腿蜘蛛",
+  "ctrls": [
+   "Monster1",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 100172,
+  "unitType": 3,
+  "appearChapter": 4,
+  "appearDiffi": 2,
+  "hp": 60,
+  "speed": 5,
+  "zh": "长腿剧毒蜘蛛",
+  "ctrls": [
+   "Monster1",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 100173,
+  "unitType": 3,
+  "appearChapter": 4,
+  "appearDiffi": 2,
+  "hp": 200,
+  "speed": 5,
+  "zh": "长腿狼牙蜘蛛",
+  "ctrls": [
+   "Monster1",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 100202,
+  "unitType": 3,
+  "appearChapter": 5,
+  "appearDiffi": 0,
+  "hp": 200,
+  "speed": 0,
+  "zh": "蜘蛛卵-大型",
+  "ctrls": [
+   "Monster2_2",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 100203,
+  "unitType": 3,
+  "appearChapter": 6,
+  "appearDiffi": 0,
+  "hp": 300,
+  "speed": 0,
+  "zh": "红眼蜘蛛卵-大型",
+  "ctrls": [
+   "Monster2_2",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 100242,
+  "unitType": 3,
+  "appearChapter": 7,
+  "appearDiffi": 1,
+  "hp": 200,
+  "speed": 0,
+  "zh": "弹跳蜘蛛卵-大型",
+  "ctrls": [
+   "Monster2_2",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 100243,
+  "unitType": 3,
+  "appearChapter": 8,
+  "appearDiffi": 1,
+  "hp": 300,
+  "speed": 0,
+  "zh": "剧毒蜘蛛卵-大型",
+  "ctrls": [
+   "Monster2_2",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 100272,
+  "unitType": 3,
+  "appearChapter": 9,
+  "appearDiffi": 2,
+  "hp": 200,
+  "speed": 0,
+  "zh": "长腿蜘蛛卵-大型",
+  "ctrls": [
+   "Monster2_2",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 100273,
+  "unitType": 3,
+  "appearChapter": 10,
+  "appearDiffi": 2,
+  "hp": 300,
+  "speed": 0,
+  "zh": "长腿剧毒蜘蛛卵-大型",
+  "ctrls": [
+   "Monster2_2",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 100301,
+  "unitType": 3,
+  "appearChapter": 10,
+  "appearDiffi": 0,
+  "hp": 600,
+  "speed": 0,
+  "zh": "聚合怪",
+  "ctrls": [
+   "Monster3",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 100401,
+  "unitType": 3,
+  "appearChapter": 10,
+  "appearDiffi": 0,
+  "hp": 30,
+  "speed": 0,
+  "zh": "史莱姆",
+  "ctrls": [
+   "Monster4",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 100402,
+  "unitType": 3,
+  "appearChapter": 10,
+  "appearDiffi": 0,
+  "hp": 30,
+  "speed": 0,
+  "zh": "粘液史莱姆",
+  "ctrls": [
+   "Monster4",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 100403,
+  "unitType": 3,
+  "appearChapter": 10,
+  "appearDiffi": 0,
+  "hp": 30,
+  "speed": 0,
+  "zh": "毒液史莱姆",
+  "ctrls": [
+   "Monster4",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 100411,
+  "unitType": 3,
+  "appearChapter": 10,
+  "appearDiffi": 0,
+  "hp": 150,
+  "speed": 0,
+  "zh": "史莱姆-大型",
+  "ctrls": [
+   "Monster4",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 100412,
+  "unitType": 3,
+  "appearChapter": 10,
+  "appearDiffi": 0,
+  "hp": 150,
+  "speed": 0,
+  "zh": "粘液史莱姆-大型",
+  "ctrls": [
+   "Monster4",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 100413,
+  "unitType": 3,
+  "appearChapter": 10,
+  "appearDiffi": 0,
+  "hp": 150,
+  "speed": 0,
+  "zh": "毒液史莱姆-大型",
+  "ctrls": [
+   "Monster4",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 100441,
+  "unitType": 3,
+  "appearChapter": 10,
+  "appearDiffi": 1,
+  "hp": 300,
+  "speed": 0,
+  "zh": "史莱姆王",
+  "ctrls": [
+   "Monster4",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 100442,
+  "unitType": 3,
+  "appearChapter": 10,
+  "appearDiffi": 1,
+  "hp": 300,
+  "speed": 0,
+  "zh": "粘液史莱姆王",
+  "ctrls": [
+   "Monster4",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 100443,
+  "unitType": 3,
+  "appearChapter": 10,
+  "appearDiffi": 1,
+  "hp": 300,
+  "speed": 0,
+  "zh": "毒液史莱姆王",
+  "ctrls": [
+   "Monster4",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 100471,
+  "unitType": 3,
+  "appearChapter": 10,
+  "appearDiffi": 2,
+  "hp": 30,
+  "speed": 0,
+  "zh": "火焰史莱姆",
+  "ctrls": [
+   "Monster4",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 100472,
+  "unitType": 3,
+  "appearChapter": 10,
+  "appearDiffi": 2,
+  "hp": 150,
+  "speed": 0,
+  "zh": "火焰史莱姆-大型",
+  "ctrls": [
+   "Monster4",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 100473,
+  "unitType": 3,
+  "appearChapter": 10,
+  "appearDiffi": 2,
+  "hp": 300,
+  "speed": 0,
+  "zh": "火焰史莱姆王",
+  "ctrls": [
+   "Monster4",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 100501,
+  "unitType": 3,
+  "appearChapter": 10,
+  "appearDiffi": 0,
+  "hp": 25,
+  "speed": 3.5,
+  "zh": "肉蝇",
+  "ctrls": [
+   "Monster5",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 100502,
+  "unitType": 3,
+  "appearChapter": 10,
+  "appearDiffi": 0,
+  "hp": 35,
+  "speed": 3.5,
+  "zh": "邪恶肉蝇",
+  "ctrls": [
+   "Monster5",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 100503,
+  "unitType": 3,
+  "appearChapter": 10,
+  "appearDiffi": 0,
+  "hp": 90,
+  "speed": 3.5,
+  "zh": "蓝色邪恶肉蝇",
+  "ctrls": [
+   "Monster5",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 100541,
+  "unitType": 3,
+  "appearChapter": 10,
+  "appearDiffi": 1,
+  "hp": 25,
+  "speed": 4,
+  "zh": "扰乱肉蝇",
+  "ctrls": [
+   "Monster5",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 100542,
+  "unitType": 3,
+  "appearChapter": 10,
+  "appearDiffi": 1,
+  "hp": 35,
+  "speed": 4,
+  "zh": "扰乱邪恶肉蝇",
+  "ctrls": [
+   "Monster5",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 100543,
+  "unitType": 3,
+  "appearChapter": 10,
+  "appearDiffi": 1,
+  "hp": 90,
+  "speed": 4,
+  "zh": "扰乱蓝色邪恶肉蝇",
+  "ctrls": [
+   "Monster5",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 100601,
+  "unitType": 3,
+  "appearChapter": 20,
+  "appearDiffi": 0,
+  "hp": 30,
+  "speed": 1.5,
+  "zh": "吸血蛆",
+  "ctrls": [
+   "Monster6",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 100701,
+  "unitType": 3,
+  "appearChapter": 20,
+  "appearDiffi": 0,
+  "hp": 150,
+  "speed": 3,
+  "zh": "暴走幽灵",
+  "ctrls": [
+   "Monster7",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 100741,
+  "unitType": 3,
+  "appearChapter": 20,
+  "appearDiffi": 1,
+  "hp": 150,
+  "speed": 3,
+  "zh": "残影暴走幽灵",
+  "ctrls": [
+   "Monster7",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 100771,
+  "unitType": 3,
+  "appearChapter": 20,
+  "appearDiffi": 2,
+  "hp": 150,
+  "speed": 3,
+  "zh": "虚空暴走幽灵",
+  "ctrls": [
+   "Monster7",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 100801,
+  "unitType": 3,
+  "appearChapter": 10,
+  "appearDiffi": 0,
+  "hp": 25,
+  "speed": 1.5,
+  "zh": "感染蘑菇",
+  "ctrls": [
+   "Monster8",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 100802,
+  "unitType": 3,
+  "appearChapter": 10,
+  "appearDiffi": 0,
+  "hp": 120,
+  "speed": 1.5,
+  "zh": "感染蘑菇-大型",
+  "ctrls": [
+   "Monster8",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 100803,
+  "unitType": 3,
+  "appearChapter": 10,
+  "appearDiffi": 0,
+  "hp": 60,
+  "speed": 1.5,
+  "zh": "异变蘑菇",
+  "ctrls": [
+   "Monster8_3",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 100804,
+  "unitType": 3,
+  "appearChapter": 10,
+  "appearDiffi": 0,
+  "hp": 160,
+  "speed": 1.5,
+  "zh": "异变蘑菇-大型",
+  "ctrls": [
+   "Monster8_3",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 100841,
+  "unitType": 3,
+  "appearChapter": 10,
+  "appearDiffi": 1,
+  "hp": 25,
+  "speed": 1.5,
+  "zh": "孢子蘑菇",
+  "ctrls": [
+   "Monster8",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 100842,
+  "unitType": 3,
+  "appearChapter": 10,
+  "appearDiffi": 1,
+  "hp": 120,
+  "speed": 1.5,
+  "zh": "孢子蘑菇-大型",
+  "ctrls": [
+   "Monster8",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 100843,
+  "unitType": 3,
+  "appearChapter": 10,
+  "appearDiffi": 1,
+  "hp": 60,
+  "speed": 1.5,
+  "zh": "异变孢子蘑菇",
+  "ctrls": [
+   "Monster8_3",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 100844,
+  "unitType": 3,
+  "appearChapter": 10,
+  "appearDiffi": 1,
+  "hp": 160,
+  "speed": 1.5,
+  "zh": "异变孢子蘑菇-大型",
+  "ctrls": [
+   "Monster8_3",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 100871,
+  "unitType": 3,
+  "appearChapter": 10,
+  "appearDiffi": 2,
+  "hp": 25,
+  "speed": 1.5,
+  "zh": "多汁蘑菇",
+  "ctrls": [
+   "Monster8",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 100872,
+  "unitType": 3,
+  "appearChapter": 10,
+  "appearDiffi": 2,
+  "hp": 120,
+  "speed": 1.5,
+  "zh": "多汁蘑菇-大型",
+  "ctrls": [
+   "Monster8",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 100873,
+  "unitType": 3,
+  "appearChapter": 10,
+  "appearDiffi": 2,
+  "hp": 60,
+  "speed": 1.5,
+  "zh": "异变多汁蘑菇",
+  "ctrls": [
+   "Monster8_3",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 100874,
+  "unitType": 3,
+  "appearChapter": 10,
+  "appearDiffi": 2,
+  "hp": 160,
+  "speed": 1.5,
+  "zh": "异变多汁蘑菇-大型",
+  "ctrls": [
+   "Monster8_3",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 100901,
+  "unitType": 3,
+  "appearChapter": 10,
+  "appearDiffi": 0,
+  "hp": 50,
+  "speed": 0.5,
+  "zh": "睡莲",
+  "ctrls": [
+   "Monster9",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 100902,
+  "unitType": 3,
+  "appearChapter": 10,
+  "appearDiffi": 0,
+  "hp": 140,
+  "speed": 0.5,
+  "zh": "灵活睡莲",
+  "ctrls": [
+   "Monster9",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 101001,
+  "unitType": 3,
+  "appearChapter": 10,
+  "appearDiffi": 0,
+  "hp": 75,
+  "speed": 1.5,
+  "zh": "食腐球",
+  "ctrls": [
+   "Monster10",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 101002,
+  "unitType": 3,
+  "appearChapter": 10,
+  "appearDiffi": 0,
+  "hp": 85,
+  "speed": 1.5,
+  "zh": "粘液食腐球",
+  "ctrls": [
+   "Monster10",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 101003,
+  "unitType": 3,
+  "appearChapter": 10,
+  "appearDiffi": 0,
+  "hp": 95,
+  "speed": 1.5,
+  "zh": "毒液食腐球",
+  "ctrls": [
+   "Monster10",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 101004,
+  "unitType": 3,
+  "appearChapter": 10,
+  "appearDiffi": 0,
+  "hp": 105,
+  "speed": 2,
+  "zh": "混合食腐球",
+  "ctrls": [
+   "Monster10",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 101005,
+  "unitType": 3,
+  "appearChapter": 10,
+  "appearDiffi": 0,
+  "hp": 75,
+  "speed": 0,
+  "zh": "食腐球-成长",
+  "ctrls": [
+   "Monster10_2",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 101006,
+  "unitType": 3,
+  "appearChapter": 10,
+  "appearDiffi": 0,
+  "hp": 85,
+  "speed": 0,
+  "zh": "粘液食腐球-成长",
+  "ctrls": [
+   "Monster10_2",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 101007,
+  "unitType": 3,
+  "appearChapter": 10,
+  "appearDiffi": 0,
+  "hp": 95,
+  "speed": 0,
+  "zh": "毒液食腐球-成长",
+  "ctrls": [
+   "Monster10_2",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 101041,
+  "unitType": 3,
+  "appearChapter": 10,
+  "appearDiffi": 1,
+  "hp": 75,
+  "speed": 1.5,
+  "zh": "长颈食腐球",
+  "ctrls": [
+   "Monster10",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 101042,
+  "unitType": 3,
+  "appearChapter": 10,
+  "appearDiffi": 1,
+  "hp": 85,
+  "speed": 1.5,
+  "zh": "粘液长颈食腐球",
+  "ctrls": [
+   "Monster10",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 101043,
+  "unitType": 3,
+  "appearChapter": 10,
+  "appearDiffi": 1,
+  "hp": 95,
+  "speed": 1.5,
+  "zh": "毒液长颈食腐球",
+  "ctrls": [
+   "Monster10",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 101044,
+  "unitType": 3,
+  "appearChapter": 10,
+  "appearDiffi": 1,
+  "hp": 105,
+  "speed": 2,
+  "zh": "混合长颈食腐球",
+  "ctrls": [
+   "Monster10",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 101045,
+  "unitType": 3,
+  "appearChapter": 10,
+  "appearDiffi": 1,
+  "hp": 75,
+  "speed": 0,
+  "zh": "长颈食腐球-成长",
+  "ctrls": [
+   "Monster10_2",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 101046,
+  "unitType": 3,
+  "appearChapter": 10,
+  "appearDiffi": 1,
+  "hp": 85,
+  "speed": 0,
+  "zh": "粘液长颈食腐球-成长",
+  "ctrls": [
+   "Monster10_2",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 101047,
+  "unitType": 3,
+  "appearChapter": 10,
+  "appearDiffi": 1,
+  "hp": 95,
+  "speed": 0,
+  "zh": "毒液长颈食腐球-成长",
+  "ctrls": [
+   "Monster10_2",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 101121,
+  "unitType": 3,
+  "appearChapter": 20,
+  "appearDiffi": 0,
+  "hp": 35,
+  "speed": 0,
+  "zh": "深渊窥视者_身体",
+  "ctrls": [
+   "Monster11_Body",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 101122,
+  "unitType": 3,
+  "appearChapter": 20,
+  "appearDiffi": 0,
+  "hp": 130,
+  "speed": 0,
+  "zh": "深渊窥视者_身体_大",
+  "ctrls": [
+   "Monster11_Body",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 101201,
+  "unitType": 3,
+  "appearChapter": 10,
+  "appearDiffi": 0,
+  "hp": 120,
+  "speed": 3,
+  "zh": "复制淤泥",
+  "ctrls": [
+   "Monster12",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 101301,
+  "unitType": 3,
+  "appearChapter": 20,
+  "appearDiffi": 0,
+  "hp": 120,
+  "speed": 5,
+  "zh": "拦路者",
+  "ctrls": [
+   "Monster13",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 101302,
+  "unitType": 3,
+  "appearChapter": 20,
+  "appearDiffi": 0,
+  "hp": 200,
+  "speed": 5,
+  "zh": "拦截者",
+  "ctrls": [
+   "Monster13",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 101303,
+  "unitType": 3,
+  "appearChapter": 20,
+  "appearDiffi": 0,
+  "hp": 500,
+  "speed": 5,
+  "zh": "拦截者-大型",
+  "ctrls": [
+   "Monster13",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 101401,
+  "unitType": 3,
+  "appearChapter": 20,
+  "appearDiffi": 0,
+  "hp": 2100,
+  "speed": 2,
+  "zh": "藤蔓",
+  "ctrls": [
+   "Monster14",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 101501,
+  "unitType": 3,
+  "appearChapter": 20,
+  "appearDiffi": 0,
+  "hp": 130,
+  "speed": 2,
+  "zh": "跳球",
+  "ctrls": [
+   "Monster15",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 101502,
+  "unitType": 3,
+  "appearChapter": 20,
+  "appearDiffi": 0,
+  "hp": 180,
+  "speed": 2,
+  "zh": "跳球-吸血蛆",
+  "ctrls": [
+   "Monster15",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 101503,
+  "unitType": 3,
+  "appearChapter": 20,
+  "appearDiffi": 0,
+  "hp": 180,
+  "speed": 2,
+  "zh": "跳球-粘液球",
+  "ctrls": [
+   "Monster15",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 101541,
+  "unitType": 3,
+  "appearChapter": 20,
+  "appearDiffi": 1,
+  "hp": 360,
+  "speed": 2,
+  "zh": "大型跳球",
+  "ctrls": [
+   "Monster15",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 101542,
+  "unitType": 3,
+  "appearChapter": 20,
+  "appearDiffi": 1,
+  "hp": 360,
+  "speed": 2,
+  "zh": "大型跳球-吸血蛆",
+  "ctrls": [
+   "Monster15",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 101543,
+  "unitType": 3,
+  "appearChapter": 20,
+  "appearDiffi": 1,
+  "hp": 360,
+  "speed": 2,
+  "zh": "大型跳球-粘液球",
+  "ctrls": [
+   "Monster15",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 101601,
+  "unitType": 3,
+  "appearChapter": 10,
+  "appearDiffi": 0,
+  "hp": 60,
+  "speed": 2,
+  "zh": "眩晕岩石",
+  "ctrls": [
+   "Monster16",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 101602,
+  "unitType": 3,
+  "appearChapter": 10,
+  "appearDiffi": 0,
+  "hp": 170,
+  "speed": 2,
+  "zh": "眩晕岩石-大型",
+  "ctrls": [
+   "Monster16",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 101641,
+  "unitType": 3,
+  "appearChapter": 10,
+  "appearDiffi": 1,
+  "hp": 60,
+  "speed": 2,
+  "zh": "临界岩石",
+  "ctrls": [
+   "Monster16",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 101642,
+  "unitType": 3,
+  "appearChapter": 10,
+  "appearDiffi": 1,
+  "hp": 170,
+  "speed": 2,
+  "zh": "临界岩石-大型",
+  "ctrls": [
+   "Monster16",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 101701,
+  "unitType": 3,
+  "appearChapter": 19,
+  "appearDiffi": 0,
+  "hp": 90,
+  "speed": 2.5,
+  "zh": "坚硬甲虫",
+  "ctrls": [
+   "Monster17",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 101702,
+  "unitType": 3,
+  "appearChapter": 19,
+  "appearDiffi": 0,
+  "hp": 130,
+  "speed": 2.5,
+  "zh": "坚硬甲虫-反弹",
+  "ctrls": [
+   "Monster17",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 101703,
+  "unitType": 3,
+  "appearChapter": 19,
+  "appearDiffi": 0,
+  "hp": 200,
+  "speed": 2.5,
+  "zh": "坚硬甲虫-大型",
+  "ctrls": [
+   "Monster17",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 101801,
+  "unitType": 3,
+  "appearChapter": 10,
+  "appearDiffi": 0,
+  "hp": 120,
+  "speed": 5,
+  "zh": "脸蛇",
+  "ctrls": [
+   "Monster18",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 101802,
+  "unitType": 3,
+  "appearChapter": 10,
+  "appearDiffi": 0,
+  "hp": 120,
+  "speed": 5,
+  "zh": "犄角脸蛇",
+  "ctrls": [
+   "Monster18",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 101821,
+  "unitType": 3,
+  "appearChapter": 10,
+  "appearDiffi": 0,
+  "hp": 80,
+  "speed": 0,
+  "zh": "脸蛇脸",
+  "ctrls": [
+   "Monster18_Face",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 101901,
+  "unitType": 3,
+  "appearChapter": 20,
+  "appearDiffi": 0,
+  "hp": 80,
+  "speed": 5,
+  "zh": "邪恶集群",
+  "ctrls": [
+   "Monster19",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 101902,
+  "unitType": 3,
+  "appearChapter": 20,
+  "appearDiffi": 0,
+  "hp": 150,
+  "speed": 5,
+  "zh": "邪恶集群-激光",
+  "ctrls": [
+   "Monster19",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 102001,
+  "unitType": 3,
+  "appearChapter": 10,
+  "appearDiffi": 0,
+  "hp": 5,
+  "speed": 2.5,
+  "zh": "蜈蚣身体",
+  "ctrls": [
+   "Monster20",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 102002,
+  "unitType": 3,
+  "appearChapter": 10,
+  "appearDiffi": 0,
+  "hp": 5,
+  "speed": 2.5,
+  "zh": "蜈蚣变异身体",
+  "ctrls": [
+   "Monster20",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 102003,
+  "unitType": 3,
+  "appearChapter": 10,
+  "appearDiffi": 0,
+  "hp": 100,
+  "speed": 3,
+  "zh": "蜈蚣大身体",
+  "ctrls": [
+   "Monster20",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 102004,
+  "unitType": 3,
+  "appearChapter": 10,
+  "appearDiffi": 0,
+  "hp": 100,
+  "speed": 3,
+  "zh": "蜈蚣变异大身体",
+  "ctrls": [
+   "Monster20",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 102041,
+  "unitType": 3,
+  "appearChapter": 10,
+  "appearDiffi": 1,
+  "hp": 5,
+  "speed": 2.5,
+  "zh": "飞行蜈蚣身体",
+  "ctrls": [
+   "Monster20",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 102042,
+  "unitType": 3,
+  "appearChapter": 10,
+  "appearDiffi": 1,
+  "hp": 5,
+  "speed": 2.5,
+  "zh": "飞行蜈蚣变异身体",
+  "ctrls": [
+   "Monster20",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 102043,
+  "unitType": 3,
+  "appearChapter": 10,
+  "appearDiffi": 1,
+  "hp": 100,
+  "speed": 3,
+  "zh": "飞行蜈蚣大身体",
+  "ctrls": [
+   "Monster20",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 102044,
+  "unitType": 3,
+  "appearChapter": 10,
+  "appearDiffi": 1,
+  "hp": 100,
+  "speed": 3,
+  "zh": "飞行蜈蚣变异大身体",
+  "ctrls": [
+   "Monster20",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 102071,
+  "unitType": 3,
+  "appearChapter": 10,
+  "appearDiffi": 2,
+  "hp": 5,
+  "speed": 2.5,
+  "zh": "脱节蜈蚣身体",
+  "ctrls": [
+   "Monster20",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 102072,
+  "unitType": 3,
+  "appearChapter": 10,
+  "appearDiffi": 2,
+  "hp": 5,
+  "speed": 2.5,
+  "zh": "脱节蜈蚣变异身体",
+  "ctrls": [
+   "Monster20",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 102073,
+  "unitType": 3,
+  "appearChapter": 10,
+  "appearDiffi": 2,
+  "hp": 100,
+  "speed": 3,
+  "zh": "脱节蜈蚣大身体",
+  "ctrls": [
+   "Monster20",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 102074,
+  "unitType": 3,
+  "appearChapter": 10,
+  "appearDiffi": 2,
+  "hp": 100,
+  "speed": 3,
+  "zh": "脱节蜈蚣变异大身体",
+  "ctrls": [
+   "Monster20",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 102101,
+  "unitType": 3,
+  "appearChapter": 20,
+  "appearDiffi": 0,
+  "hp": 130,
+  "speed": 3,
+  "zh": "幽灵",
+  "ctrls": [
+   "Monster21",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 102102,
+  "unitType": 3,
+  "appearChapter": 20,
+  "appearDiffi": 0,
+  "hp": 230,
+  "speed": 3.5,
+  "zh": "闪烁幽灵",
+  "ctrls": [
+   "Monster21",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 102141,
+  "unitType": 3,
+  "appearChapter": 20,
+  "appearDiffi": 1,
+  "hp": 130,
+  "speed": 3,
+  "zh": "残影幽灵",
+  "ctrls": [
+   "Monster21",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 102142,
+  "unitType": 3,
+  "appearChapter": 20,
+  "appearDiffi": 1,
+  "hp": 230,
+  "speed": 3.5,
+  "zh": "残影闪烁幽灵",
+  "ctrls": [
+   "Monster21",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 102171,
+  "unitType": 3,
+  "appearChapter": 20,
+  "appearDiffi": 2,
+  "hp": 130,
+  "speed": 3,
+  "zh": "虚空幽灵",
+  "ctrls": [
+   "Monster21",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 102172,
+  "unitType": 3,
+  "appearChapter": 20,
+  "appearDiffi": 2,
+  "hp": 230,
+  "speed": 3.5,
+  "zh": "虚空闪烁幽灵",
+  "ctrls": [
+   "Monster21",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 102201,
+  "unitType": 3,
+  "appearChapter": 20,
+  "appearDiffi": 0,
+  "hp": 300,
+  "speed": 0,
+  "zh": "诡异容器",
+  "ctrls": [
+   "Monster22",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 102202,
+  "unitType": 3,
+  "appearChapter": 20,
+  "appearDiffi": 0,
+  "hp": 450,
+  "speed": 0,
+  "zh": "幽灵容器",
+  "ctrls": [
+   "Monster22",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 102203,
+  "unitType": 3,
+  "appearChapter": 20,
+  "appearDiffi": 0,
+  "hp": 600,
+  "speed": 0,
+  "zh": "闪烁幽灵容器",
+  "ctrls": [
+   "Monster22",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 102242,
+  "unitType": 3,
+  "appearChapter": 20,
+  "appearDiffi": 1,
+  "hp": 450,
+  "speed": 0,
+  "zh": "残影幽灵容器",
+  "ctrls": [
+   "Monster22",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 102243,
+  "unitType": 3,
+  "appearChapter": 20,
+  "appearDiffi": 1,
+  "hp": 450,
+  "speed": 0,
+  "zh": "残影闪烁幽灵容器",
+  "ctrls": [
+   "Monster22",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 102272,
+  "unitType": 3,
+  "appearChapter": 20,
+  "appearDiffi": 2,
+  "hp": 450,
+  "speed": 0,
+  "zh": "虚空幽灵容器",
+  "ctrls": [
+   "Monster22",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 102273,
+  "unitType": 3,
+  "appearChapter": 20,
+  "appearDiffi": 2,
+  "hp": 450,
+  "speed": 0,
+  "zh": "虚空闪烁幽灵容器",
+  "ctrls": [
+   "Monster22",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 102301,
+  "unitType": 3,
+  "appearChapter": 10,
+  "appearDiffi": 0,
+  "hp": 40,
+  "speed": 1,
+  "zh": "血蝶章鱼",
+  "ctrls": [
+   "Monster23",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 102302,
+  "unitType": 3,
+  "appearChapter": 10,
+  "appearDiffi": 0,
+  "hp": 120,
+  "speed": 1,
+  "zh": "血蝶章鱼-大型",
+  "ctrls": [
+   "Monster23",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 102303,
+  "unitType": 3,
+  "appearChapter": 10,
+  "appearDiffi": 0,
+  "hp": 160,
+  "speed": 0,
+  "zh": "血蝶之母",
+  "ctrls": [
+   "Monster23_2",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 102401,
+  "unitType": 3,
+  "appearChapter": 30,
+  "appearDiffi": 0,
+  "hp": 270,
+  "speed": 2,
+  "zh": "撕裂者",
+  "ctrls": [
+   "Monster24",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 102402,
+  "unitType": 3,
+  "appearChapter": 30,
+  "appearDiffi": 0,
+  "hp": 450,
+  "speed": 2,
+  "zh": "撕裂者-大型",
+  "ctrls": [
+   "Monster24",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 102403,
+  "unitType": 3,
+  "appearChapter": 30,
+  "appearDiffi": 0,
+  "hp": 630,
+  "speed": 2,
+  "zh": "无尽撕裂者",
+  "ctrls": [
+   "Monster24",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 102501,
+  "unitType": 3,
+  "appearChapter": 30,
+  "appearDiffi": 0,
+  "hp": 270,
+  "speed": 3,
+  "zh": "血丝眼球",
+  "ctrls": [
+   "Monster25",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 102502,
+  "unitType": 3,
+  "appearChapter": 30,
+  "appearDiffi": 0,
+  "hp": 1080,
+  "speed": 5,
+  "zh": "血丝眼球-集群",
+  "ctrls": [
+   "Monster25",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 102541,
+  "unitType": 3,
+  "appearChapter": 30,
+  "appearDiffi": 1,
+  "hp": 270,
+  "speed": 3,
+  "zh": "轨迹眼球",
+  "ctrls": [
+   "Monster25",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 102542,
+  "unitType": 3,
+  "appearChapter": 30,
+  "appearDiffi": 1,
+  "hp": 1080,
+  "speed": 5,
+  "zh": "轨迹眼球-集群",
+  "ctrls": [
+   "Monster25",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 102601,
+  "unitType": 3,
+  "appearChapter": 29,
+  "appearDiffi": 0,
+  "hp": 1600,
+  "speed": 6,
+  "zh": "巨型头骨",
+  "ctrls": [
+   "Monster26",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 102602,
+  "unitType": 3,
+  "appearChapter": 29,
+  "appearDiffi": 0,
+  "hp": 4300,
+  "speed": 6,
+  "zh": "国王头骨",
+  "ctrls": [
+   "Monster26",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 102701,
+  "unitType": 3,
+  "appearChapter": 30,
+  "appearDiffi": 0,
+  "hp": 310,
+  "speed": 5,
+  "zh": "尖叫蝙蝠",
+  "ctrls": [
+   "Monster27",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 102702,
+  "unitType": 3,
+  "appearChapter": 30,
+  "appearDiffi": 0,
+  "hp": 590,
+  "speed": 7,
+  "zh": "尖叫蝙蝠-雄",
+  "ctrls": [
+   "Monster27",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 102741,
+  "unitType": 3,
+  "appearChapter": 30,
+  "appearDiffi": 1,
+  "hp": 310,
+  "speed": 5,
+  "zh": "环绕蝙蝠",
+  "ctrls": [
+   "Monster27",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 102742,
+  "unitType": 3,
+  "appearChapter": 30,
+  "appearDiffi": 1,
+  "hp": 590,
+  "speed": 7,
+  "zh": "环绕蝙蝠-雄",
+  "ctrls": [
+   "Monster27",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 102801,
+  "unitType": 3,
+  "appearChapter": 30,
+  "appearDiffi": 0,
+  "hp": 1250,
+  "speed": 4,
+  "zh": "蹒跚者",
+  "ctrls": [
+   "Monster28",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 102802,
+  "unitType": 3,
+  "appearChapter": 30,
+  "appearDiffi": 0,
+  "hp": 2250,
+  "speed": 4,
+  "zh": "变异蹒跚者",
+  "ctrls": [
+   "Monster28",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 102841,
+  "unitType": 3,
+  "appearChapter": 30,
+  "appearDiffi": 1,
+  "hp": 1250,
+  "speed": 3,
+  "zh": "粘连蹒跚者",
+  "ctrls": [
+   "Monster28",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 102842,
+  "unitType": 3,
+  "appearChapter": 30,
+  "appearDiffi": 1,
+  "hp": 2250,
+  "speed": 4,
+  "zh": "变异粘连蹒跚者",
+  "ctrls": [
+   "Monster28",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 102901,
+  "unitType": 3,
+  "appearChapter": 30,
+  "appearDiffi": 0,
+  "hp": 70,
+  "speed": 3,
+  "zh": "蹒跚者子嗣",
+  "ctrls": [
+   "Monster29",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 102902,
+  "unitType": 3,
+  "appearChapter": 30,
+  "appearDiffi": 0,
+  "hp": 140,
+  "speed": 3,
+  "zh": "变异蹒跚者子嗣",
+  "ctrls": [
+   "Monster29",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 102941,
+  "unitType": 3,
+  "appearChapter": 30,
+  "appearDiffi": 1,
+  "hp": 70,
+  "speed": 3,
+  "zh": "粘连蹒跚者子嗣",
+  "ctrls": [
+   "Monster29",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 102942,
+  "unitType": 3,
+  "appearChapter": 30,
+  "appearDiffi": 1,
+  "hp": 140,
+  "speed": 3,
+  "zh": "变异粘连蹒跚者子嗣",
+  "ctrls": [
+   "Monster29",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 102943,
+  "unitType": 3,
+  "appearChapter": 30,
+  "appearDiffi": 1,
+  "hp": 350,
+  "speed": 4,
+  "zh": "粘连蹒跚者子嗣-大型",
+  "ctrls": [
+   "Monster29",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 102944,
+  "unitType": 3,
+  "appearChapter": 30,
+  "appearDiffi": 1,
+  "hp": 700,
+  "speed": 4,
+  "zh": "变异粘连蹒跚者子嗣-大型",
+  "ctrls": [
+   "Monster29",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 103001,
+  "unitType": 3,
+  "appearChapter": 30,
+  "appearDiffi": 0,
+  "hp": 800,
+  "speed": 2,
+  "zh": "锁链狱卒",
+  "ctrls": [
+   "Monster30",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 103002,
+  "unitType": 3,
+  "appearChapter": 30,
+  "appearDiffi": 0,
+  "hp": 1200,
+  "speed": 2,
+  "zh": "锁链虐待者",
+  "ctrls": [
+   "Monster30",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 103041,
+  "unitType": 3,
+  "appearChapter": 30,
+  "appearDiffi": 1,
+  "hp": 800,
+  "speed": 2,
+  "zh": "连环锁链狱卒",
+  "ctrls": [
+   "Monster30",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 103042,
+  "unitType": 3,
+  "appearChapter": 30,
+  "appearDiffi": 1,
+  "hp": 1200,
+  "speed": 2,
+  "zh": "连环锁链虐待者",
+  "ctrls": [
+   "Monster30",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 103101,
+  "unitType": 3,
+  "appearChapter": 30,
+  "appearDiffi": 0,
+  "hp": 550,
+  "speed": 3,
+  "zh": "深渊眼球",
+  "ctrls": [
+   "Monster31",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 103102,
+  "unitType": 3,
+  "appearChapter": 30,
+  "appearDiffi": 0,
+  "hp": 550,
+  "speed": 3,
+  "zh": "深渊拖拽",
+  "ctrls": [
+   "Monster31",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 103201,
+  "unitType": 3,
+  "appearChapter": 30,
+  "appearDiffi": 0,
+  "hp": 110,
+  "speed": 4,
+  "zh": "游曳骨虫_身体",
+  "ctrls": [
+   "Monster32",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 103202,
+  "unitType": 3,
+  "appearChapter": 30,
+  "appearDiffi": 0,
+  "hp": 180,
+  "speed": 4,
+  "zh": "游曳骨虫变异_身体",
+  "ctrls": [
+   "Monster32",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 103241,
+  "unitType": 3,
+  "appearChapter": 30,
+  "appearDiffi": 1,
+  "hp": 110,
+  "speed": 4,
+  "zh": "游曳骨虫_身体2",
+  "ctrls": [
+   "Monster32",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 103242,
+  "unitType": 3,
+  "appearChapter": 30,
+  "appearDiffi": 1,
+  "hp": 180,
+  "speed": 4,
+  "zh": "游曳骨虫变异_身体2",
+  "ctrls": [
+   "Monster32",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 103271,
+  "unitType": 3,
+  "appearChapter": 30,
+  "appearDiffi": 2,
+  "hp": 110,
+  "speed": 4,
+  "zh": "游曳骨虫_身体3",
+  "ctrls": [
+   "Monster32",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 103272,
+  "unitType": 3,
+  "appearChapter": 30,
+  "appearDiffi": 2,
+  "hp": 180,
+  "speed": 4,
+  "zh": "游曳骨虫变异_身体3",
+  "ctrls": [
+   "Monster32",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 103301,
+  "unitType": 3,
+  "appearChapter": 30,
+  "appearDiffi": 0,
+  "hp": 2300,
+  "speed": 0,
+  "zh": "血肉之心",
+  "ctrls": [
+   "Monster33",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 103341,
+  "unitType": 3,
+  "appearChapter": 30,
+  "appearDiffi": 1,
+  "hp": 2300,
+  "speed": 0,
+  "zh": "粘液之心",
+  "ctrls": [
+   "Monster33",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 103401,
+  "unitType": 3,
+  "appearChapter": 20,
+  "appearDiffi": 0,
+  "hp": 280,
+  "speed": 1,
+  "zh": "爆炸怪",
+  "ctrls": [
+   "Monster34",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 103441,
+  "unitType": 3,
+  "appearChapter": 20,
+  "appearDiffi": 1,
+  "hp": 280,
+  "speed": 1,
+  "zh": "破片爆炸怪",
+  "ctrls": [
+   "Monster34",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 103501,
+  "unitType": 3,
+  "appearChapter": 30,
+  "appearDiffi": 0,
+  "hp": 3000,
+  "speed": 7,
+  "zh": "骨刺钻地虫",
+  "ctrls": [
+   "Monster35",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 103601,
+  "unitType": 3,
+  "appearChapter": 40,
+  "appearDiffi": 0,
+  "hp": 1800,
+  "speed": 8,
+  "zh": "刺针蜂",
+  "ctrls": [
+   "Monster36",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 103602,
+  "unitType": 3,
+  "appearChapter": 40,
+  "appearDiffi": 0,
+  "hp": 3600,
+  "speed": 12,
+  "zh": "狂暴刺针蜂",
+  "ctrls": [
+   "Monster36",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 103701,
+  "unitType": 3,
+  "appearChapter": 30,
+  "appearDiffi": 0,
+  "hp": 550,
+  "speed": 8,
+  "zh": "巨角兽",
+  "ctrls": [
+   "Monster37",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 103702,
+  "unitType": 3,
+  "appearChapter": 30,
+  "appearDiffi": 0,
+  "hp": 1100,
+  "speed": 9,
+  "zh": "大型巨角兽",
+  "ctrls": [
+   "Monster37",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 103801,
+  "unitType": 3,
+  "appearChapter": 30,
+  "appearDiffi": 0,
+  "hp": 600,
+  "speed": 1,
+  "zh": "活体飞轮",
+  "ctrls": [
+   "Monster38",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 103802,
+  "unitType": 3,
+  "appearChapter": 30,
+  "appearDiffi": 0,
+  "hp": 1400,
+  "speed": 1,
+  "zh": "活体飞轮-大型",
+  "ctrls": [
+   "Monster38",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 103842,
+  "unitType": 3,
+  "appearChapter": 30,
+  "appearDiffi": 1,
+  "hp": 1400,
+  "speed": 1,
+  "zh": "活体飞轮-强化大型",
+  "ctrls": [
+   "Monster38",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 103872,
+  "unitType": 3,
+  "appearChapter": 30,
+  "appearDiffi": 2,
+  "hp": 1400,
+  "speed": 1,
+  "zh": "无尽活体飞轮",
+  "ctrls": [
+   "Monster38",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 103901,
+  "unitType": 3,
+  "appearChapter": 20,
+  "appearDiffi": 0,
+  "hp": 1350,
+  "speed": 3,
+  "zh": "活动盔甲",
+  "ctrls": [
+   "Monster39",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 103921,
+  "unitType": 3,
+  "appearChapter": 20,
+  "appearDiffi": 0,
+  "hp": 40,
+  "speed": 6,
+  "zh": "环绕球",
+  "ctrls": [
+   "Monster39_Drone",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 104001,
+  "unitType": 3,
+  "appearChapter": 30,
+  "appearDiffi": 0,
+  "hp": 650,
+  "speed": 3,
+  "zh": "长尾多足虫",
+  "ctrls": [
+   "Monster40",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 104002,
+  "unitType": 3,
+  "appearChapter": 30,
+  "appearDiffi": 0,
+  "hp": 2400,
+  "speed": 4,
+  "zh": "长尾多足虫-大型",
+  "ctrls": [
+   "Monster40",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 104101,
+  "unitType": 3,
+  "appearChapter": 10,
+  "appearDiffi": 0,
+  "hp": 130,
+  "speed": 0,
+  "zh": "食人花",
+  "ctrls": [
+   "Monster41",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 104102,
+  "unitType": 3,
+  "appearChapter": 10,
+  "appearDiffi": 0,
+  "hp": 240,
+  "speed": 0,
+  "zh": "长颈食人花",
+  "ctrls": [
+   "Monster41",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 104201,
+  "unitType": 3,
+  "appearChapter": 40,
+  "appearDiffi": 0,
+  "hp": 3500,
+  "speed": 0,
+  "zh": "双头肠",
+  "ctrls": [
+   "Monster42",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 104202,
+  "unitType": 3,
+  "appearChapter": 40,
+  "appearDiffi": 0,
+  "hp": 8500,
+  "speed": 0,
+  "zh": "撼地双头肠",
+  "ctrls": [
+   "Monster42",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 104301,
+  "unitType": 3,
+  "appearChapter": 40,
+  "appearDiffi": 0,
+  "hp": 4000,
+  "speed": 3,
+  "zh": "魔力汲取者",
+  "ctrls": [
+   "Monster43",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 104302,
+  "unitType": 3,
+  "appearChapter": 40,
+  "appearDiffi": 0,
+  "hp": 8000,
+  "speed": 3,
+  "zh": "魔力畅饮者",
+  "ctrls": [
+   "Monster43",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 104401,
+  "unitType": 3,
+  "appearChapter": 40,
+  "appearDiffi": 0,
+  "hp": 1500,
+  "speed": 2.5,
+  "zh": "虚空生物",
+  "ctrls": [
+   "Monster44",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 104402,
+  "unitType": 3,
+  "appearChapter": 40,
+  "appearDiffi": 0,
+  "hp": 1500,
+  "speed": 2.5,
+  "zh": "虚空射手",
+  "ctrls": [
+   "Monster44",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 104403,
+  "unitType": 3,
+  "appearChapter": 40,
+  "appearDiffi": 0,
+  "hp": 4500,
+  "speed": 2.5,
+  "zh": "虚空领主",
+  "ctrls": [
+   "Monster44",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 104501,
+  "unitType": 3,
+  "appearChapter": 40,
+  "appearDiffi": 0,
+  "hp": 99999999,
+  "speed": 1.5,
+  "zh": "毒囊",
+  "ctrls": [
+   "Monster45",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 104502,
+  "unitType": 3,
+  "appearChapter": 40,
+  "appearDiffi": 0,
+  "hp": 5000,
+  "speed": 0,
+  "zh": "毒囊眼睛",
+  "ctrls": [
+   "Monster45_2",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 104601,
+  "unitType": 3,
+  "appearChapter": 40,
+  "appearDiffi": 0,
+  "hp": 99999999,
+  "speed": 1.5,
+  "zh": "长尾毒囊",
+  "ctrls": [
+   "Monster45",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 104602,
+  "unitType": 3,
+  "appearChapter": 40,
+  "appearDiffi": 0,
+  "hp": 10000,
+  "speed": 0,
+  "zh": "长尾毒囊眼睛",
+  "ctrls": [
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 104701,
+  "unitType": 3,
+  "appearChapter": 40,
+  "appearDiffi": 0,
+  "hp": 200,
+  "speed": 1,
+  "zh": "套娃怪",
+  "ctrls": [
+   "Monster47",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 104801,
+  "unitType": 3,
+  "appearChapter": 40,
+  "appearDiffi": 0,
+  "hp": 8000,
+  "speed": 0,
+  "zh": "暗影之柱",
+  "ctrls": [
+   "Monster48",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 104802,
+  "unitType": 3,
+  "appearChapter": 40,
+  "appearDiffi": 0,
+  "hp": 21000,
+  "speed": 0,
+  "zh": "巨型暗影之柱",
+  "ctrls": [
+   "Monster48",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 104901,
+  "unitType": 3,
+  "appearChapter": 40,
+  "appearDiffi": 0,
+  "hp": 23000,
+  "speed": 1.5,
+  "zh": "冰巨人",
+  "ctrls": [
+   "Monster49",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 105001,
+  "unitType": 3,
+  "appearChapter": 30,
+  "appearDiffi": 0,
+  "hp": 850,
+  "speed": 0,
+  "zh": "灵能水母",
+  "ctrls": [
+   "Monster50",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 105002,
+  "unitType": 3,
+  "appearChapter": 30,
+  "appearDiffi": 0,
+  "hp": 1700,
+  "speed": 0,
+  "zh": "大型灵能水母",
+  "ctrls": [
+   "Monster50",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 105101,
+  "unitType": 3,
+  "appearChapter": 40,
+  "appearDiffi": 0,
+  "hp": 1900,
+  "speed": 3.5,
+  "zh": "无头射手",
+  "ctrls": [
+   "Monster51",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 105102,
+  "unitType": 3,
+  "appearChapter": 40,
+  "appearDiffi": 0,
+  "hp": 5700,
+  "speed": 3.5,
+  "zh": "传送无头射手",
+  "ctrls": [
+   "Monster51",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 105201,
+  "unitType": 3,
+  "appearChapter": 40,
+  "appearDiffi": 0,
+  "hp": 2400,
+  "speed": 4,
+  "zh": "无头追击者",
+  "ctrls": [
+   "Monster52",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 105202,
+  "unitType": 3,
+  "appearChapter": 40,
+  "appearDiffi": 0,
+  "hp": 7200,
+  "speed": 4,
+  "zh": "狂暴无头追击者",
+  "ctrls": [
+   "Monster52",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 105301,
+  "unitType": 3,
+  "appearChapter": 40,
+  "appearDiffi": 0,
+  "hp": 700,
+  "speed": 7,
+  "zh": "飞天水螅",
+  "ctrls": [
+   "Monster53",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 105302,
+  "unitType": 3,
+  "appearChapter": 40,
+  "appearDiffi": 0,
+  "hp": 2100,
+  "speed": 7,
+  "zh": "大型飞天水螅",
+  "ctrls": [
+   "Monster53",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 105321,
+  "unitType": 3,
+  "appearChapter": 40,
+  "appearDiffi": 0,
+  "hp": 99999999,
+  "speed": 5.5,
+  "zh": "飞天水螅集群",
+  "ctrls": [
+   "Monster53_Invisible",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 105322,
+  "unitType": 3,
+  "appearChapter": 40,
+  "appearDiffi": 0,
+  "hp": 99999999,
+  "speed": 5.5,
+  "zh": "大型飞天水螅集群",
+  "ctrls": [
+   "Monster53_Invisible",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 105401,
+  "unitType": 3,
+  "appearChapter": 40,
+  "appearDiffi": 0,
+  "hp": 1900,
+  "speed": 4,
+  "zh": "远古蜘蛛",
+  "ctrls": [
+   "Monster54",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 105402,
+  "unitType": 3,
+  "appearChapter": 40,
+  "appearDiffi": 0,
+  "hp": 5700,
+  "speed": 4,
+  "zh": "扭曲远古蜘蛛",
+  "ctrls": [
+   "Monster54",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 105501,
+  "unitType": 3,
+  "appearChapter": 10,
+  "appearDiffi": 0,
+  "hp": 55,
+  "speed": 0,
+  "zh": "蠕虫",
+  "ctrls": [
+   "Monster55",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 105502,
+  "unitType": 3,
+  "appearChapter": 10,
+  "appearDiffi": 0,
+  "hp": 100,
+  "speed": 0,
+  "zh": "大型蠕虫",
+  "ctrls": [
+   "Monster55",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 105541,
+  "unitType": 3,
+  "appearChapter": 10,
+  "appearDiffi": 0,
+  "hp": 55,
+  "speed": 0,
+  "zh": "长须蠕虫",
+  "ctrls": [
+   "Monster55",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 105542,
+  "unitType": 3,
+  "appearChapter": 10,
+  "appearDiffi": 0,
+  "hp": 100,
+  "speed": 0,
+  "zh": "大型长须蠕虫",
+  "ctrls": [
+   "Monster55",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 105601,
+  "unitType": 3,
+  "appearChapter": 20,
+  "appearDiffi": 0,
+  "hp": 240,
+  "speed": 4,
+  "zh": "骷髅士兵",
+  "ctrls": [
+   "Monster56",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 105602,
+  "unitType": 3,
+  "appearChapter": 20,
+  "appearDiffi": 0,
+  "hp": 240,
+  "speed": 3,
+  "zh": "骷髅法师",
+  "ctrls": [
+   "Monster56",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 105621,
+  "unitType": 3,
+  "appearChapter": 20,
+  "appearDiffi": 0,
+  "hp": 480,
+  "speed": 4,
+  "zh": "聚合骷髅士兵",
+  "ctrls": [
+   "Monster56",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 105622,
+  "unitType": 3,
+  "appearChapter": 20,
+  "appearDiffi": 0,
+  "hp": 480,
+  "speed": 3.5,
+  "zh": "聚合骷髅法师",
+  "ctrls": [
+   "Monster56",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 110101,
+  "unitType": 3,
+  "appearChapter": 20,
+  "appearDiffi": 0,
+  "hp": 150,
+  "speed": 2,
+  "zh": "红霰弹怪",
+  "ctrls": [
+   "Monster101",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 110102,
+  "unitType": 3,
+  "appearChapter": 20,
+  "appearDiffi": 0,
+  "hp": 150,
+  "speed": 2,
+  "zh": "蓝霰弹怪",
+  "ctrls": [
+   "Monster101",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 110103,
+  "unitType": 3,
+  "appearChapter": 20,
+  "appearDiffi": 0,
+  "hp": 150,
+  "speed": 2,
+  "zh": "高手霰弹怪",
+  "ctrls": [
+   "Monster101",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 110201,
+  "unitType": 3,
+  "appearChapter": 20,
+  "appearDiffi": 0,
+  "hp": 150,
+  "speed": 2,
+  "zh": "子弹怪",
+  "ctrls": [
+   "Monster102",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 110202,
+  "unitType": 3,
+  "appearChapter": 20,
+  "appearDiffi": 0,
+  "hp": 150,
+  "speed": 2,
+  "zh": "头巾子弹怪",
+  "ctrls": [
+   "Monster102",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 110203,
+  "unitType": 3,
+  "appearChapter": 20,
+  "appearDiffi": 0,
+  "hp": 150,
+  "speed": 2,
+  "zh": "资深子弹怪",
+  "ctrls": [
+   "Monster102",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 110301,
+  "unitType": 3,
+  "appearChapter": 20,
+  "appearDiffi": 0,
+  "hp": 150,
+  "speed": 2,
+  "zh": "狙击弹",
+  "ctrls": [
+   "Monster103",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 110401,
+  "unitType": 3,
+  "appearChapter": 20,
+  "appearDiffi": 0,
+  "hp": 150,
+  "speed": 2,
+  "zh": "手雷怪",
+  "ctrls": [
+   "Monster104",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 110501,
+  "unitType": 3,
+  "appearChapter": 20,
+  "appearDiffi": 0,
+  "hp": 150,
+  "speed": 2,
+  "zh": "学徒枪巫师",
+  "ctrls": [
+   "Monster105",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 110601,
+  "unitType": 3,
+  "appearChapter": 20,
+  "appearDiffi": 0,
+  "hp": 150,
+  "speed": 2,
+  "zh": "蝙蝠弹",
+  "ctrls": [
+   "Monster106",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 110602,
+  "unitType": 3,
+  "appearChapter": 20,
+  "appearDiffi": 0,
+  "hp": 150,
+  "speed": 2,
+  "zh": "蝙蝠铳",
+  "ctrls": [
+   "Monster106",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 110603,
+  "unitType": 3,
+  "appearChapter": 20,
+  "appearDiffi": 0,
+  "hp": 150,
+  "speed": 2,
+  "zh": "王蝙蝠怪",
+  "ctrls": [
+   "Monster106_3",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 110701,
+  "unitType": 3,
+  "appearChapter": 20,
+  "appearDiffi": 0,
+  "hp": 150,
+  "speed": 1.5,
+  "zh": "枪械狂",
+  "ctrls": [
+   "Monster107",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 110702,
+  "unitType": 3,
+  "appearChapter": 20,
+  "appearDiffi": 0,
+  "hp": 150,
+  "speed": 1.5,
+  "zh": "链枪手",
+  "ctrls": [
+   "Monster107_2",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 110801,
+  "unitType": 3,
+  "appearChapter": 20,
+  "appearDiffi": 0,
+  "hp": 150,
+  "speed": 1.5,
+  "zh": "铅处女",
+  "ctrls": [
+   "Monster108",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 110901,
+  "unitType": 3,
+  "appearChapter": 20,
+  "appearDiffi": 0,
+  "hp": 104,
+  "speed": 1.5,
+  "zh": "琪琪怪",
+  "ctrls": [
+   "Monster109",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 111001,
+  "unitType": 3,
+  "appearChapter": 20,
+  "appearDiffi": 0,
+  "hp": 183,
+  "speed": 10,
+  "zh": "冰块怪",
+  "ctrls": [
+   "Monster110",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 111002,
+  "unitType": 3,
+  "appearChapter": 20,
+  "appearDiffi": 0,
+  "hp": 200,
+  "speed": 10,
+  "zh": "铅方块",
+  "ctrls": [
+   "Monster110",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 111101,
+  "unitType": 3,
+  "appearChapter": 20,
+  "appearDiffi": 0,
+  "hp": 216,
+  "speed": 1.5,
+  "zh": "幽灵子弹",
+  "ctrls": [
+   "Monster111",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 111201,
+  "unitType": 3,
+  "appearChapter": 20,
+  "appearDiffi": 0,
+  "hp": 390,
+  "speed": 1.5,
+  "zh": "炸弹女妖",
+  "ctrls": [
+   "Monster112",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 130101,
+  "unitType": 3,
+  "appearChapter": 500,
+  "appearDiffi": 0,
+  "hp": 15,
+  "speed": 3.5,
+  "zh": "爬行机",
+  "ctrls": []
+ },
+ {
+  "id": 130102,
+  "unitType": 3,
+  "appearChapter": 500,
+  "appearDiffi": 0,
+  "hp": 300,
+  "speed": 4.55,
+  "zh": "巨型爬行机",
+  "ctrls": []
+ },
+ {
+  "id": 130201,
+  "unitType": 3,
+  "appearChapter": 500,
+  "appearDiffi": 0,
+  "hp": 15,
+  "speed": 2.5,
+  "zh": "截击者",
+  "ctrls": []
+ },
+ {
+  "id": 130202,
+  "unitType": 3,
+  "appearChapter": 500,
+  "appearDiffi": 0,
+  "hp": 120,
+  "speed": 2.5,
+  "zh": "重型截击者",
+  "ctrls": []
+ },
+ {
+  "id": 130301,
+  "unitType": 3,
+  "appearChapter": 500,
+  "appearDiffi": 0,
+  "hp": 25,
+  "speed": 3.5,
+  "zh": "突击者",
+  "ctrls": []
+ },
+ {
+  "id": 130302,
+  "unitType": 3,
+  "appearChapter": 500,
+  "appearDiffi": 0,
+  "hp": 150,
+  "speed": 4,
+  "zh": "重型突击者",
+  "ctrls": []
+ },
+ {
+  "id": 130401,
+  "unitType": 3,
+  "appearChapter": 500,
+  "appearDiffi": 0,
+  "hp": 20,
+  "speed": 4.5,
+  "zh": "飞行器",
+  "ctrls": []
+ },
+ {
+  "id": 130402,
+  "unitType": 3,
+  "appearChapter": 500,
+  "appearDiffi": 0,
+  "hp": 120,
+  "speed": 5,
+  "zh": "重型飞行器",
+  "ctrls": []
+ },
+ {
+  "id": 130501,
+  "unitType": 3,
+  "appearChapter": 500,
+  "appearDiffi": 0,
+  "hp": 120,
+  "speed": 0,
+  "zh": "电圈塔",
+  "ctrls": []
+ },
+ {
+  "id": 130601,
+  "unitType": 3,
+  "appearChapter": 500,
+  "appearDiffi": 0,
+  "hp": 120,
+  "speed": 0,
+  "zh": "炮台",
+  "ctrls": []
+ },
+ {
+  "id": 130701,
+  "unitType": 3,
+  "appearChapter": 500,
+  "appearDiffi": 0,
+  "hp": 5,
+  "speed": 4.2,
+  "zh": "侦察机",
+  "ctrls": []
+ },
+ {
+  "id": 130702,
+  "unitType": 3,
+  "appearChapter": 500,
+  "appearDiffi": 0,
+  "hp": 100,
+  "speed": 5.04,
+  "zh": "巨型侦察机",
+  "ctrls": []
+ },
+ {
+  "id": 130901,
+  "unitType": 3,
+  "appearChapter": 500,
+  "appearDiffi": 0,
+  "hp": 120,
+  "speed": 2.5,
+  "zh": "自行重炮",
+  "ctrls": []
+ },
+ {
+  "id": 131001,
+  "unitType": 3,
+  "appearChapter": 500,
+  "appearDiffi": 0,
+  "hp": 15,
+  "speed": 4.5,
+  "zh": "扑击者",
+  "ctrls": []
+ },
+ {
+  "id": 131002,
+  "unitType": 3,
+  "appearChapter": 500,
+  "appearDiffi": 0,
+  "hp": 120,
+  "speed": 3.5,
+  "zh": "重型扑击者",
+  "ctrls": []
+ },
+ {
+  "id": 131101,
+  "unitType": 3,
+  "appearChapter": 500,
+  "appearDiffi": 0,
+  "hp": 15,
+  "speed": 2.5,
+  "zh": "射线核",
+  "ctrls": []
+ },
+ {
+  "id": 131102,
+  "unitType": 3,
+  "appearChapter": 500,
+  "appearDiffi": 0,
+  "hp": 120,
+  "speed": 2.5,
+  "zh": "重型射线核",
+  "ctrls": []
+ },
+ {
+  "id": 131201,
+  "unitType": 3,
+  "appearChapter": 500,
+  "appearDiffi": 0,
+  "hp": 15,
+  "speed": 2.5,
+  "zh": "空间棱镜",
+  "ctrls": []
+ },
+ {
+  "id": 131202,
+  "unitType": 3,
+  "appearChapter": 500,
+  "appearDiffi": 0,
+  "hp": 100,
+  "speed": 2.5,
+  "zh": "超空间棱镜",
+  "ctrls": []
+ },
+ {
+  "id": 131301,
+  "unitType": 3,
+  "appearChapter": 500,
+  "appearDiffi": 0,
+  "hp": 40,
+  "speed": 3.5,
+  "zh": "燃料罐",
+  "ctrls": []
+ },
+ {
+  "id": 131302,
+  "unitType": 3,
+  "appearChapter": 500,
+  "appearDiffi": 0,
+  "hp": 40,
+  "speed": 3.5,
+  "zh": "电荷罐",
+  "ctrls": []
+ },
+ {
+  "id": 131303,
+  "unitType": 3,
+  "appearChapter": 500,
+  "appearDiffi": 0,
+  "hp": 40,
+  "speed": 3.5,
+  "zh": "液氮罐",
+  "ctrls": []
+ },
+ {
+  "id": 131304,
+  "unitType": 3,
+  "appearChapter": 500,
+  "appearDiffi": 0,
+  "hp": 40,
+  "speed": 3.5,
+  "zh": "毒素罐",
+  "ctrls": []
+ },
+ {
+  "id": 131401,
+  "unitType": 3,
+  "appearChapter": 500,
+  "appearDiffi": 0,
+  "hp": 40,
+  "speed": 2.5,
+  "zh": "维修机",
+  "ctrls": []
+ },
+ {
+  "id": 131501,
+  "unitType": 3,
+  "appearChapter": 500,
+  "appearDiffi": 0,
+  "hp": 40,
+  "speed": 5,
+  "zh": "护盾投射器",
+  "ctrls": []
+ },
+ {
+  "id": 131502,
+  "unitType": 3,
+  "appearChapter": 500,
+  "appearDiffi": 0,
+  "hp": 250,
+  "speed": 0,
+  "zh": "护盾怪护盾",
+  "ctrls": []
+ },
+ {
+  "id": 131601,
+  "unitType": 3,
+  "appearChapter": 500,
+  "appearDiffi": 0,
+  "hp": 50,
+  "speed": 2.5,
+  "zh": "增幅节点",
+  "ctrls": []
+ },
+ {
+  "id": 131701,
+  "unitType": 3,
+  "appearChapter": 500,
+  "appearDiffi": 0,
+  "hp": 100,
+  "speed": 6,
+  "zh": "武装直升机",
+  "ctrls": []
+ },
+ {
+  "id": 131801,
+  "unitType": 3,
+  "appearChapter": 500,
+  "appearDiffi": 0,
+  "hp": 40,
+  "speed": 3,
+  "zh": "队列飞行器",
+  "ctrls": []
+ },
+ {
+  "id": 131901,
+  "unitType": 3,
+  "appearChapter": 500,
+  "appearDiffi": 0,
+  "hp": 5,
+  "speed": 2.5,
+  "zh": "漫游者",
+  "ctrls": []
+ },
+ {
+  "id": 132101,
+  "unitType": 3,
+  "appearChapter": 500,
+  "appearDiffi": 0,
+  "hp": 7,
+  "speed": 5,
+  "zh": "自爆无人机",
+  "ctrls": []
+ },
+ {
+  "id": 132201,
+  "unitType": 3,
+  "appearChapter": 500,
+  "appearDiffi": 0,
+  "hp": 5,
+  "speed": 2.5,
+  "zh": "维护无人机",
+  "ctrls": []
+ },
+ {
+  "id": 132301,
+  "unitType": 3,
+  "appearChapter": 500,
+  "appearDiffi": 0,
+  "hp": 15,
+  "speed": 2.2,
+  "zh": "清扫者",
+  "ctrls": []
+ },
+ {
+  "id": 132302,
+  "unitType": 3,
+  "appearChapter": 500,
+  "appearDiffi": 0,
+  "hp": 100,
+  "speed": 2.2,
+  "zh": "重型清扫者",
+  "ctrls": []
+ },
+ {
+  "id": 132501,
+  "unitType": 3,
+  "appearChapter": 500,
+  "appearDiffi": 0,
+  "hp": 12,
+  "speed": 6,
+  "zh": "蛛行机",
+  "ctrls": []
+ },
+ {
+  "id": 132502,
+  "unitType": 3,
+  "appearChapter": 500,
+  "appearDiffi": 0,
+  "hp": 240,
+  "speed": 7.8,
+  "zh": "巨型蛛行机",
+  "ctrls": []
+ },
+ {
+  "id": 132601,
+  "unitType": 3,
+  "appearChapter": 500,
+  "appearDiffi": 0,
+  "hp": 12,
+  "speed": 4,
+  "zh": "仿生蠕虫",
+  "ctrls": []
+ },
+ {
+  "id": 132602,
+  "unitType": 3,
+  "appearChapter": 500,
+  "appearDiffi": 0,
+  "hp": 240,
+  "speed": 5.2,
+  "zh": "巨型仿生蠕虫",
+  "ctrls": []
+ },
+ {
+  "id": 132701,
+  "unitType": 3,
+  "appearChapter": 500,
+  "appearDiffi": 0,
+  "hp": 45,
+  "speed": 2.2,
+  "zh": "导弹发射器",
+  "ctrls": []
+ },
+ {
+  "id": 132721,
+  "unitType": 3,
+  "appearChapter": 500,
+  "appearDiffi": 0,
+  "hp": 10,
+  "speed": 2.2,
+  "zh": "导弹",
+  "ctrls": []
+ },
+ {
+  "id": 132801,
+  "unitType": 3,
+  "appearChapter": 500,
+  "appearDiffi": 0,
+  "hp": 12,
+  "speed": 4.5,
+  "zh": "行进机",
+  "ctrls": []
+ },
+ {
+  "id": 132802,
+  "unitType": 3,
+  "appearChapter": 500,
+  "appearDiffi": 0,
+  "hp": 240,
+  "speed": 5.85,
+  "zh": "巨型行进机",
+  "ctrls": []
+ },
+ {
+  "id": 132901,
+  "unitType": 3,
+  "appearChapter": 500,
+  "appearDiffi": 0,
+  "hp": 15,
+  "speed": 4,
+  "zh": "钻探者",
+  "ctrls": []
+ },
+ {
+  "id": 132902,
+  "unitType": 3,
+  "appearChapter": 500,
+  "appearDiffi": 0,
+  "hp": 300,
+  "speed": 5.2,
+  "zh": "巨型钻探者",
+  "ctrls": []
+ },
+ {
+  "id": 133001,
+  "unitType": 3,
+  "appearChapter": 500,
+  "appearDiffi": 0,
+  "hp": 25,
+  "speed": 2.5,
+  "zh": "脉冲发生器",
+  "ctrls": []
+ },
+ {
+  "id": 133101,
+  "unitType": 3,
+  "appearChapter": 500,
+  "appearDiffi": 0,
+  "hp": 40,
+  "speed": 3,
+  "zh": "切割者集群",
+  "ctrls": []
+ },
+ {
+  "id": 133201,
+  "unitType": 3,
+  "appearChapter": 500,
+  "appearDiffi": 0,
+  "hp": 25,
+  "speed": 4,
+  "zh": "光束魔方",
+  "ctrls": []
+ },
+ {
+  "id": 133301,
+  "unitType": 3,
+  "appearChapter": 500,
+  "appearDiffi": 0,
+  "hp": 25,
+  "speed": 4,
+  "zh": "液压机",
+  "ctrls": []
+ },
+ {
+  "id": 133401,
+  "unitType": 3,
+  "appearChapter": 500,
+  "appearDiffi": 0,
+  "hp": 25,
+  "speed": 4,
+  "zh": "融合怪",
+  "ctrls": []
+ },
+ {
+  "id": 133501,
+  "unitType": 3,
+  "appearChapter": 500,
+  "appearDiffi": 0,
+  "hp": 100,
+  "speed": 6,
+  "zh": "电浆投射器",
+  "ctrls": []
+ },
+ {
+  "id": 199801,
+  "unitType": 3,
+  "appearChapter": 10,
+  "appearDiffi": 0,
+  "hp": 99999999,
+  "speed": 0,
+  "zh": "测试不动",
+  "ctrls": [
+   "UnitBase",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 199901,
+  "unitType": 3,
+  "appearChapter": 10,
+  "appearDiffi": 0,
+  "hp": 4999999,
+  "speed": 0,
+  "zh": "筋肉人",
+  "ctrls": [
+   "BossDeadCreateEffect",
+   "Monster999",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 199902,
+  "unitType": 4,
+  "appearChapter": 10,
+  "appearDiffi": 0,
+  "hp": 99999999,
+  "speed": 0,
+  "zh": "筋肉人母体",
+  "ctrls": [
+   "Monster999_Mother",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 199903,
+  "unitType": 3,
+  "appearChapter": 10,
+  "appearDiffi": 0,
+  "hp": 999999,
+  "speed": 0,
+  "zh": "筋肉人展会版",
+  "ctrls": [
+   "BossDeadCreateEffect",
+   "Monster999",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 199904,
+  "unitType": 3,
+  "appearChapter": 10,
+  "appearDiffi": 0,
+  "hp": 4999999,
+  "speed": 0,
+  "zh": "筋肉人购买游戏",
+  "ctrls": [
+   "BossDeadCreateEffect",
+   "Monster999_BuyGame",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 300101,
+  "unitType": 4,
+  "appearChapter": 10,
+  "appearDiffi": 0,
+  "hp": 650,
+  "speed": 3.5,
+  "zh": "巨蛛",
+  "ctrls": [
+   "BossDeadCreateEffect",
+   "Elite1",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 300201,
+  "unitType": 4,
+  "appearChapter": 10,
+  "appearDiffi": 0,
+  "hp": 650,
+  "speed": 6,
+  "zh": "游荡蠕虫",
+  "ctrls": [
+   "BossDeadCreateEffect",
+   "Elite2",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 300301,
+  "unitType": 4,
+  "appearChapter": 10,
+  "appearDiffi": 0,
+  "hp": 650,
+  "speed": 8,
+  "zh": "迷惑者",
+  "ctrls": [
+   "BossDeadCreateEffect",
+   "Elite3",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 300302,
+  "unitType": 4,
+  "appearChapter": 20,
+  "appearDiffi": 0,
+  "hp": 3000,
+  "speed": 8,
+  "zh": "迷惑者二型",
+  "ctrls": [
+   "BossDeadCreateEffect",
+   "Elite3",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 300401,
+  "unitType": 4,
+  "appearChapter": 20,
+  "appearDiffi": 0,
+  "hp": 3300,
+  "speed": 0,
+  "zh": "孵化者",
+  "ctrls": [
+   "BossDeadCreateEffect",
+   "Elite4",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 300421,
+  "unitType": 3,
+  "appearChapter": 20,
+  "appearDiffi": 0,
+  "hp": 200,
+  "speed": 4,
+  "zh": "孵化者-子嗣",
+  "ctrls": [
+   "Elite4_Child",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 300501,
+  "unitType": 4,
+  "appearChapter": 10,
+  "appearDiffi": 0,
+  "hp": 650,
+  "speed": 0,
+  "zh": "暴躁之眼",
+  "ctrls": [
+   "BossDeadCreateEffect",
+   "Elite5",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 300601,
+  "unitType": 4,
+  "appearChapter": 20,
+  "appearDiffi": 0,
+  "hp": 3200,
+  "speed": 3.6,
+  "zh": "意念之主",
+  "ctrls": [
+   "BossDeadCreateEffect",
+   "Elite6",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 300701,
+  "unitType": 4,
+  "appearChapter": 30,
+  "appearDiffi": 0,
+  "hp": 17000,
+  "speed": 5,
+  "zh": "虚空小鬼",
+  "ctrls": [
+   "BossDeadCreateEffect",
+   "Elite7",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 300801,
+  "unitType": 4,
+  "appearChapter": 30,
+  "appearDiffi": 0,
+  "hp": 19000,
+  "speed": 2,
+  "zh": "全视之眼",
+  "ctrls": [
+   "BossDeadCreateEffect",
+   "Elite8",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 300901,
+  "unitType": 4,
+  "appearChapter": 40,
+  "appearDiffi": 0,
+  "hp": 150000,
+  "speed": 6,
+  "zh": "骸骨半人马",
+  "ctrls": [
+   "BossDeadCreateEffect",
+   "Elite9",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 301001,
+  "unitType": 4,
+  "appearChapter": 50,
+  "appearDiffi": 0,
+  "hp": 520000,
+  "speed": 8,
+  "zh": "苍白之翼",
+  "ctrls": [
+   "BossDeadCreateEffect",
+   "Elite10",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 301101,
+  "unitType": 4,
+  "appearChapter": 50,
+  "appearDiffi": 0,
+  "hp": 850000,
+  "speed": 0,
+  "zh": "大王花",
+  "ctrls": [
+   "BossDeadCreateEffect",
+   "Elite11",
+   "Elite11_Spawner",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 301121,
+  "unitType": 3,
+  "appearChapter": 50,
+  "appearDiffi": 0,
+  "hp": 25000,
+  "speed": 0,
+  "zh": "幼年大王花",
+  "ctrls": [
+   "Elite11_Child",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 301201,
+  "unitType": 4,
+  "appearChapter": 50,
+  "appearDiffi": 0,
+  "hp": 900000,
+  "speed": 7,
+  "zh": "“腐化兽”巴迪",
+  "ctrls": [
+   "BossDeadCreateEffect",
+   "Elite12_1",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 301202,
+  "unitType": 4,
+  "appearChapter": 50,
+  "appearDiffi": 0,
+  "hp": 720000,
+  "speed": 4,
+  "zh": "“腐化法师”萨布尔",
+  "ctrls": [
+   "BossDeadCreateEffect",
+   "Elite12_2",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 301301,
+  "unitType": 4,
+  "appearChapter": 50,
+  "appearDiffi": 0,
+  "hp": 760000,
+  "speed": 4,
+  "zh": "雷电领主",
+  "ctrls": [
+   "BossDeadCreateEffect",
+   "Elite13",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 301401,
+  "unitType": 4,
+  "appearChapter": 50,
+  "appearDiffi": 0,
+  "hp": 1000000,
+  "speed": 2,
+  "zh": "虫巢军团",
+  "ctrls": [
+   "BossDeadCreateEffect",
+   "Elite14",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 301421,
+  "unitType": 3,
+  "appearChapter": 50,
+  "appearDiffi": 0,
+  "hp": 10000,
+  "speed": 3.5,
+  "zh": "虫巢先锋",
+  "ctrls": [
+   "Elite14_Child",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 301422,
+  "unitType": 3,
+  "appearChapter": 50,
+  "appearDiffi": 0,
+  "hp": 10000,
+  "speed": 2.5,
+  "zh": "虫巢射手",
+  "ctrls": [
+   "Elite14_Child",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 301423,
+  "unitType": 3,
+  "appearChapter": 50,
+  "appearDiffi": 0,
+  "hp": 60000,
+  "speed": 3,
+  "zh": "虫巢战车",
+  "ctrls": [
+   "Elite14_Child",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 301424,
+  "unitType": 3,
+  "appearChapter": 50,
+  "appearDiffi": 0,
+  "hp": 60000,
+  "speed": 3.5,
+  "zh": "虫巢主教",
+  "ctrls": [
+   "Elite14_Child",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 301441,
+  "unitType": 4,
+  "appearChapter": 50,
+  "appearDiffi": 0,
+  "hp": 800000,
+  "speed": 6,
+  "zh": "虫巢霸主",
+  "ctrls": [
+   "BossDeadCreateEffect",
+   "Elite14_Stage2",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 301501,
+  "unitType": 4,
+  "appearChapter": 50,
+  "appearDiffi": 0,
+  "hp": 1250000,
+  "speed": 1.5,
+  "zh": "使徒",
+  "ctrls": [
+   "BossDeadCreateEffect",
+   "Elite15",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 301521,
+  "unitType": 3,
+  "appearChapter": 50,
+  "appearDiffi": 0,
+  "hp": 15000,
+  "speed": 0,
+  "zh": "使徒之卵",
+  "ctrls": [
+   "Elite15_Child",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 301601,
+  "unitType": 4,
+  "appearChapter": 50,
+  "appearDiffi": 0,
+  "hp": 760000,
+  "speed": 4,
+  "zh": "新精英占位",
+  "ctrls": [
+   "Elite16",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 305001,
+  "unitType": 4,
+  "appearChapter": 500,
+  "appearDiffi": 0,
+  "hp": 550,
+  "speed": 4,
+  "zh": "超级火炮",
+  "ctrls": [
+   "BossDeadCreateEffect",
+   "Elite50",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 305101,
+  "unitType": 4,
+  "appearChapter": 500,
+  "appearDiffi": 0,
+  "hp": 385,
+  "speed": 7,
+  "zh": "超级轰炸机",
+  "ctrls": [
+   "BossDeadCreateEffect",
+   "Elite51",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 305201,
+  "unitType": 4,
+  "appearChapter": 500,
+  "appearDiffi": 0,
+  "hp": 495,
+  "speed": 3.5,
+  "zh": "超级扑击者",
+  "ctrls": [
+   "BossDeadCreateEffect",
+   "Elite52",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 305301,
+  "unitType": 4,
+  "appearChapter": 500,
+  "appearDiffi": 0,
+  "hp": 495,
+  "speed": 2.5,
+  "zh": "超级漫游者",
+  "ctrls": [
+   "BossDeadCreateEffect",
+   "Elite53",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 305401,
+  "unitType": 4,
+  "appearChapter": 500,
+  "appearDiffi": 0,
+  "hp": 495,
+  "speed": 7,
+  "zh": "超级钻探者",
+  "ctrls": [
+   "BossDeadCreateEffect",
+   "Elite54",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 305501,
+  "unitType": 4,
+  "appearChapter": 500,
+  "appearDiffi": 0,
+  "hp": 550,
+  "speed": 2,
+  "zh": "超时空棱镜",
+  "ctrls": [
+   "BossDeadCreateEffect",
+   "Elite55",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 305601,
+  "unitType": 4,
+  "appearChapter": 500,
+  "appearDiffi": 0,
+  "hp": 550,
+  "speed": 3,
+  "zh": "超级截击者",
+  "ctrls": [
+   "BossDeadCreateEffect",
+   "Elite56",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 305701,
+  "unitType": 4,
+  "appearChapter": 500,
+  "appearDiffi": 0,
+  "hp": 550,
+  "speed": 3.5,
+  "zh": "导弹步行者",
+  "ctrls": [
+   "BossDeadCreateEffect",
+   "Elite57",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 305801,
+  "unitType": 4,
+  "appearChapter": 500,
+  "appearDiffi": 0,
+  "hp": 550,
+  "speed": 3,
+  "zh": "电磁步行者",
+  "ctrls": [
+   "BossDeadCreateEffect",
+   "Elite58",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 305901,
+  "unitType": 4,
+  "appearChapter": 500,
+  "appearDiffi": 0,
+  "hp": 660,
+  "speed": 3,
+  "zh": "激光阵列控制塔",
+  "ctrls": [
+   "BossDeadCreateEffect",
+   "Elite59",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 306001,
+  "unitType": 4,
+  "appearChapter": 500,
+  "appearDiffi": 0,
+  "hp": 550,
+  "speed": 10,
+  "zh": "光束八面体",
+  "ctrls": [
+   "BossDeadCreateEffect",
+   "Elite60",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 306101,
+  "unitType": 4,
+  "appearChapter": 500,
+  "appearDiffi": 0,
+  "hp": 495,
+  "speed": 7,
+  "zh": "狙击者",
+  "ctrls": [
+   "BossDeadCreateEffect",
+   "Elite61",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 306201,
+  "unitType": 4,
+  "appearChapter": 500,
+  "appearDiffi": 0,
+  "hp": 550,
+  "speed": 6,
+  "zh": "机械蜈蚣",
+  "ctrls": [
+   "BossDeadCreateEffect",
+   "Elite62",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 306221,
+  "unitType": 4,
+  "appearChapter": 500,
+  "appearDiffi": 0,
+  "hp": 550,
+  "speed": 9,
+  "zh": "机械蜈蚣身体",
+  "ctrls": [
+   "BossDeadCreateEffect",
+   "Elite62Body",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 306301,
+  "unitType": 4,
+  "appearChapter": 500,
+  "appearDiffi": 0,
+  "hp": 550,
+  "speed": 6,
+  "zh": "枢机光束魔方",
+  "ctrls": [
+   "BossDeadCreateEffect",
+   "Elite63",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 306321,
+  "unitType": 4,
+  "appearChapter": 500,
+  "appearDiffi": 0,
+  "hp": 550,
+  "speed": 20,
+  "zh": "魔方碎片",
+  "ctrls": [
+   "BossDeadCreateEffect",
+   "Elite63Corner",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 306401,
+  "unitType": 4,
+  "appearChapter": 500,
+  "appearDiffi": 0,
+  "hp": 550,
+  "speed": 3,
+  "zh": "赛博狗头人",
+  "ctrls": [
+   "BossDeadCreateEffect",
+   "Elite64",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 500101,
+  "unitType": 5,
+  "appearChapter": 10,
+  "appearDiffi": 0,
+  "hp": 1700,
+  "speed": 7,
+  "zh": "无序残骸",
+  "ctrls": [
+   "Boss1",
+   "BossDeadCreateEffect",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 500201,
+  "unitType": 5,
+  "appearChapter": 10,
+  "appearDiffi": 0,
+  "hp": 1500,
+  "speed": 6,
+  "zh": "毒蛛之卵",
+  "ctrls": [
+   "Boss2",
+   "BossDeadCreateEffect",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 500301,
+  "unitType": 5,
+  "appearChapter": 20,
+  "appearDiffi": 0,
+  "hp": 6000,
+  "speed": 0,
+  "zh": "牢笼",
+  "ctrls": [
+   "Boss3",
+   "BossDeadCreateEffect",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 500321,
+  "unitType": 3,
+  "appearChapter": 20,
+  "appearDiffi": 0,
+  "hp": 10000,
+  "speed": 0,
+  "zh": "笼中恶灵",
+  "ctrls": [
+   "Boss3_Stage2",
+   "BossDeadCreateEffect",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 500401,
+  "unitType": 5,
+  "appearChapter": 30,
+  "appearDiffi": 0,
+  "hp": 40000,
+  "speed": 3,
+  "zh": "不可名状物",
+  "ctrls": [
+   "Boss4",
+   "BossDeadCreateEffect",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 500421,
+  "unitType": 3,
+  "appearChapter": 30,
+  "appearDiffi": 0,
+  "hp": 500,
+  "speed": 4.5,
+  "zh": "水蛭",
+  "ctrls": [
+   "Boss4_Leech",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 500422,
+  "unitType": 3,
+  "appearChapter": 30,
+  "appearDiffi": 0,
+  "hp": 2800,
+  "speed": 5.5,
+  "zh": "巨型水蛭",
+  "ctrls": [
+   "Boss4_Leech",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 500425,
+  "unitType": 3,
+  "appearChapter": 30,
+  "appearDiffi": 0,
+  "hp": 500,
+  "speed": 0,
+  "zh": "拖拽触手",
+  "ctrls": [
+   "Boss4_Tentacle",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 500501,
+  "unitType": 5,
+  "appearChapter": 40,
+  "appearDiffi": 0,
+  "hp": 290000,
+  "speed": 0,
+  "zh": "深渊主宰",
+  "ctrls": [
+   "Boss5",
+   "Boss5_Ground",
+   "Boss5_MainAttack",
+   "BossDeadCreateEffect",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 500551,
+  "unitType": 3,
+  "appearChapter": 40,
+  "appearDiffi": 0,
+  "hp": 5000,
+  "speed": 5.5,
+  "zh": "巨大水龙卷",
+  "ctrls": [
+   "Boss5_Child",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 500552,
+  "unitType": 3,
+  "appearChapter": 40,
+  "appearDiffi": 0,
+  "hp": 1500,
+  "speed": 3.5,
+  "zh": "水龙卷",
+  "ctrls": [
+   "Boss5_Child",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 500553,
+  "unitType": 3,
+  "appearChapter": 40,
+  "appearDiffi": 0,
+  "hp": 16000,
+  "speed": 3.5,
+  "zh": "深渊大触手",
+  "ctrls": [
+   "Boss5_LargeTentacle",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 500601,
+  "unitType": 5,
+  "appearChapter": 50,
+  "appearDiffi": 0,
+  "hp": 1230000,
+  "speed": 10,
+  "zh": "无尽吞噬者",
+  "ctrls": [
+   "Boss6",
+   "Boss6_DirtGenerator",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 500621,
+  "unitType": 3,
+  "appearChapter": 50,
+  "appearDiffi": 0,
+  "hp": 1520000,
+  "speed": 4,
+  "zh": "无尽吞噬者",
+  "ctrls": [
+   "Boss6_MeteorGenerator",
+   "Boss6_Stage2",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 500651,
+  "unitType": 3,
+  "appearChapter": 50,
+  "appearDiffi": 0,
+  "hp": 60000,
+  "speed": 6,
+  "zh": "长辣条召唤物（开发中）",
+  "ctrls": [
+   "Boss6_LongChild",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 500652,
+  "unitType": 3,
+  "appearChapter": 50,
+  "appearDiffi": 0,
+  "hp": 60000,
+  "speed": 6,
+  "zh": "长辣条召唤物身体（开发中）",
+  "ctrls": [
+   "Boss6_LongChildBody",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 500653,
+  "unitType": 3,
+  "appearChapter": 50,
+  "appearDiffi": 0,
+  "hp": 35000,
+  "speed": 6,
+  "zh": "吞噬者子嗣",
+  "ctrls": [
+   "Boss6_Child",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 500701,
+  "unitType": 5,
+  "appearChapter": 10,
+  "appearDiffi": 0,
+  "hp": 1700,
+  "speed": 4,
+  "zh": "新boss占位",
+  "ctrls": [
+   "Boss7",
+   "BossDeadCreateEffect",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 500801,
+  "unitType": 5,
+  "appearChapter": 10,
+  "appearDiffi": 0,
+  "hp": 10000,
+  "speed": 0,
+  "zh": "枪龙",
+  "ctrls": [
+   "Boss8",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 500821,
+  "unitType": 3,
+  "appearChapter": 10,
+  "appearDiffi": 0,
+  "hp": 100,
+  "speed": 0,
+  "zh": "枪龙扔出的匕首",
+  "ctrls": [
+   "Boss8_Knife",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 500831,
+  "unitType": 3,
+  "appearChapter": 10,
+  "appearDiffi": 0,
+  "hp": 100,
+  "speed": 2.5,
+  "zh": "枪龙骷髅弹",
+  "ctrls": [
+   "Boss8_SkullBullet",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 500901,
+  "unitType": 5,
+  "appearChapter": 10,
+  "appearDiffi": 0,
+  "hp": 2400,
+  "speed": 0,
+  "zh": "大王鱿鱼",
+  "ctrls": [
+   "Boss9",
+   "BossDeadCreateEffect",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 501001,
+  "unitType": 5,
+  "appearChapter": 40,
+  "appearDiffi": 0,
+  "hp": 350000,
+  "speed": 2,
+  "zh": "卡车寄居蟹",
+  "ctrls": [
+   "Boss10",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 501201,
+  "unitType": 5,
+  "appearChapter": 10,
+  "appearDiffi": 0,
+  "hp": 3000,
+  "speed": 2,
+  "zh": "加特林鸥",
+  "ctrls": [
+   "Boss12",
+   "BossDeadCreateEffect",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 501221,
+  "unitType": 3,
+  "appearChapter": 10,
+  "appearDiffi": 0,
+  "hp": 3000,
+  "speed": 2,
+  "zh": "加特林鸥展示动画",
+  "ctrls": [
+   "Boss12_Show",
+   "BossDeadCreateEffect",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 501301,
+  "unitType": 5,
+  "appearChapter": 50,
+  "appearDiffi": 0,
+  "hp": 700000,
+  "speed": 7,
+  "zh": "约翰·沃森",
+  "ctrls": [
+   "Boss13",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 501321,
+  "unitType": 5,
+  "appearChapter": 10,
+  "appearDiffi": 0,
+  "hp": 900000,
+  "speed": 7,
+  "zh": "约翰·沃森 蓝海团装甲RX-39",
+  "ctrls": [
+   "Boss13_Stage2",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 501331,
+  "unitType": 5,
+  "appearChapter": 10,
+  "appearDiffi": 0,
+  "hp": 1200000,
+  "speed": 5,
+  "zh": "约翰·沃森 蓝海团潜艇德肯-9",
+  "ctrls": [
+   "Boss13_Stage3",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 501341,
+  "unitType": 3,
+  "appearChapter": 10,
+  "appearDiffi": 0,
+  "hp": 5000,
+  "speed": 4,
+  "zh": "2阶段导弹",
+  "ctrls": [
+   "Boss13Stage3FollowMissile",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 501351,
+  "unitType": 3,
+  "appearChapter": 10,
+  "appearDiffi": 0,
+  "hp": 5000,
+  "speed": 4,
+  "zh": "3阶段导弹1",
+  "ctrls": [
+   "Boss13Stage3FollowMissile",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 501401,
+  "unitType": 5,
+  "appearChapter": 10,
+  "appearDiffi": 0,
+  "hp": 2000,
+  "speed": 8,
+  "zh": "花园虫",
+  "ctrls": [
+   "Boss14",
+   "BossDeadCreateEffect",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 501501,
+  "unitType": 5,
+  "appearChapter": 20,
+  "appearDiffi": 0,
+  "hp": 9000,
+  "speed": 2.5,
+  "zh": "诅咒法师",
+  "ctrls": [
+   "Boss15",
+   "BossDeadCreateEffect",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 505001,
+  "unitType": 5,
+  "appearChapter": 500,
+  "appearDiffi": 0,
+  "hp": 2500,
+  "speed": 5,
+  "zh": "攻城坦克",
+  "ctrls": [
+   "Boss50",
+   "BossDeadCreateEffect",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 505101,
+  "unitType": 5,
+  "appearChapter": 500,
+  "appearDiffi": 0,
+  "hp": 2500,
+  "speed": 3.5,
+  "zh": "钢铁熔炉",
+  "ctrls": [
+   "Boss51",
+   "Boss51_Hand",
+   "BossDeadCreateEffect",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 505201,
+  "unitType": 5,
+  "appearChapter": 500,
+  "appearDiffi": 0,
+  "hp": 2500,
+  "speed": 3,
+  "zh": "激光统御者",
+  "ctrls": [
+   "Boss52",
+   "BossDeadCreateEffect",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 505301,
+  "unitType": 5,
+  "appearChapter": 500,
+  "appearDiffi": 0,
+  "hp": 2500,
+  "speed": 2,
+  "zh": "六足兵器",
+  "ctrls": [
+   "Boss53",
+   "BossDeadCreateEffect",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 505401,
+  "unitType": 5,
+  "appearChapter": 500,
+  "appearDiffi": 0,
+  "hp": 3200,
+  "speed": 4,
+  "zh": "防卫阵列",
+  "ctrls": [
+   "Boss54_Spawner",
+   "BossDeadCreateEffect",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 505421,
+  "unitType": 4,
+  "appearChapter": 500,
+  "appearDiffi": 0,
+  "hp": 640,
+  "speed": 4,
+  "zh": "阵列节点",
+  "ctrls": [
+   "Boss54",
+   "BossDeadCreateEffect",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 505422,
+  "unitType": 4,
+  "appearChapter": 500,
+  "appearDiffi": 0,
+  "hp": 360,
+  "speed": 4,
+  "zh": "阵列节点中",
+  "ctrls": [
+   "Boss54",
+   "BossDeadCreateEffect",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 505423,
+  "unitType": 4,
+  "appearChapter": 500,
+  "appearDiffi": 0,
+  "hp": 220,
+  "speed": 5,
+  "zh": "阵列节点小",
+  "ctrls": [
+   "Boss54",
+   "BossDeadCreateEffect",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 505424,
+  "unitType": 4,
+  "appearChapter": 500,
+  "appearDiffi": 0,
+  "hp": 120,
+  "speed": 5,
+  "zh": "阵列节点特小",
+  "ctrls": [
+   "Boss54",
+   "BossDeadCreateEffect",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 505501,
+  "unitType": 5,
+  "appearChapter": 500,
+  "appearDiffi": 0,
+  "hp": 2500,
+  "speed": 4,
+  "zh": "浮游炮机甲",
+  "ctrls": [
+   "Boss55",
+   "BossDeadCreateEffect",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 505601,
+  "unitType": 5,
+  "appearChapter": 500,
+  "appearDiffi": 0,
+  "hp": 2500,
+  "speed": 4,
+  "zh": "军团指挥官",
+  "ctrls": [
+   "Boss56",
+   "BossDeadCreateEffect",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 505701,
+  "unitType": 5,
+  "appearChapter": 500,
+  "appearDiffi": 0,
+  "hp": 2500,
+  "speed": 4,
+  "zh": "电控核心",
+  "ctrls": [
+   "Boss57",
+   "BossDeadCreateEffect",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 505721,
+  "unitType": 3,
+  "appearChapter": 500,
+  "appearDiffi": 0,
+  "hp": 60,
+  "speed": 0,
+  "zh": "电场激发器",
+  "ctrls": [
+   "Boss57_Child",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 505801,
+  "unitType": 5,
+  "appearChapter": 500,
+  "appearDiffi": 0,
+  "hp": 3500,
+  "speed": 4,
+  "zh": "飞齿轮",
+  "ctrls": [
+   "Boss58_1",
+   "BossDeadCreateEffect",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 505802,
+  "unitType": 5,
+  "appearChapter": 500,
+  "appearDiffi": 0,
+  "hp": 3500,
+  "speed": 4,
+  "zh": "卷焰轮",
+  "ctrls": [
+   "Boss58_2",
+   "BossDeadCreateEffect",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 505901,
+  "unitType": 5,
+  "appearChapter": 500,
+  "appearDiffi": 0,
+  "hp": 2500,
+  "speed": 4,
+  "zh": "无人机母舰",
+  "ctrls": [
+   "Boss59",
+   "BossDeadCreateEffect",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 505925,
+  "unitType": 3,
+  "appearChapter": 500,
+  "appearDiffi": 0,
+  "hp": 2500,
+  "speed": 5,
+  "zh": "母舰判定框",
+  "ctrls": [
+   "Boss59Collider",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 506001,
+  "unitType": 5,
+  "appearChapter": 500,
+  "appearDiffi": 0,
+  "hp": 2500,
+  "speed": 4,
+  "zh": "磁控装甲",
+  "ctrls": [
+   "Boss60",
+   "BossDeadCreateEffect",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 506101,
+  "unitType": 5,
+  "appearChapter": 500,
+  "appearDiffi": 0,
+  "hp": 2500,
+  "speed": 6,
+  "zh": "啵啵仿生体",
+  "ctrls": [
+   "Boss61",
+   "BossDeadCreateEffect",
+   "UnitProperty"
+  ]
+ },
+ {
+  "id": 509901,
+  "unitType": 5,
+  "appearChapter": 50,
+  "appearDiffi": 0,
+  "hp": 99999999,
+  "speed": 3,
+  "zh": "制作人•李书建",
+  "ctrls": [
+   "Boss99",
+   "BossDeadCreateEffect",
+   "UnitProperty"
+  ]
+ }
+]

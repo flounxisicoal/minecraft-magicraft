@@ -1,0 +1,9 @@
+{
+  "itemGroup.magicraft": "Magicraft",
+  "gui.magicraft.wand": "Wand Assembly",
+  "message.magicraft.no_mana": "Not enough mana",
+  "message.magicraft.cooldown": "The wand has not cooled down yet",
+  "block.magicraft.rift_frame": "Rift Frame",
+  "block.magicraft.rift_portal": "Rift",
+  "message.magicraft.rift.unlit": "The arch is incomplete: it needs a 2x3 opening closed on all four sides"
+}

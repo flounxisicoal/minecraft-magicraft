@@ -1,0 +1,12 @@
+pluginManagement {
+    repositories {
+        // NeoForge maven is TCP-blocked here; forgecdn.net is the official CDN mirror (identical layout).
+        maven { name = 'NeoForgedMirrorReleases'; url = 'https://neoforged.forgecdn.net/releases' }
+        maven { name = 'NeoForgedMirrorSnapshots'; url = 'https://neoforged.forgecdn.net/snapshots' }
+        maven { name = 'GradlePluginPortal'; url = 'https://plugins.gradle.org/m2' }
+        maven { name = 'AliyunCentral'; url = 'https://maven.aliyun.com/repository/public' }
+        mavenCentral()
+    }
+}
+
+rootProject.name = 'magicraft'

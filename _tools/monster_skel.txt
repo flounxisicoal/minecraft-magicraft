@@ -1,0 +1,1754 @@
+﻿======== Monster1.cs 37
+F public VariableFloat idleTime;
+F public VariableFloat idleWalkRadius;
+F public float walkTime;
+F public float getTargetDistance;
+F public float walkToTargetChance;
+F public Transform tsf_Motion;
+F public Transform tsf_Eye;
+F public float eyeOffset;
+F public float eyeMoveLerp;
+F public float attackDistance;
+F public float jumpSpeed;
+F public float jumpUpSpeed;
+F public float gravity;
+F public VariableFloat jumpCheckTime;
+F public float legReleaseHeight;
+F public float bulletOffset;
+F public float attackTargetChance;
+F public float longAttackTime;
+F public float longAttackMoveRatio;
+F public float spellHeight;
+F public float spellSpeed;
+F public float spellDuration;
+F public int spellDamage;
+F public bool isSafeMode = true;
+F public Transform tsf_MotionH;
+F public bool IsMove
+M private void OnEnable()
+M private void OnDisable()
+M public void SetSafeMode()
+M public override void SingleInitialCallback()
+M public override void EveryInitialCallback()
+M public override void Update()
+M public override void AnimaAction(string animaName)
+M public override void Theme6Reposition(Vector3 changeValue)
+M public void JumpCheck()
+M public void NormalJump(Vector3 forwardForce, float upForce, float gravity)
+M public void BornJump(Vector3 forwardForce, float upForce, float gravity)
+======== Monster2.cs 11
+F public int summonID;
+F public float checkInterval;
+F public float hatchDistance;
+F public float hatchTime;
+F public float hatchAnimaSpeed;
+M private void OnEnable()
+M private void OnDisable()
+M public void SetSafeMode()
+M public override void EveryInitialCallback()
+M public override void Update()
+M public override void AfterTakeDamage_Dots(ref TakeDamageInfo_Dots info)
+======== Monster3.cs 25
+F public Transform tsf_Scale;
+F public int summonedID;
+F public int summonedCount;
+F public float idleTime;
+F public VariableFloat repositionRadius;
+F public float explosionBeforeTime;
+F public VariableFloat explosionBeforeSoundPitch;
+F public VariableFloat explosionBeforeAnimaSpeed;
+F public float explosionAfterTime;
+F public float mergeAfterTime;
+F public VariableFloat mergeSize;
+F public VariableFloat outlineWidth;
+M private void OnEnable()
+M private void OnDisable()
+M private void SoundVolumeChange()
+M public override void SingleInitialCallback()
+M public override void EveryInitialCallback()
+M public override void Update()
+M private void SetExplosionBefore()
+M private unsafe void CorrectScale()
+M public void ChildEnter(Monster3_Child child)
+M public void ChildTakeDamage(TakeDamageInfo_Dots childInfo)
+M public override void AnimaAction(string animaName)
+M public override void AfterTakeDamage_Dots(ref TakeDamageInfo_Dots info)
+M public override void AfterDead(ref TakeDamageInfo_Dots info)
+======== Monster4.cs 38
+F public Transform tsf_Rotate;
+F public float venomDuration;
+F public float rotateSpeed;
+F public float onGroundTime;
+F public VariableFloat idleTime;
+F public float liquidDistance;
+F public float landLiquidScale;
+F public VariableFloat landSEPitch;
+F public VariableFloat recoverSEPitch;
+F public float jumpToTargetChance;
+F public VariableFloat jumpRadius;
+F public float jumpUpForce;
+F public float jumpGravity;
+F public float jumpOnGrondTime;
+F public float spitChance;
+F public float spitDistance;
+F public int spitFireID;
+F public int spitMucusID;
+F public int spitVenomID;
+F public int spitWaterID;
+F public float spitHight;
+F public float spitOffset;
+F public float spitForce;
+F public float spitUpForce;
+F public float spitGravity;
+F public int maxSpitChildCount;
+F public bool isFire;
+F public int fireDamage;
+F public float fireDamageRadius;
+M public override void SingleInitialCallback()
+M public override void EveryInitialCallback()
+M public override void Update()
+M private void UpdateLiquidTypeFromGround()
+M public override void AfterTakeDamage_Dots(ref TakeDamageInfo_Dots info)
+M private void CheckTypeChangeSprite()
+M private void CreateLiquidCricle(float scale = 1f)
+M public override void AnimaAction(string animaName)
+M public void SpitByMother(Vector3 spitForce, float upForce, float gravity)
+======== Monster5.cs 22
+F public float aroundCheckInterval;
+F public float aroundAdjustmentDistance;
+F public float aroundPointDistance;
+F public float noAroundRotateSpeed;
+F public float sprintInterval;
+F public float sprintTime;
+F public float sprintSpeedRatio;
+F public VariableFloat attackInterval;
+F public float attackDistance;
+F public float spellHeight;
+F public float spellSpeed;
+F public float spellDuration;
+F public bool isAroundPlayer;
+F public float aroundPlayerRadius;
+M public override void SingleInitialCallback()
+M public override void EveryInitialCallback()
+M public override void Update()
+M private void CheckAround()
+M private Vector3 GetMotion(Vector3 targetPosition)
+M public void SprintStart(Vector3 sprintDir)
+M public void SprintStop()
+M public override void AnimaAction(string animaName)
+======== Monster6.cs 27
+F public VariableFloat crawlRadius;
+F public float jumpChance = 0.2f;
+F public VariableFloat jumpForwardForce;
+F public VariableFloat jumpUpForce;
+F public float jumpGravity;
+F public float checkBloodDistance;
+F public float suckBloodSpeed;
+F public GameObject pfb_Monster6Corpse;
+F public float suckRange;
+F public VariableInt deadBulletCount;
+F public VariableFloat deadBulletForwardGrow;
+F public int deadBulletCountGrow;
+F public VariableFloat bulletForwardSpeed;
+F public VariableFloat bulletUpSpeed;
+F public float bulletGravity;
+F public int spellDamage;
+F public BigDouble originalMaxHealth;
+M public override void SingleInitialCallback()
+M public override void EveryInitialCallback()
+M private void OnEnable()
+M private void OnDisable()
+M private void SoundVolumeChange()
+M public override void Update()
+M private void CheckBlood()
+M public void ForceJump(Vector3 jumpDir)
+M public override void AnimaAction(string animaName)
+M public override void AfterDead(ref TakeDamageInfo_Dots info)
+======== Monster7.cs 18
+F public VariableFloat blinkInterval;
+F public float blinkToPlayerBackAngle;
+F public Transform tsf_BlinkEF;
+F public VariableFloat idleTime;
+F public VariableFloat randomMoveDistance;
+F public VariableFloat runCheckInterval;
+F public float runTime;
+F public float runSpeedFixer;
+F public float mirageExtraTime;
+F public bool canInvincible;
+F public float checkInvincibleInterval;
+F public float invincibleDistance;
+F public Transform ModelTransform;
+M public override void SingleInitialCallback()
+M public override void EveryInitialCallback()
+M public override void Update()
+M public override void BeforeTakeDamage_Dots(ref TakeDamageInfo_Dots info)
+M public override void AnimaAction(string animaName)
+======== Monster8.cs 18
+F public VariableFloat idleTime;
+F public VariableFloat idleWalkRadius;
+F public VariableFloat idleWalkTime;
+F public float followDistance;
+F public float shoutRadius;
+F public float amazeTime;
+F public List<Sprite> normalSprites;
+F public List<Sprite> harmonySprites;
+M public override void EveryInitialCallback()
+M public override void Update()
+M private void CheckTarget()
+M public override void AnimaAction(string animaName)
+M public override void AfterDead(ref TakeDamageInfo_Dots info)
+M public override void AfterTakeDamage_Dots(ref TakeDamageInfo_Dots info)
+M public static void WarningOthers(Entity targetEntity, Vector3 position, float shoutRadius)
+M public void Warned(Entity targetEntity)
+M public void NPC7Pause()
+M public void NPC7PuaseRecovery()
+======== Monster9.cs 26
+F public VariableFloat randomFlyRadius;
+F public float avoidCheckInterval;
+F public float avoidCheckRadius;
+F public float avoidDistance;
+F public float avoidMiddlePointDistance;
+F public float avoidTime;
+F public float attackChance;
+F public float laserRotateSpeed;
+F public float laserHeight;
+F public float laserDamageInterval;
+F public int laserDamage;
+F public float laserBeforeTime;
+F public float laserDuration;
+F public float forceAttackCheckInterval;
+F public float forceAttackDistance;
+F public float beHitAttackChance;
+F public float attackBeforeTime;
+F public float shockRadius;
+F public float shockSpeed;
+M private void OnEnable()
+M private void OnDisable()
+M private void SoundVolumeChange()
+M public override void EveryInitialCallback()
+M public override void Update()
+M private void CheckSpell()
+M public override void AfterTakeDamage_Dots(ref TakeDamageInfo_Dots info)
+======== Monster10.cs 19
+F public VariableFloat randomWalkRadius;
+F public VariableFloat attackInterval;
+F public float attackDistance = 6f;
+F public float liquidInteravl;
+F public float liquidRadius;
+F public float liquidTime;
+F public VariableInt bulletCount;
+F public float bulletLandRadius;
+F public float spellHeight;
+F public VariableFloat spellUpForce;
+F public float spellGravity;
+F public int spellDamage;
+F public VariableFloat spellSpeed;
+F public bool spellCanRebounce;
+M public override void SingleInitialCallback()
+M public override void EveryInitialCallback()
+M public override void Update()
+M public override void AnimaAction(string animaName)
+M public override void AfterDead(ref TakeDamageInfo_Dots info)
+======== Monster11.cs 25
+F public int bodyID;
+F public int bodyCount;
+F public float bodyInterval;
+F public float bodyCorrectSpeed;
+F public float headHPRatio;
+F public float waveRange;
+F public float waveSpeed;
+F public float attackZScale;
+F public float attackDistance;
+F public float attackIdleTime;
+F public float inOutSpeed;
+F public VariableFloat disappearIdleTime;
+F public VariableFloat appearIdleTime;
+F public Vector3 AbyssPoint { get; private set; }
+M public override void SingleInitialCallback()
+M public override void EveryInitialCallback()
+M public override void Frame1InitialCallback()
+M public override void AfterDead(ref TakeDamageInfo_Dots info)
+M public override void Update()
+M private void GetNearestAbyssPoint()
+M private void GetRandomAbyssPoint()
+M public void BodyDead(Monster11_Body body, ref TakeDamageInfo_Dots info)
+M public void SetShrinkFlase()
+M public void AttackFinish()
+M public void SetExtraData(float data1, float data2, float data3)
+======== Monster12.cs 21
+F public VariableFloat bodySize;
+F public Transform tsf_Scale;
+F public float cloneShootDistance;
+F public float cloneOffset;
+F public float cloneHeight;
+F public float cloneUpSpeed;
+F public float cloneGravity;
+F public float cloneHPRatio;
+F public float cloneSelfHPRatio;
+F public float cloneRecoil;
+F public float cloneWaitTime;
+F public float crawlHPRatio;
+F public float crawlInterval;
+F public float crwalDrag;
+M public override void SingleInitialCallback()
+M public override void EveryInitialCallback()
+M public override void Update()
+M private unsafe void UpdateSize()
+M public void SetFly(Vector3 landPoint)
+M public unsafe override void AnimaAction(string animaName)
+M public override void AfterTakeDamage_Dots(ref TakeDamageInfo_Dots info)
+======== Monster13.cs 21
+F public VariableFloat crawlTime;
+F public float toWallSpeedRatio;
+F public Transform tsf_Rotate;
+F public Transform tsf_Shadow;
+F public Transform tsf_Jump;
+F public Transform tsf_Motion;
+F public float rotateSpeed;
+F public float rayExtraDistance;
+F public float rayBackAngle;
+F public float jumpForceDontCheckWallTime;
+F public float jumpForce;
+F public float spellDistance;
+F public float spellHeight;
+F public float spellSpeed;
+F public float spellDuration;
+M public override void SingleInitialCallback()
+M public unsafe override void EveryInitialCallback()
+M public override void Update()
+M private void SetJump()
+M private void OnCollisionEnter(Collision collision)
+M public override void AnimaAction(string animaName)
+======== Monster14.cs 57
+F public float checkTargetInterval;
+F public float checkTargetDistance;
+F public VariableFloat idleTime;
+F public VariableFloat idleWalkRadius;
+F public float idleWalkTime;
+F public Transform tsf_Eye2;
+F public Transform tsf_Eye3;
+F public float eyeOffset;
+F public float eyeLerp;
+F public int legCount;
+F public GameObject pfb_Leg;
+F public Transform tsf_Motion;
+F public float followSpeedRatio;
+F public VariableFloat followTimeToAction;
+F public float attackBeforeTime;
+F public float attackBeforeMotionExtraHeight;
+F public float attackAngle;
+F public float attackRotateSpeed;
+F public float attackInterval;
+F public float attackMotionOffset;
+F public float attackMotionLerp;
+F public float attackIdleTime;
+F public float hangHpRatio;
+F public float hangChange;
+F public float hangSpeedRatio;
+F public float hangHeight;
+F public float hangBeforeTime;
+F public float hangingTime;
+F public float hangDownTime;
+F public float hangAttackDistace;
+F public float hangAttackInterval;
+F public float spellExtraHeight;
+F public float spellSpeed;
+F public float spellUpSpeed;
+F public float spellDuration;
+F public float spellGravity;
+F public int spellDamage;
+F public float spell2ExtraHeight;
+F public float spell2Speed;
+F public float spell2UpSpeed;
+F public float spell2Gravity;
+F public float MoveRatio
+F public Vector3 OriginalMotionLocalPoint { get; private set; }
+F public Vector3 CurrentMotionLocalPoint { get; private set; }
+F public bool IsHang { get; private set; }
+M private void OnEnable()
+M private void OnDisable()
+M public void SetSafeMode()
+M public override void SingleInitialCallback()
+M public override void EveryInitialCallback()
+M public override void Update()
+M private void CheckTarget()
+M public override void AnimaAction(string animaName)
+M public override void BeforeTakeDamage_Dots(ref TakeDamageInfo_Dots info)
+M public override void AfterTakeDamage_Dots(ref TakeDamageInfo_Dots info)
+M public override void AfterDead(ref TakeDamageInfo_Dots info)
+M public override void Theme6Reposition(Vector3 changeValue)
+======== Monster15.cs 27
+F public float jumpGravity;
+F public VariableFloat jumpInterval;
+F public float jumpForwardForce;
+F public float jumpUpForce;
+F public float highJumpChance;
+F public float highJumpForwardForce;
+F public float highJumpUpForce;
+F public int deadBoyID;
+F public VariableInt deadBoyCount;
+F public float deadBoyXYOffset;
+F public float deadBoyHeight;
+F public bool rollBallIsPlayerDerate;
+F public float rollballSpeed;
+F public float rollballDuration;
+F public int rollballDamage;
+F public float rollBallDamageRatio;
+F public float spellOffset;
+F public float spellHeight;
+F public float spellForwardSpeed;
+F public float spellUpSpeed;
+F public float spellGravity;
+F public bool isHardVariant;
+M public override void SingleInitialCallback()
+M public override void EveryInitialCallback()
+M public override void Update()
+M public override void AnimaAction(string animaName)
+M public override void AfterDead(ref TakeDamageInfo_Dots info)
+======== Monster16.cs 15
+F public VariableFloat idleTime;
+F public VariableFloat moveRandomRadius;
+F public Transform[] tsf_Rocks;
+F public float rockDistance;
+F public float rockRotateSpeed;
+F public float gravityRange;
+F public float gravityPush;
+F public VariableFloat gravityTime;
+F public float gravityTimer;
+M public override void EveryInitialCallback()
+M public override void Update()
+M private void Gravity()
+M public override void AnimaAction(string animaName)
+M public override void AfterDead(ref TakeDamageInfo_Dots info)
+M public override void AfterTakeDamage_Dots(ref TakeDamageInfo_Dots info)
+======== Monster17.cs 14
+F public float moveToTargetChance;
+F public VariableFloat moveRandomRadius;
+F public VariableFloat moveTime;
+F public VariableFloat hideTime;
+F public float hideKnockbackRatio;
+F public int hatID;
+F public GameObject chainRoot;
+M public override void SingleInitialCallback()
+M public override void EveryInitialCallback()
+M public override void Update()
+M private void fakeMoveFlip(float x)
+M public override void AnimaAction(string animaName)
+M public override void BeforeTakeDamage_Dots(ref TakeDamageInfo_Dots info)
+M public override void AfterDead(ref TakeDamageInfo_Dots info)
+======== Monster18.cs 33
+F public float followDistance;
+F public float keepDistanceToTarget;
+F public float warningRadius;
+F public float warningInterval;
+F public Transform tsf_Head;
+F public Transform tsf_HeadSR;
+F public float headHeight;
+F public float headRecoveryLerp;
+F public int neckNodeCount;
+F public float neckMiddlePointDistace;
+F public int tailNodeCount;
+F public float tailNodeDistance;
+F public float tailSwiggleAngle;
+F public float tailSwiggleSpeed;
+F public float shadowYOffset;
+F public float dropFaceChance;
+F public int faceID;
+F public Transform tsf_Body;
+F public float fallTailSpeed;
+M private void OnEnable()
+M private void OnDisable()
+M public void SetSafeMode()
+M public override void SingleInitialCallback()
+M public override void EveryInitialCallback()
+M private void Performance()
+M private void CorrectBody()
+M public override void Update()
+M public void LateUpdate()
+M private void WarningPeer()
+M private void AnimaActionHead(string animaName)
+M public override void AfterTakeDamage_Dots(ref TakeDamageInfo_Dots info)
+M public override void AfterDead(ref TakeDamageInfo_Dots info)
+M public void Warning(Entity entity)
+======== Monster19.cs 32
+F public float wiggleAngle;
+F public float wiggleSpeed;
+F public int teamID;
+F public float noFriendRotateSpeed;
+F public float blastForce;
+F public float blastSpeedToMove;
+F public VariableFloat relocateInterval;
+F public float relocationRange;
+F public Transform tsf_Rotate;
+F public float laserForwardOffset;
+F public float laserHeight;
+F public float laserDamageInterval;
+F public int laserDamage;
+F public float spellHeight;
+F public float spellSpeed;
+F public float spellDuration;
+F public int spellDamage;
+M public override void SingleInitialCallback()
+M public override void EveryInitialCallback()
+M public override void Update()
+M private void GetNearestFriend()
+M public void LateUpdate()
+M public void OnCollisionEnter_Dots(StatefulCollisionEvent collision)
+M public void EnterTeam(Monster19_Team team)
+M public void Attack()
+M public void SetBlast()
+M public void SetPoint(Vector3 point, float dirValue)
+M public override void BeforeTakeDamage_Dots(ref TakeDamageInfo_Dots info)
+M public override void AfterDead(ref TakeDamageInfo_Dots info)
+M public override void AnimaAction(string animaName)
+M public void OnCollisionStay_Dots(StatefulCollisionEvent collision)
+M public void OnCollisionExit_Dots(StatefulCollisionEvent collision)
+======== Monster20.cs 38
+F public VariableFloat walkRadius;
+F public float bodyInterval;
+F public int bodyCount;
+F public float bodyMoveSpeedRatio;
+F public int invisibleID;
+F public float closeLerp;
+F public float variationChance;
+F public GameObject pfb_Leg;
+F public Transform tsf_Motion;
+F public int spellCountEasy;
+F public int spellCount;
+F public float spellHeight;
+F public float spellSpeed;
+F public float spellDuration;
+F public int spellDamage;
+F public float floatingHeight;
+F public float floatingAmplitude;
+F public float floatingFrequency;
+F public float nowHeight;
+F public float nowPhase;
+F public float heightLerp;
+F public float deltaPhase;
+F public GameObject pfb_WingL;
+F public GameObject pfb_WingR;
+F public float speedBuffTime;
+F public float speedBuffRatio;
+F public float speedBuffTimer;
+F public Vector3 MoveDir
+F public bool HaveFront
+M public override void SingleInitialCallback()
+M public unsafe override void EveryInitialCallback()
+M public override void Frame1InitialCallback()
+M private void SetMR(Sprite sprite)
+M public void SplitHeadReset()
+M public override void Update()
+M public void InitialBody(Monster20 front, Monster20_Invisible invisiblePpt)
+M public override void AfterDead(ref TakeDamageInfo_Dots info)
+M public void SetExtraData(float data1, float data2, float data3)
+======== Monster21.cs 20
+F public VariableFloat maxAngleDuration;
+F public float moveAngleOffset;
+F public float moveAngleOffsetSpeed;
+F public VariableFloat blinkInterval;
+F public float blinkToPlayerBackAngle;
+F public Transform tsf_BlinkEF;
+F public float avoidSpeedFixer;
+F public float avoidAngleOffset;
+F public VariableFloat avoidCheckInterval;
+F public float avoidTime;
+F public float mirageExtraTime;
+F public bool canInvincible;
+F public float checkInvincibleInterval;
+F public float invincibleDistance;
+M public override void SingleInitialCallback()
+M public override void EveryInitialCallback()
+M public override void Update()
+M public override void AnimaAction(string animaName)
+M public override void AfterDead(ref TakeDamageInfo_Dots info)
+M public void SummonFly(Vector3 force)
+======== Monster22.cs 27
+F public int recoverHPPerSencond;
+F public float minScale;
+F public float attackInterval;
+F public Transform tsf_Scale;
+F public int summonID;
+F public int summonMaxCount;
+F public float summonFlyForce;
+F public GameObject pfb_Connection;
+F public int connectionNodeCount;
+F public float connectionHeight;
+F public float connectionMiddleHeight;
+F public float spellHeight;
+F public float spellSpeed;
+F public float spellVerticalSpeed;
+F public float spellDuration;
+F public int spellDamage;
+F public bool canInvincible;
+F public float checkInvincibleInterval;
+F public float invincibleDistance;
+M public override void SingleInitialCallback()
+M public override void EveryInitialCallback()
+M public override void Update()
+M public override void AfterTakeDamage_Dots(ref TakeDamageInfo_Dots info)
+M public void LateUpdate()
+M public override void AfterDead(ref TakeDamageInfo_Dots info)
+M private unsafe void CorrectScale()
+M private void CorrectConnection()
+======== Monster23.cs 16
+F public VariableFloat roamRadius;
+F public VariableInt deadSpellCount;
+F public VariableFloat tantacleWaveSpeed;
+F public VariableFloat tantacleWaveRatio;
+F public VariableInt beHitSpellCount;
+F public float spellHeight;
+F public float spellOffset;
+F public VariableFloat spellSpeed;
+F public float spellDuration;
+F public float spellMinSpeed;
+F public float spellDamage;
+M public override void SingleInitialCallback()
+M public override void EveryInitialCallback()
+M public override void Update()
+M public override void AfterTakeDamage_Dots(ref TakeDamageInfo_Dots info)
+M public override void AfterDead(ref TakeDamageInfo_Dots info)
+======== Monster24.cs 36
+F public float appearDistace;
+F public float appearIdleTime;
+F public float afterAttackWaitTime;
+F public VariableFloat randomWalkDistance;
+F public VariableFloat randomWalkTime;
+F public VariableFloat blinkInterval;
+F public float attackChance;
+F public GameObject pfb_Leg;
+F public Transform tsf_Motion;
+F public float[] spellHeights;
+F public float spellSpeed;
+F public float spellDuration;
+F public int spellDamage;
+F public int splitUnitID;
+F public int splitCount;
+F public float splitRadius;
+F public int spellCount2;
+F public int spellCount3;
+F public float spellCenterHeight;
+F public VariableFloat spellSpeed2;
+F public float spellOffset;
+F public float spellAngle;
+F public float spellRange;
+F public bool repositioned;
+F public float repositionLength;
+F public GameObject mateListPrefab;
+F public List<Monster24> sideList;
+F public float repositionDelta;
+F public List<AnimationClip> harmonyAnimations = new List<AnimationClip>();
+M public void GetRepositionDelta()
+M public override void SingleInitialCallback()
+M public override void EveryInitialCallback()
+M public override void Update()
+M public override void AnimaAction(string animaName)
+M public override void AfterDead(ref TakeDamageInfo_Dots info)
+M public override void Theme6Reposition(Vector3 changeValue)
+======== Monster25.cs 37
+F public float rotateSpeed;
+F public VariableFloat turnInterval;
+F public float turnHalfAngleOffsetNonT6;
+F public GameObject pfb_Tentacle;
+F public Transform tsf_Motion;
+F public Transform tsf_TentacleParent;
+F public int tentacleCount;
+F public float tentacleAngle;
+F public GameObject[] go_ChargeEFs;
+F public GameObject[] go_MuzzleEFs;
+F public Transform[] tsf_ShootPoints;
+F public Transform tsf_ShootPointParent;
+F public VariableFloat attackInterval;
+F public float attackRotateSpeed;
+F public float attackSpeedRatio;
+F public float attackBeforeTime;
+F public float attackKnockback;
+F public float spellHeight;
+F public int spellDamage;
+F public float spellSpeed;
+F public int deadID;
+F public int deadCount;
+F public GameObject[] go_ChargeEFs_H;
+F public GameObject[] go_MuzzleEFs_H;
+F public Vector3 CurrentDir { get; private set; }
+M private void OnEnable()
+M private void OnDisable()
+M private void SoundVolumeChange()
+M private void SetSprite(bool isIdle)
+M public override void SingleInitialCallback()
+M public override void EveryInitialCallback()
+M public override void Update()
+M private void GetRoamDir()
+M private void CorrectRotation()
+M public void Summon(Vector3 summonDir)
+M public override void AfterDead(ref TakeDamageInfo_Dots info)
+M public override void Theme6Reposition(Vector3 changeValue)
+======== Monster26.cs 41
+F public VariableFloat idleTime;
+F public float jumpUpSpeed;
+F public float jumpForwardSpeed;
+F public float jumpGravity;
+F public float bigJumpSpeed;
+F public float bigJumpForwardSpeed;
+F public float bigJumpChance;
+F public int bigJumpBullets;
+F public float bigJumpGravity;
+F public VariableFloat bigJumpSpellSpeed;
+F public VariableFloat bigJumpSpellUpSpeed;
+F public float attackChance;
+F public float attackTime;
+F public float attackSpellInterval;
+F public float attackAngle;
+F public Transform tsf_EyeRedRoot;
+F public float eyeRedOffset;
+F public float eyeRedOffsetLerp;
+F public float spellHeight;
+F public Vector2 spellOffset;
+F public int spellDamage;
+F public VariableFloat spellSpeed;
+F public float spellUpSpeed;
+F public float spellGravity;
+F public GameObject largeBonePrefab;
+F public float largeBoneUpSpeed;
+F public float largeBoneSpeed;
+F public float largeBoneGravity;
+F public bool randomSmallBone;
+F public float smallBoneAmount;
+F public float smallBoneUpSpeed;
+F public VariableFloat smallBoneSpeed;
+F public float eyeRedOffsetH;
+M private void OnEnable()
+M private void OnDisable()
+M private void SoundVolumeChange()
+M public override void SingleInitialCallback()
+M public override void EveryInitialCallback()
+M public override void Update()
+M public override void AnimaAction(string animaName)
+M public void BoneBlast(Vector3 point)
+======== Monster27.cs 27
+F public Transform tsf_Motion;
+F public float decelerationDistance;
+F public float minSpeedRatio;
+F public VariableFloat decelerationTimeToShoot;
+F public float attackMoveSpeedRatio;
+F public float spellHeight;
+F public GameObject pfb_WingL;
+F public GameObject pfb_WingR;
+F public Transform bodyRoot;
+F public float bodyAmplitude;
+F public float bodySpeed;
+F public float sinOffset;
+F public GameObject pfb_Wing2L;
+F public GameObject pfb_Wing2R;
+F public float aroundSpeedFix;
+F public float attackInterval;
+F public float aroundRatioExtra;
+F public float moveAngle;
+F public List<Sprite> sprites;
+F public List<Sprite> sprites_H;
+M private void OnEnable()
+M private void OnDisable()
+M private void SoundVolumeChange()
+M public override void SingleInitialCallback()
+M public override void EveryInitialCallback()
+M public override void Update()
+M public override void AnimaAction(string animaName)
+======== Monster28.cs 23
+F public float maxRotateSpeed;
+F public float timeToChangeT6Correction;
+F public float moveTime;
+F public VariableFloat idleTime;
+F public Transform tsf_Motion;
+F public Transform tsf_TantacleParent;
+F public int tantacleCount;
+F public float tantacleOffset;
+F public int childID;
+F public float childBornRotateSpeedRatio;
+F public Vector3 childBornOffset;
+F public float childBornInterval;
+F public float childBornKnockback;
+F public int maxChildCount;
+F public int deadCreateChildCount;
+F public VariableFloat deadKnockback;
+F public float strongChildChance;
+F public int strongChildID;
+M public override void SingleInitialCallback()
+M public override void EveryInitialCallback()
+M public override void Update()
+M public override void AfterDead(ref TakeDamageInfo_Dots info)
+M public override void Theme6Reposition(Vector3 changeValue)
+======== Monster29.cs 12
+F public float rotateSpeed;
+F public float bornFromMonster28Time;
+F public int tantacleNodeCount;
+F public int tantacleNotLerpCount;
+F public float tantacleSegmentLength;
+F public float tantacleLerp;
+F public float tantacleOffset;
+M public override void SingleInitialCallback()
+M public override void EveryInitialCallback()
+M public override void Update()
+M public override void Theme6Reposition(Vector3 changeValue)
+M public void BornFromMonster28(Vector3 bornForce)
+======== Monster30.cs 19
+F public VariableFloat mirrorInterval;
+F public int mirrorCount;
+F public float mirrorBeforeTime;
+F public float mirrorTime;
+F public float mirrorSpeed;
+F public float idleTime;
+M public override void SingleInitialCallback()
+M public override void EveryInitialCallback()
+M public override void Update()
+M private void GetRandomMovePoint()
+M private void MoveTogether(Vector3 motion)
+M private void AnimaTogether(string animaName, bool loop)
+M public override void BeforeTakeDamage_Dots(ref TakeDamageInfo_Dots info)
+M public override void AfterTakeDamage_Dots(ref TakeDamageInfo_Dots info)
+M public override void BeforeAnnouncedDeath_Dots(ref TakeDamageInfo_Dots info)
+M public override void AfterDead(ref TakeDamageInfo_Dots info)
+M public void MaskAsMirror()
+M public void SetMirrorStart(int index, float offset)
+M public void SetMirrorFinish()
+======== Monster31.cs 16
+F public int tentacleCount;
+F public Vector3 eyeColliderSize;
+F public VariableFloat hideIdleTime;
+F public float hideTime;
+F public float showTime;
+F public VariableFloat showIdleTime;
+F public bool Monster31IsFrozen => base.IsLocked;
+F public bool Monster31HaveTarget => base.HaveTarget;
+F public Vector3 AbyssPoint { get; private set; }
+M public override void SingleInitialCallback()
+M public override void EveryInitialCallback()
+M public override void Update()
+M private void GetRandomAbyssPoint()
+M public void ShareDamage(TakeDamageInfo_Dots info)
+M public override void BeforeAnnouncedDeath_Dots(ref TakeDamageInfo_Dots info)
+M public override void AfterDead(ref TakeDamageInfo_Dots info)
+======== Monster32.cs 32
+F public int bodyCount;
+F public float bodyInterval;
+F public float bodyMoveSpeedRatio;
+F public int invisibleID;
+F public float closeLerp;
+F public VariableFloat flyRotateSpeed;
+F public float flyLocateRadius;
+F public VariableFloat flyRelocateInterval;
+F public float spellHeight;
+F public float spellSpeed;
+F public float spellDuration;
+F public int spellDamage;
+F public int boneDamage;
+F public float boneSpeed;
+F public float boneUpSpeed;
+F public float boneGravity;
+F public float nowSpeedBuff;
+F public Vector3 CurrentDir { get; private set; }
+F public Vector3 FlyPoint { get; private set; }
+M public override void SingleInitialCallback()
+M public override void EveryInitialCallback()
+M private void SetMR(Sprite sprite)
+M private void SetBorderMR(Sprite sprite)
+M public override void Frame1InitialCallback()
+M public override void Update()
+M public void SplitHeadReset()
+M private void LocateFlyPoint()
+M public void InitialBody(Monster32 front, Monster32_Invisible invisiblePpt)
+M public void Attack(float delay)
+M public void ChangeToTail()
+M public override void AfterDead(ref TakeDamageInfo_Dots info)
+M public void SetExtraData(float data1, float data2, float data3)
+======== Monster33.cs 17
+F public int recoveryHP;
+F public float recoveryInterval;
+F public float recoveryRadius;
+F public GameObject pfb_recoveryEffect;
+F public GameObject pfb_recoveryEffect_H;
+F public GameObject model;
+F public float bumpTimeScaled = 1f;
+F public float maxBumpTime = 0.5f;
+F public float checkInterval;
+F public float slowDownRatio;
+M private void OnEnable()
+M private void OnDisable()
+M private void SoundChange()
+M public override void EveryInitialCallback()
+M public override void Update()
+M public override void AfterDead(ref TakeDamageInfo_Dots info)
+M public override void AnimaAction(string animaName)
+======== Monster34.cs 22
+F public float chargeEffectSize = 2f;
+F public float forwardTurnRate = 1f;
+F public Transform bone9Transform;
+F public float forwardTime = 1f;
+F public float forwardSpeedMultiply = 7f;
+F public float waitTime = 1f;
+F public float bombTime = 0.5f;
+F public float idleInterval = 4f;
+F public float turnDirInterval = 4f;
+F public float backTime = 0.2f;
+F public float backSpeed = 4f;
+F public GameObject model;
+F public int fragmentAmount;
+F public VariableFloat fragmentDistance;
+M private void OnEnable()
+M private void OnDisable()
+M private void SoundChange()
+M public override void SingleInitialCallback()
+M public override void EveryInitialCallback()
+M public override void Update()
+M public override void AfterTakeDamage_Dots(ref TakeDamageInfo_Dots info)
+M public override void AfterDead(ref TakeDamageInfo_Dots info)
+======== Monster35.cs 61
+F public float bornIdleTime;
+F public GameObject boneBallPrefab;
+F public float ballHeight;
+F public float actionInterval;
+F public VariableFloat spikeRange;
+F public float spikeLines;
+F public float spikeSpeed;
+F public float spikeDeltaDistance;
+F public GameObject wavePrefab;
+F public float spikeChance;
+F public int barrierId;
+F public float underGroundRotateSpeed;
+F public int underGroundCount;
+F public int MaxUnderGroundCount;
+F public float underGroundDistance;
+F public float dirtDistance;
+F public Vector3 lastDirtPosition;
+F public List<Transform> bodyTransform = new List<Transform>();
+F public float shakeSpeed;
+F public float shakeTimer;
+F public float shakeInterval;
+F public float shakeRange;
+F public float idleSpeed;
+F public List<Shadow> fakeBodyShadow = new List<Shadow>();
+F public Transform fakeBodyRootTransform;
+F public List<Transform> fakeBodyTransform = new List<Transform>();
+F public List<Transform> fakeBodyMaskTransform = new List<Transform>();
+F public List<Vector3> fakeBodyRealPosition = new List<Vector3>();
+F public float bodyDistance;
+F public float jumpingGravity;
+F public float jumpTime;
+F public float jumpMinDistance;
+F public float jumpMaxDistance;
+F public float headToGround;
+F public int caculateTime;
+F public float jumpAttackableHeight;
+F public GameObject realBody;
+F public GameObject fakeBody;
+F public float maskOffset;
+F public float hideDepth;
+F public float undergroundChance;
+F public float holyJumpTime;
+F public float holyJumpChance;
+F public GameObject Motion;
+F public float dropSpikes;
+F public List<ParticleSystem> dropParticles = new List<ParticleSystem>();
+M private void OnEnable()
+M private void OnDisable()
+M private void SoundChange()
+M public override void SingleInitialCallback()
+M public override void EveryInitialCallback()
+M public override void Frame1InitialCallback()
+M private void JumpPrepare()
+M private bool JumpFixing()
+M private Vector3 GetHeighted(Vector3 origin)
+M private void BodyClear()
+M private void BodyShake()
+M private void BodyIdle()
+M public override void Update()
+M private void SummonSpike(Vector3 diration)
+M public override void AnimaAction(string animaName)
+======== Monster36.cs 32
+F public float actChanceRecovery;
+F public VariableFloat randomFlyRadius;
+F public float chaseTargetChance;
+F public float theme6MoveTimeLimit;
+F public float spellSpeed;
+F public VariableFloat spellSpeedFix;
+F public VariableFloat launchAngle;
+F public float spellDuration;
+F public int spellDamage;
+F public float spellHeight;
+F public float bulletCount;
+F public VariableFloat bulletRotateSpeed;
+F public VariableFloat attackPointOffset;
+F public float attackChance;
+F public float closeRange;
+F public float moveOffsetAngle;
+F public float escapeDistance;
+F public VariableFloat escapeAngle;
+F public VariableFloat attackRadius;
+F public float wingInterval;
+F public float multiAttackTime;
+F public float multiAttackTimer;
+F public float sideStepAngle;
+M private void OnEnable()
+M private void OnDisable()
+M private void SoundChange()
+M public override void SingleInitialCallback()
+M public override void EveryInitialCallback()
+M protected override void SetFlip(float motionX)
+M public override void Update()
+M public override void AfterDead(ref TakeDamageInfo_Dots info)
+M public override void AnimaAction(string animaName)
+======== Monster37.cs 22
+F public Vector3 moveDiration;
+F public float currentSpeed;
+F public float accleration;
+F public float deaccleration;
+F public GameObject teamPrefab;
+F public float borderOffset;
+F public bool moving;
+F public float verticalOffset;
+F public float warningTime;
+F public float waitTime;
+F public List<Monster37_Tail> tails;
+F public float rotateSpeed;
+F public Vector3 moveDirationFixed;
+F public float maxRotateRange;
+F public bool tailFrozen => myPpt.FronzenState == UnitProperty.Affect_FrozenState.Frozening;
+M public override void SingleInitialCallback()
+M public override void EveryInitialCallback()
+M public void Launch()
+M public override void Update()
+M public override void AfterDead(ref TakeDamageInfo_Dots info)
+M public override void Theme6Reposition(Vector3 changeValue)
+M public override void AnimaAction(string animaName)
+======== Monster38.cs 29
+F public VariableFloat aimCenterFix;
+F public float anglesBetweenRings;
+F public float randomFlyRadius;
+F public float attackCheckInterval;
+F public bool ringAllRecycled;
+F public List<Monster38_Ring> rings = new List<Monster38_Ring>();
+F public float ringAmount;
+F public float attackRange;
+F public float attackRecoil;
+F public Transform imageTransform;
+F public Transform imageShadowTransform;
+F public float normalSpinSpeed;
+F public float attackSpinSpeed;
+F public float spinAcceleration;
+F public float spinDeacceleration;
+F public float groupAttackInterval;
+F public GameObject ringPrefab;
+F public VariableFloat eyeBlinkTime;
+M private void OnEnable()
+M private void OnDisable()
+M private void SoundChange()
+M public override void SingleInitialCallback()
+M public override void EveryInitialCallback()
+M public override void Update()
+F public bool CheckMissedTarget(Monster38_Ring ring)
+M public void SetRingDiration(Monster38_Ring ring)
+M public override void Theme6Reposition(Vector3 changeValue)
+M public override void AfterDead(ref TakeDamageInfo_Dots info)
+M public override void AnimaAction(string animaName)
+======== Monster39.cs 37
+F public float idleTime;
+F public VariableFloat randomMoveRadius;
+F public float chaseDistance;
+F public float loseTraceDistance;
+F public float attackDistance;
+F public float minChaseTime;
+F public float spellSpeed;
+F public float spellDuration;
+F public int spellDamage;
+F public float spellAmplitude;
+F public float spellFrequency;
+F public float spellHeight;
+F public float spellCount;
+F public bool fakeFlipped;
+F public Transform tsf_sprite;
+F public bool showSword;
+F public Transform tsf_ChestPoint;
+F public Transform tsf_ChestPoint1;
+F public float dashSpeed;
+F public Transform tsf_body;
+F public Transform tsf_Shadow;
+F public VariableFloat SpinCDTime;
+F public float SpinTime;
+F public float spinSpeedFix;
+F public Vector3 spinDir;
+F public List<SpriteRenderer> directionalSR;
+F public List<Sprite> directionalSpriteFront;
+F public List<Sprite> directionalSpriteBack;
+F public bool swordLocked => base.IsLocked;
+M public override void SingleInitialCallback()
+M public unsafe override void EveryInitialCallback()
+M public void SetFakeFlip(Vector3 dir)
+M public void SetDirationalSprite(Vector3 dir, bool isSlash = false)
+M public unsafe override void Update()
+M public void ShootBullet(Vector3 dir, Vector3 position)
+M public override void AfterDead(ref TakeDamageInfo_Dots info)
+M public unsafe override void AnimaAction(string animaName)
+======== Monster40.cs 45
+F public VariableFloat keepDistance;
+F public VariableFloat moveDirRotation;
+F public float rotateRight;
+F public VariableFloat MoveTime;
+F public float IdleTime;
+F public VariableFloat attackTime;
+F public float rotateChance;
+F public Vector3 faceDir;
+F public Vector3 faceDirFixed;
+F public float faceRotateSpeed;
+F public Transform tsf_Motion;
+F public Transform tsf_TailRoot;
+F public Transform tsf_TailRotator;
+F public Transform bulletLauncher;
+F public bool IsMove;
+F public GameObject pfb_Leg;
+F public GameObject pfb_Tail;
+F public GameObject head;
+F public GameObject body;
+F public GameObject tailRoot;
+F public float legOffset;
+F public float legAngle;
+F public float bodyShakeOffset;
+F public float bodyShakeRange;
+F public float bodyShakeSpeed;
+F public List<Monster40_Leg> legs = new List<Monster40_Leg>();
+F public VariableFloat rotateRandomFixer;
+F public VariableFloat spellSpeed;
+F public float spellDuration;
+F public VariableInt spellDamage;
+F public float spellHeight;
+F public VariableFloat spellAngle;
+F public int bulletCount;
+F public float attackKnockBack;
+F public float attackSpeedFixer;
+F public float attackChangeDirInterval;
+F public int maxAttackCount;
+M public override void SingleInitialCallback()
+M public override void EveryInitialCallback()
+F public bool IsNearBorder()
+M public void AttackCheck()
+M public override void Update()
+M private Vector3 GetMotion(Vector3 targetPosition)
+M public override void Theme6Reposition(Vector3 changeValue)
+M public override void AnimaAction(string animaName)
+======== Monster41.cs 29
+F public float headHeightBase;
+F public float headHeightOffset;
+F public float headHeightSpeed;
+F public VariableFloat headHeightPhase;
+F public float headHeight;
+F public float range;
+F public float showRange;
+F public Vector3 headPoint;
+F public float headMoveSpeed;
+F public float CurveLength;
+F public float stayTime;
+F public float biteRange;
+F public int biteDamage;
+F public Transform tsf_HeadShadow;
+F public Transform tsf_Head;
+F public Transform tsf_DamagePoint;
+F public Transform head;
+F public Transform headShadow;
+F public float slowTime;
+F public float headTargetPointOffset;
+F public Vector3 fromBody => headPoint - base.transform.position;
+M public override void SingleInitialCallback()
+M public override void EveryInitialCallback()
+M public override void Update()
+F public Vector3 GetHeadPoint()
+M private void Damage()
+M public void ShareDamage(TakeDamageInfo_Dots info)
+M public override void AfterDead(ref TakeDamageInfo_Dots info)
+M public override void AnimaAction(string animaName)
+======== Monster42.cs 58
+F public float lengthScale;
+F public int linePoints;
+F public float neckLength;
+F public float headLength;
+F public float moveMaxMiddleAngle;
+F public float middleLength;
+F public float moveMaxRange;
+F public VariableFloat moveTime;
+F public Vector3 moveDirection;
+F public List<Transform> headSpriteTransform;
+F public List<Animator> headAnima;
+F public List<Monster42_Head> Heads;
+F public List<SpriteRenderer> headSprites;
+F public List<Transform> headShadow;
+F public List<Transform> headShadowCenter;
+F public List<Transform> headVertical;
+F public List<AnimaEvent> headEvent;
+F public VariableFloat idleTime;
+F public float idleChance;
+F public float idleFrequency;
+F public float idleLerp;
+F public List<Vector3> railPointsDelta;
+F public float prepareLerp;
+F public float prepareLength;
+F public float jumpLength;
+F public float jumpMiddleLength;
+F public float jumpMaxMiddleAngle;
+F public float jumpMaxRange;
+F public float jumpTime;
+F public float shockAmplitude;
+F public float shockSpeed;
+F public float shockTime;
+F public float waveAngleInterval;
+F public float waveCount;
+F public float closeMaxMiddleAngle;
+F public float closeMaxRange;
+F public int spellDamage;
+F public float spellSpeed;
+F public float spellDuration;
+F public float spellHeight;
+F public float attackRadius;
+F public float knockback;
+F public int attackDamage;
+F public float velocityLerp;
+F public float shadowOffsetY;
+F public float neckExtraFix;
+M private void GetDestination()
+M public void OnValidate()
+M public void ShareDamage(TakeDamageInfo_Dots info)
+M public override void SingleInitialCallback()
+M public override void EveryInitialCallback()
+M public override void Update()
+M public void Impact()
+M public override void AfterDead(ref TakeDamageInfo_Dots info)
+M public void SwitchHead()
+M public void SetBody()
+F public Vector3 FivePointsBezierCurve(Vector3 v0, Vector3 v1, Vector3 v2, Vector3 v3, Vector3 v4, float t)
+M public override void AnimaAction(string animaName)
+======== Monster43.cs 63
+F public List<Entity> targetsInsight = new List<Entity>();
+F public List<Vector3> targetsInsightPos = new List<Vector3>();
+F public List<Entity> targetsToDrain = new List<Entity>();
+F public List<DrainTargetType> targetsType = new List<DrainTargetType>();
+F public List<DrainTargetType> targetsToDrainType = new List<DrainTargetType>();
+F public List<Monster43_Drain> drainRays = new List<Monster43_Drain>();
+F public float checkInSightTime;
+F public float closeRange;
+F public float drainRange;
+F public float drainAmount;
+F public float drainTime;
+F public float minDrainTime;
+F public float wholeDrainTime;
+F public float drainRemainTime;
+F public int maxDrainTargets;
+F public float healthConvert;
+F public float drainMoveAngle;
+F public Vector3 drainMovePos;
+F public float drainSpeedFix;
+F public VariableFloat actCDTime;
+F public float drainableTime;
+F public VariableFloat idleTime;
+F public VariableFloat randomMoveTime;
+F public float randomMoveRadius;
+F public float blinkInterval;
+F public float blinkDistance;
+F public float blinkMinDistance;
+F public float chaseRadius;
+F public float beforeDrainTime;
+F public float drainFinishTime;
+F public float attackTime;
+F public float startShootTime;
+F public float attackFinishTime;
+F public float attackChance;
+F public float attackInterval;
+F public float spellSpeed;
+F public float spellDuration;
+F public int spellDamage;
+F public float spellHeight;
+F public VariableFloat spellFinalSpeed;
+F public VariableFloat spellFollowRotateSpeed;
+F public VariableFloat launchAngle;
+F public VariableFloat attackPointOffset;
+F public float shootInterval;
+F public float bulletTimes;
+F public float bulletCount;
+F public float continueAttackSpeed;
+F public float continueAttackTime;
+F public float continueAttackAngle;
+M public override void SingleInitialCallback()
+M public override void EveryInitialCallback()
+M private void OnEnable()
+M private void OnDisable()
+M private void SoundChange()
+M public override void Update()
+M private void SetDrainRay()
+M private void CloseDrainRay()
+M public void GetNearestMagicTarget()
+M public void CheckInSight()
+M public void Drain()
+M public override void AfterDead(ref TakeDamageInfo_Dots info)
+M private void TryShootBullet()
+M public override void AnimaAction(string animaName)
+======== Monster44.cs 44
+F public float hideDistance;
+F public float hideCD;
+F public float hideAlpha;
+F public bool isHide;
+F public float checkHideInterval;
+F public float idleTime;
+F public VariableFloat randomMoveRadius;
+F public float randomMoveLimitTime;
+F public float sight;
+F public float warningRadius;
+F public float warningTime;
+F public float reappearTime;
+F public float safeDistance;
+F public float keepDistanceAngle;
+F public VariableFloat randomMoveDistance;
+F public float chargeChance;
+F public float chargeTime;
+F public float afterChargeTime;
+F public float chargeSpeedFix;
+F public float chargeAngleRotateSpeed;
+F public float chargeRange;
+F public float attackChance;
+F public float AttackRange;
+F public float afterAttackTime;
+F public float spellSpeed;
+F public float spellDuration;
+F public int spellDamage;
+F public float spellHeight;
+F public float spellCount;
+F public float spellAmplitude;
+F public float spellFrequency;
+F public float megaAttackChance;
+F public VariableInt attackTimes;
+F public float spreadAngle;
+F public int spreadCount;
+F public float spreadFrequency;
+M public override void SingleInitialCallback()
+M public override void EveryInitialCallback()
+M public void Warning(Entity target)
+F public bool CheckTargetNearby()
+M public override void Update()
+M public override void AfterTakeDamage_Dots(ref TakeDamageInfo_Dots info)
+M public override void BeforeTakeDamage_Dots(ref TakeDamageInfo_Dots info)
+M public override void AnimaAction(string animaName)
+======== Monster45.cs 23
+F public float eggFlyTime;
+F public Vector3 EggOffset;
+F public Vector3 eyeLeftOffset;
+F public Vector3 eyeRightOffset;
+F public Transform center;
+F public int SummonIDEye = 104502;
+F public int SummonIDEgg = 104603;
+F public GameObject ParticleDead;
+F public GameObject ParticleLeftEyeDead;
+F public GameObject ParticleRightEyeDead;
+F public float beforeDieTime;
+F public VariableFloat attackInterval;
+M public override void Update()
+M public void EyeDead(bool left)
+M public void EyeBeenAttack(bool left)
+M public void Attack()
+M public void AttackEgg()
+M public override void EveryInitialCallback()
+M private void EveryInitialCallbackEye()
+M public override void BeforeTakeDamage_Dots(ref TakeDamageInfo_Dots info)
+M public override void AfterTakeDamage_Dots(ref TakeDamageInfo_Dots info)
+M public override void AfterDead(ref TakeDamageInfo_Dots info)
+M public override void AnimaAction(string animaName)
+======== Monster46.cs 0
+======== Monster47.cs 53
+F public float MaxRotateAngle = 30f;
+F public int index;
+F public int RotateIndex;
+F public bool head;
+F public bool pullOnlyOverLength;
+F public float maxBoneLength;
+F public float boneCount;
+F public List<Monster47> bodys = new List<Monster47>();
+F public int SummonID = 104701;
+F public float eachBoneTurnTime = 2f;
+F public float eachStateTime = 1f;
+F public float timeToDie = 1f;
+F public float FogExistTIme;
+F public float TimeBetweenAttack;
+F public float FogRadius = 1f;
+F public float AttackInterval = 1f;
+F public float TimeBeforAttack;
+M private void Start()
+M public override void Update()
+M public void SetAsChild(GameObject Currenthead)
+M public void RenderLIne()
+M public void SetAsPosition(Vector3 position)
+F public Vector3 RandomCircle(Vector3 center, float radius)
+M public void Initial()
+M public void asChild()
+M public override void SingleInitialCallback()
+M public override void EveryInitialCallback()
+M public void Squier()
+M public void RotateToHead(int Startat)
+M public void RotateAllToTarget1(Transform targetPpt, int Index)
+M public void RotateAllToDirection(Transform targetPpt, int Index)
+M public void RotateAllToTarget2(Transform targetPpt, int Index)
+M public void RotateSingle1(GameObject rotategameobject, Vector3 CenterPosition, float anglenear = 60f, float speed = 360f, Transform TargetTransform = null, bool reverse = false)
+M public void RotateSingleDIrection(GameObject rotategameobject, Vector3 CenterPosition, bool direction, float speed)
+M public void RotateSingle2(Vector3 CenterPosition, bool direction)
+F public bool GetRotateDirection(GameObject rotategameobject, Vector3 CenterPosition, Transform TargetTransform = null)
+M public void pullToHead(int Startat)
+M public void pullToHeadReverse(int Startat)
+M public void pullSingleAtSpeed(int Partindex, float speed)
+M public void pullSingleAtSpeedTarget(int Partindex, float speed, Transform target)
+M public void pullSingleSmooth(int Partindex, float time, bool direction = true)
+M public void pullSingleSmoothtoTarget(int Partindex, Transform target, float speed = 1f, float pullfrom = 1.5f, float pushfrom = 1f, bool direction = true)
+M public void pullSingleSmoothtoFront(int Partindex, float speed = 1f, float pullfrom = 1.5f, float pushfrom = 1f, bool direction = true)
+M private void SwitchState(UnitState newstate)
+M public void Attack()
+M private void EveryInitialCallbackEye()
+M public override void BeforeTakeDamage(TakeDamageInfo info)
+M public override void AfterTakeDamage(TakeDamageInfo info)
+M public override void AfterDead(ref TakeDamageInfo_Dots info)
+F public Vector3 RotateRound(Vector3 position, Vector3 center, Vector3 axis, float angle)
+F public Vector3 RotateRound(Vector3 position, float angle)
+M private void OnDrawGizmos()
+M private int GetSequence(int Startat, bool direction, bool getend = true)
+======== Monster48.cs 17
+F public float invincibleRadius;
+F public float invincibleCheckInterval;
+F public int connectionNodeCount;
+F public float connectionStartPointHeight;
+F public float connectionMiddlePointHeight;
+F public float connectionMiddle2PointHeight;
+F public float connectionEndPointHeight;
+F public float protectableTime;
+F public float EffectScale;
+F public List<Transform> rockTransform;
+F public VariableFloat amplitude;
+F public VariableFloat frequency;
+F public VariableFloat startPhase;
+M public override void SingleInitialCallback()
+M public override void EveryInitialCallback()
+M public unsafe override void Update()
+M public override void AfterDead(ref TakeDamageInfo_Dots info)
+======== Monster49.cs 21
+F public VariableFloat idleTime;
+F public VariableFloat idleWalkTime;
+F public VariableFloat idleWalkRadius;
+F public VariableInt AttackTimes;
+F public VariableFloat shootInterval;
+F public float doubleShootChance;
+F public float missileHeight;
+F public float missileOffsetX;
+F public VariableFloat trampleInterval;
+F public float trampleTriggerDistance;
+F public float trampleCenterOffsetX;
+F public float trampleWarningRadius;
+F public float trampleWarningTime;
+M private void OnEnable()
+M private void OnDisable()
+M private void SoundVolumeChange()
+M public override void EveryInitialCallback()
+M public override void SingleInitialCallback()
+M public override void Update()
+M public override void AnimaAction(string animaName)
+M public override void AfterDead(ref TakeDamageInfo_Dots info)
+======== Monster50.cs 16
+F public float sideFlySpeedRatio;
+F public List<Monster50_Tentacle> tentacles = new List<Monster50_Tentacle>();
+F public float swimForce;
+F public VariableInt swimTimesBeforeAttack;
+F public int bulletCount;
+F public float spellSpeed;
+F public float spellVerticalSpeed;
+F public float spellDuration;
+F public int spellDamage;
+F public float spellHeight;
+F public bool rotateRight;
+M public override void SingleInitialCallback()
+M public override void EveryInitialCallback()
+M public override void Update()
+M public override void Theme6Reposition(Vector3 changeValue)
+M public override void AnimaAction(string animaName)
+======== Monster51.cs 31
+F public VariableFloat randomMoveTime;
+F public VariableFloat randomMoveRadius;
+F public VariableFloat idleTime;
+F public float attackCD;
+F public float attackRadius;
+F public float keepDistance;
+F public float aimTime;
+F public float aimHeight;
+F public float maxPreAimTime;
+F public float spellHeight;
+F public float spellSpeed;
+F public float spellDuration;
+F public int spellDamage;
+F public float portalCD;
+F public float teleportChance;
+F public float portalSwitchInterval;
+F public VariableFloat teleportRadius;
+F public float teleportMinDistance;
+F public float groundSpearHeight;
+F public bool aimTracking;
+F public float trapleSpearAngle;
+F public float GetPreAimTime(Vector3 delta, Vector3 targetSpeed)
+F public bool WallBlocked(bool usePosition = false, Vector3 startPosition = default(Vector3))
+M public override void SingleInitialCallback()
+M public override void EveryInitialCallback()
+M public override void Frame1InitialCallback()
+M protected override void SetFlip(float motionX)
+M public override void Update()
+M public void GetTeleportPoint()
+M public override void Theme6Reposition(Vector3 changeValue)
+M public override void AnimaAction(string animaName)
+======== Monster52.cs 26
+F public VariableFloat randomMoveTime;
+F public VariableFloat randomMoveRadius;
+F public VariableFloat idleTime;
+F public float sight;
+F public VariableFloat rotateCloseAngleRange;
+F public float jumpPrepareTime;
+F public VariableFloat jumpTime;
+F public VariableFloat maxJumpDistance;
+F public float gravity;
+F public float jumpKeepDistance;
+F public VariableFloat attackCD;
+F public float attackSpeed;
+F public float attackExtraOffset;
+F public float waveOffsetX;
+F public float multiAttackChance;
+F public float attackAngle;
+F public int multiAttackTime;
+M private void GetDistnation()
+M protected override void SetFlip(float motionX)
+F public bool WallBlocked(bool usePosition = false, Vector3 startPosition = default(Vector3), Vector3 endPosition = default(Vector3))
+M public override void SingleInitialCallback()
+M public override void EveryInitialCallback()
+M public override void Update()
+M public void NormalJump()
+M public override void Theme6Reposition(Vector3 changeValue)
+M public override void AnimaAction(string animaName)
+======== Monster53.cs 27
+F public float swingTimer;
+F public VariableFloat amplitude;
+F public VariableFloat frequency;
+F public VariableFloat phase;
+F public VariableFloat ShoutInterval;
+F public VariableFloat ShoutPitch;
+F public float baseHeight;
+F public float extraHeight;
+F public Transform tsf_Model;
+F public int tentacleCount;
+F public float tentacleAngle;
+F public Transform tsf_TentacleParent;
+F public Transform tsf_Motion;
+F public float tailInterval;
+F public VariableInt bulletCount;
+F public float attackOffset;
+F public float spellHeight;
+F public VariableFloat spellSpeed;
+F public VariableFloat spellDuration;
+F public VariableInt spellDamage;
+F public Transform tsf_Sprite;
+F public Transform tsf_Firepoint;
+M public override void SingleInitialCallback()
+M public override void EveryInitialCallback()
+M public void Initialize(Monster53_Invisible master)
+M public override void Update()
+M public override void AnimaAction(string animaName)
+======== Monster54.cs 19
+F public Transform tsf_Motion;
+F public Transform headAdjust;
+F public VariableFloat randomMoveRadius;
+F public VariableFloat randomMoveTime;
+F public float followDistance;
+F public VariableFloat attackDistance;
+F public VariableFloat attackCD;
+F public int attackTime;
+F public VariableFloat attackBallRadius;
+F public float attackHeight;
+F public GameObject particle;
+F public GameObject particle_H;
+F public bool IsMove
+M public override void SingleInitialCallback()
+M public override void EveryInitialCallback()
+M public override void Update()
+M public override void Theme6Reposition(Vector3 changeValue)
+M public void MoveAttack()
+M public override void AnimaAction(string animaName)
+======== Monster55.cs 22
+F public VariableFloat closeDistance;
+F public float sight;
+F public VariableFloat farDistance;
+F public float closeChance;
+F public VariableFloat teleportCD;
+F public float hideTime;
+F public Transform tsf_Motion;
+F public float attackDistance;
+F public int bulletCount;
+F public VariableFloat AttackCD;
+F public float attackAngle;
+F public float spellSpeed;
+F public float spellHeight;
+F public int spellDamage;
+F public int spellCount;
+F public float spellLifeTime;
+M public override void SingleInitialCallback()
+M public override void EveryInitialCallback()
+M public override void Update()
+M public override void BeforeTakeDamage_Dots(ref TakeDamageInfo_Dots info)
+M public override void AnimaAction(string animaName)
+M private void SetIsCanBeAttack(bool canBeAttack)
+======== Monster56.cs 36
+F public VariableFloat IdleTime;
+F public VariableFloat RandomMoveTime;
+F public VariableFloat RandomMoveRadius;
+F public VariableFloat moveTime;
+F public VariableFloat moveBreakTime;
+F public float SideWalkChance;
+F public Transform tsf_Model;
+F public float fakeDieHpRatio;
+F public float fakeDieTime;
+F public float rebornTime;
+F public int maxRebornCount;
+F public float normalShadowScale;
+F public float fakeDieShadowScale;
+F public float keepDistance;
+F public float spellHeight;
+F public float spellSpeed;
+F public float spellDuration;
+F public int spellDamage;
+F public int bulletCount;
+F public float bulletSpreadRange;
+F public VariableFloat spellAngleRange;
+F public VariableFloat attackCD;
+F public float minKnockBack;
+F public float maxKnockBack;
+F public bool isSpliter;
+F public VariableInt splitHeadCount;
+F public VariableFloat splitKnockBackRatio;
+M public override void SingleInitialCallback()
+M public void InitializeHead(Vector3 knockback)
+M public unsafe override void EveryInitialCallback()
+M protected override void SetFlip(float motionX)
+M public unsafe override void Update()
+M private void CheckAttack()
+M public override void BeforeAnnouncedDeath_Dots(ref TakeDamageInfo_Dots info)
+M public override void AfterDead(ref TakeDamageInfo_Dots info)
+M public unsafe override void AnimaAction(string animaName)
+======== Monster994.cs 19
+F public VariableFloat EatTime = new VariableFloat(VariableType.Random, 0.8f, 1.2f);
+F public VariableFloat landTime = new VariableFloat(VariableType.Random, 1.25f, 1.55f);
+F public VariableFloat idleTime = new VariableFloat(VariableType.Random, 1.8f, 2.5f);
+F public VariableFloat flyTime = new VariableFloat(VariableType.Random, 1f, 1.33f);
+F public VariableFloat patrolTime = new VariableFloat(VariableType.Random, 1.6f, 1.8f);
+F public VariableFloat freezeTime = new VariableFloat(VariableType.Random, 0.4f, 0.6f);
+F public VariableFloat EscapeTime = new VariableFloat(VariableType.Random, 1.2f, 1.6f);
+F public Transform modelLayer;
+F public bool CanInteract
+M private Vector3 QuadraticBezier(Vector3 a, Vector3 b, Vector3 c, float t)
+M private float EaseInOutQuad(float t)
+M private float EaseOutCubic(float t, float pow = 3f)
+M private float EaseInCubic(float t)
+M public void Init(Vector3 spawnPos, Vector3 targetLandPos, SeagullSpawner spawner, Vector2 roomXEdge, bool isInLand)
+M protected override void SetFlip(float motionX)
+M public override void Update()
+M private void CheckIfPlayerIsNearby()
+M public override void BeforeTakeDamage_Dots(ref TakeDamageInfo_Dots info)
+M public void ScaredSelf()
+======== Monster995.cs 16
+F public float alertRadius;
+F public float alertInterval;
+F public float idleCheckTargetInterval;
+F public float bornIdleTime;
+F public List<CampSkinType> campSkinTypes = new List<CampSkinType>();
+F public List<Sprite> sprites_Up = new List<Sprite>();
+F public List<Sprite> sprites_Down = new List<Sprite>();
+F public List<Sprite> sprites_Down_Transformed = new List<Sprite>();
+F public List<Sprite> sprites_Shadow = new List<Sprite>();
+F public float jumpForwardForce;
+M public override void SingleInitialCallback()
+M public override void EveryInitialCallback()
+M public override void Update()
+M public override void AnimaAction(string animaName)
+M public override void AfterTakeDamage_Dots(ref TakeDamageInfo_Dots info)
+M public override void AfterDead(ref TakeDamageInfo_Dots info)
+======== Monster996.cs 31
+F public float getTargetIdleTime;
+F public float noTargetIdleTime;
+F public Vector3 getItemOffset;
+F public float t6EntadDistance;
+F public float moveRatioWand;
+F public float moveRatioSpell;
+F public float moveRatioRelic;
+F public float moveRatioPotion;
+F public float moveRatioResource_Coin1;
+F public float moveRatioResource_Coin5;
+F public float moveRatioResource_Coin25;
+F public float moveRatioResource_Key1;
+F public float moveRatioResource_Key2;
+F public float moveRatioResource_HP1;
+F public float moveRatioResource_HP2;
+F public float moveRatioResource_HP3;
+F public float moveRatioResource_Shield1;
+F public float moveRatioResource_Shield2;
+F public float moveRatioResource_Shield3;
+F public float moveRatioResource_MagicCrystal;
+F public float moveRatioResource_MagicCrystal2;
+F public float moveRatioResource_MagicCrystal3;
+F public float moveRatioResource_AncientBlood;
+F public float moveRatioResource_AncientBlood2;
+F public float moveRatioResource_AncientBlood3;
+F public float moveRatioResource_ChaosCore;
+M private float CaculateRatio()
+M public override void EveryInitialCallback()
+M public unsafe override void Update()
+M public override void AfterDead(ref TakeDamageInfo_Dots info)
+M public void Setting(Monster996Born monster996Born, Entity targetItemEntity)
+======== Monster997.cs 11
+F public VariableFloat idleTime;
+F public VariableFloat randomMoveTime;
+F public float attackDistance;
+F public float spellDamage;
+F public float spellGravity;
+F public float spellUpSpeed;
+F public float spellHeight;
+M public override void SingleInitialCallback()
+M private void TryAttack()
+M public override void Update()
+M public override void AnimaAction(string animaName)
+======== Monster998.cs 1
+M public override void Update()
+======== Monster999.cs 22
+F public int dropBloodChangeState;
+F public float attackInterval;
+F public VariableFloat angle;
+F public int text_1Congratulation;
+F public int text_2Oh;
+F public int text_3TooLate;
+F public int text_4Win;
+F public int text_5YouhaveMyRespect;
+F public Vector3 spellOffset;
+F public int spellCount;
+F public float spellHeight;
+F public float spellSpeed;
+F public float spellDuration;
+M public override void SingleInitialCallback()
+M public override void EveryInitialCallback()
+M public override void Frame1InitialCallback()
+M public override void Update()
+M public override void AnimaAction(string animaName)
+M public override void AfterTakeDamage(TakeDamageInfo info)
+M public override void AfterDead(ref TakeDamageInfo_Dots info)
+M public void SetMother(Monster999_Mother mother)
+M public void Stand(bool forceStand = false)
+======== Monster9Laser.cs 11
+F public Transform tsf_Node1_Warning;
+F public Transform tsf_Node2_Warning;
+F public Transform tsf_Node1;
+F public Transform tsf_Node2;
+F public int bubbleCountPerMeter;
+M private void Update()
+M public void OnEnable()
+M public void SetWarning(Vector3 point1, Vector3 point2)
+M public void SetLaser(Vector3 point1, Vector3 point2)
+M public void Stop()
+M public void StopImmediately()

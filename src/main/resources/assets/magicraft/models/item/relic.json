@@ -1,0 +1,734 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "magicraft:item/relic_1"
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "custom_model_data": 1
+      },
+      "model": "magicraft:item/relic_1"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 2
+      },
+      "model": "magicraft:item/relic_2"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 3
+      },
+      "model": "magicraft:item/relic_3"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 4
+      },
+      "model": "magicraft:item/relic_4"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 5
+      },
+      "model": "magicraft:item/relic_5"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 6
+      },
+      "model": "magicraft:item/relic_6"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 7
+      },
+      "model": "magicraft:item/relic_7"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 8
+      },
+      "model": "magicraft:item/relic_8"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 9
+      },
+      "model": "magicraft:item/relic_9"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 10
+      },
+      "model": "magicraft:item/relic_10"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 11
+      },
+      "model": "magicraft:item/relic_11"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 12
+      },
+      "model": "magicraft:item/relic_12"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 13
+      },
+      "model": "magicraft:item/relic_13"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 14
+      },
+      "model": "magicraft:item/relic_14"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 15
+      },
+      "model": "magicraft:item/relic_15"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 16
+      },
+      "model": "magicraft:item/relic_16"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 17
+      },
+      "model": "magicraft:item/relic_17"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 18
+      },
+      "model": "magicraft:item/relic_18"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 19
+      },
+      "model": "magicraft:item/relic_19"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 20
+      },
+      "model": "magicraft:item/relic_20"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 21
+      },
+      "model": "magicraft:item/relic_21"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 22
+      },
+      "model": "magicraft:item/relic_22"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 23
+      },
+      "model": "magicraft:item/relic_23"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 24
+      },
+      "model": "magicraft:item/relic_24"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 25
+      },
+      "model": "magicraft:item/relic_25"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 26
+      },
+      "model": "magicraft:item/relic_26"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 27
+      },
+      "model": "magicraft:item/relic_27"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 28
+      },
+      "model": "magicraft:item/relic_28"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 29
+      },
+      "model": "magicraft:item/relic_29"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 30
+      },
+      "model": "magicraft:item/relic_30"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 31
+      },
+      "model": "magicraft:item/relic_31"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 32
+      },
+      "model": "magicraft:item/relic_32"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 33
+      },
+      "model": "magicraft:item/relic_33"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 34
+      },
+      "model": "magicraft:item/relic_34"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 35
+      },
+      "model": "magicraft:item/relic_35"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 36
+      },
+      "model": "magicraft:item/relic_36"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 37
+      },
+      "model": "magicraft:item/relic_37"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 38
+      },
+      "model": "magicraft:item/relic_38"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 39
+      },
+      "model": "magicraft:item/relic_39"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 40
+      },
+      "model": "magicraft:item/relic_40"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 41
+      },
+      "model": "magicraft:item/relic_41"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 42
+      },
+      "model": "magicraft:item/relic_42"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 43
+      },
+      "model": "magicraft:item/relic_43"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 44
+      },
+      "model": "magicraft:item/relic_44"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 45
+      },
+      "model": "magicraft:item/relic_45"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 46
+      },
+      "model": "magicraft:item/relic_46"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 47
+      },
+      "model": "magicraft:item/relic_47"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 48
+      },
+      "model": "magicraft:item/relic_48"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 49
+      },
+      "model": "magicraft:item/relic_49"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 50
+      },
+      "model": "magicraft:item/relic_50"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 51
+      },
+      "model": "magicraft:item/relic_51"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 52
+      },
+      "model": "magicraft:item/relic_52"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 53
+      },
+      "model": "magicraft:item/relic_53"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 54
+      },
+      "model": "magicraft:item/relic_54"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 55
+      },
+      "model": "magicraft:item/relic_55"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 56
+      },
+      "model": "magicraft:item/relic_56"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 57
+      },
+      "model": "magicraft:item/relic_57"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 58
+      },
+      "model": "magicraft:item/relic_58"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 59
+      },
+      "model": "magicraft:item/relic_59"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 60
+      },
+      "model": "magicraft:item/relic_60"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 61
+      },
+      "model": "magicraft:item/relic_61"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 62
+      },
+      "model": "magicraft:item/relic_62"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 63
+      },
+      "model": "magicraft:item/relic_63"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 64
+      },
+      "model": "magicraft:item/relic_64"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 65
+      },
+      "model": "magicraft:item/relic_65"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 66
+      },
+      "model": "magicraft:item/relic_66"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 67
+      },
+      "model": "magicraft:item/relic_67"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 68
+      },
+      "model": "magicraft:item/relic_68"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 69
+      },
+      "model": "magicraft:item/relic_69"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 70
+      },
+      "model": "magicraft:item/relic_70"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 71
+      },
+      "model": "magicraft:item/relic_71"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 72
+      },
+      "model": "magicraft:item/relic_72"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 73
+      },
+      "model": "magicraft:item/relic_73"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 74
+      },
+      "model": "magicraft:item/relic_74"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 75
+      },
+      "model": "magicraft:item/relic_75"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 76
+      },
+      "model": "magicraft:item/relic_76"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 77
+      },
+      "model": "magicraft:item/relic_77"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 78
+      },
+      "model": "magicraft:item/relic_78"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 79
+      },
+      "model": "magicraft:item/relic_79"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 80
+      },
+      "model": "magicraft:item/relic_80"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 81
+      },
+      "model": "magicraft:item/relic_81"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 82
+      },
+      "model": "magicraft:item/relic_82"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 83
+      },
+      "model": "magicraft:item/relic_83"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 84
+      },
+      "model": "magicraft:item/relic_84"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 85
+      },
+      "model": "magicraft:item/relic_85"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 86
+      },
+      "model": "magicraft:item/relic_86"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 901
+      },
+      "model": "magicraft:item/relic_901"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 902
+      },
+      "model": "magicraft:item/relic_902"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 903
+      },
+      "model": "magicraft:item/relic_903"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 931
+      },
+      "model": "magicraft:item/relic_931"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 932
+      },
+      "model": "magicraft:item/relic_932"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 933
+      },
+      "model": "magicraft:item/relic_933"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 934
+      },
+      "model": "magicraft:item/relic_934"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 935
+      },
+      "model": "magicraft:item/relic_935"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 936
+      },
+      "model": "magicraft:item/relic_936"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 937
+      },
+      "model": "magicraft:item/relic_937"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 938
+      },
+      "model": "magicraft:item/relic_938"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 939
+      },
+      "model": "magicraft:item/relic_939"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 940
+      },
+      "model": "magicraft:item/relic_940"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 961
+      },
+      "model": "magicraft:item/relic_961"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 962
+      },
+      "model": "magicraft:item/relic_962"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 963
+      },
+      "model": "magicraft:item/relic_963"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 964
+      },
+      "model": "magicraft:item/relic_964"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 965
+      },
+      "model": "magicraft:item/relic_965"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 966
+      },
+      "model": "magicraft:item/relic_966"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 967
+      },
+      "model": "magicraft:item/relic_967"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 968
+      },
+      "model": "magicraft:item/relic_968"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 999
+      },
+      "model": "magicraft:item/relic_999"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1000
+      },
+      "model": "magicraft:item/relic_1000"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1001
+      },
+      "model": "magicraft:item/relic_1001"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1002
+      },
+      "model": "magicraft:item/relic_1002"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1003
+      },
+      "model": "magicraft:item/relic_1003"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1004
+      },
+      "model": "magicraft:item/relic_1004"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1005
+      },
+      "model": "magicraft:item/relic_1005"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1006
+      },
+      "model": "magicraft:item/relic_1006"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1007
+      },
+      "model": "magicraft:item/relic_1007"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1008
+      },
+      "model": "magicraft:item/relic_1008"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1009
+      },
+      "model": "magicraft:item/relic_1009"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1010
+      },
+      "model": "magicraft:item/relic_1010"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1011
+      },
+      "model": "magicraft:item/relic_1011"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 10082
+      },
+      "model": "magicraft:item/relic_10082"
+    }
+  ]
+}
